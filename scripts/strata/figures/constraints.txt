@@ -1,0 +1,8 @@
+# Versions that drew the published figures. Byte-identical images need the
+# same matplotlib, Pillow and NumPy releases (and the Liberation Sans fonts,
+# see README.md); other releases draw the same content with small
+# anti-aliasing differences. Use as a pip constraints file:
+#   python -m pip install ".[gurobi,plot]" -c scripts/strata/figures/constraints.txt
+matplotlib==3.10.6
+pillow==11.3.0
+numpy==2.3.3

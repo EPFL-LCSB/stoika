@@ -8,15 +8,15 @@ data/archive/*
 data/media/diets/*
 !data/media/diets/manifest.json
 # Measurement records and rendered figures written by the scripts.
-results/
-figures/
+/results/
+/figures/
 
 # Python, packaging and test artefacts.
 __pycache__/
 *.py[cod]
 *.egg-info/
-build/
-dist/
+/build/
+/dist/
 .venv/
 .pytest_cache/
 .coverage
