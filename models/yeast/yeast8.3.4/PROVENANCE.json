@@ -1,0 +1,340 @@
+{
+  "case_id": "PUB_SC",
+  "recorded_utc": "2026-09-09T18:48:09Z",
+  "publication": {
+    "citation": "Oftadeh O, Salvy P, Masid M, Curvat M, Miskovic L, Hatzimanikatis V. A genome-scale metabolic model of Saccharomyces cerevisiae that integrates expression constraints and reaction thermodynamics. Nat Commun 12, 4790 (2021).",
+    "doi": "10.1038/s41467-021-25158-6",
+    "data_deposit_doi": "10.5281/zenodo.4778047",
+    "code_deposit_doi": "10.5281/zenodo.5095273"
+  },
+  "acquisition_status": "COMPLETE - all four deposited files named by RECOVERY_ATTEMPT_2 were obtained by the repository owner from Zenodo 10.5281/zenodo.4778047 outside this machine and placed here by hand on 2026-09-11. The substitution by the upstream parent yeast-GEM v8.3.4 is retired.",
+  "blocked_host": {
+    "host": "zenodo.org",
+    "probe_1": "curl https://zenodo.org/api/records/4778047 -> HTTP 403, body: 'Access to this resource has been restricted due to unusual traffic from your network.'",
+    "probe_2_browser_ua": "retried once with Chrome-like User-Agent, 20 s max-time -> HTTP 403, same body (763 bytes)",
+    "mirror_probes": [
+      "https://zenodo.cern.ch/api/records/4778047 -> DNS: could not resolve host",
+      "https://sandbox.zenodo.org/api/records/4778047 -> HTTP 404 (sandbox is a separate instance, not a mirror)",
+      "Software Heritage origin search 'yetfl' -> only unrelated origins; no Zenodo deposit mirror found"
+    ],
+    "consequence": "input_models.zip, info_yeast.zip and thermo_data_yeast8.mat were not retrievable by any route tried."
+  },
+  "sources": [
+    {
+      "name": "SysBioChalmers/yeast-GEM",
+      "url": "https://github.com/SysBioChalmers/yeast-GEM",
+      "tag": "v8.3.4",
+      "commit": "bf49eaafb997769e2fb5f4adff8b124fe6a93c8d",
+      "commit_date": "2019-07-28T22:39:30+08:00",
+      "commit_subject": "chore: version 8.3.4",
+      "role": "UPSTREAM PARENT of the yETFL metabolic input. NOT the curated input itself."
+    },
+    {
+      "name": "EPFL-LCSB/yetfl",
+      "url": "https://github.com/EPFL-LCSB/yetfl",
+      "tag": "v.1.0.0 exists in repo; cloned at default branch HEAD",
+      "commit": "acec4b30875741b10439f41910949d70e30f05e1",
+      "commit_date": "2025-03-31T15:18:10+02:00",
+      "commit_subject": "MRG: merging the changes",
+      "role": "yETFL construction code (GitHub original of Zenodo code record 10.5281/zenodo.5095273). Contains NO data files - its fetch_data_zenodo script downloads them from the blocked Zenodo record."
+    },
+    {
+      "name": "EPFL-LCSB/etfl",
+      "url": "https://github.com/EPFL-LCSB/etfl",
+      "commit": "732a1f6f2184688589c876480f3f98563e02bbbb",
+      "commit_date": "2025-07-08T10:14:02Z",
+      "role": "source of the copy of thermo_data.thermodb (the pytfa reference thermodynamic database)"
+    },
+    {
+      "name": "EPFL-LCSB/pytfa",
+      "url": "https://github.com/EPFL-LCSB/pytfa",
+      "path": "data/thermo_data.thermodb",
+      "role": "cross-check: master copy of the same thermodb, sha256 5cebea39ce102a16c750ee0c613099a1ad274d3293ee83b1203428df2d41eef0, 2184378 bytes - byte-identical to the ETFL copy"
+    }
+  ],
+  "licences": {
+    "yeast-GEM v8.3.4": "Creative Commons Attribution 4.0 International. LICENSE.md opens: '## creative commons' / '# Attribution 4.0 International'. README asks that the specific version be cited via its Zenodo archive DOI; redistribution with attribution is permitted.",
+    "yETFL code": "Apache License, Version 2.0, January 2004 (verbatim LICENSE file in EPFL-LCSB/yetfl).",
+    "ETFL (source of the thermodb copy)": "Apache License, Version 2.0 (LICENSE.txt in EPFL-LCSB/etfl; README.rst: 'The software in this repository is put under an APACHE-2.0 licensing scheme').",
+    "thermo_data.thermodb itself": "no separate licence file accompanies the database; it is distributed inside the Apache-2.0 pytfa and ETFL repositories. Underlying data is the Alberty-updated group-contribution set; upstream terms not restated by the distributors."
+  },
+  "files": [
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/yeastGEM.xml",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/ModelFiles/xml/yeastGEM.xml",
+      "sha256": "a6a19dffd2cdbcb3b7b8b3db163c04dcadae5adc95a2867c77f4e8d1c3404f95",
+      "bytes": 12060764,
+      "role": "upstream metabolic model (SBML L3 FBC v2) - yeast-GEM v8.3.4, PARENT of the yETFL curated input"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/yeastGEM.mat",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/ModelFiles/mat/yeastGEM.mat",
+      "sha256": "bd270371210e487d847b42cf1cfa2667cc88522a28698e92c96f6f1a25e07de6",
+      "bytes": 658669,
+      "role": "upstream metabolic model (COBRA .mat) - yeast-GEM v8.3.4, PARENT of the yETFL curated input"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/yeastGEM.txt",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/ModelFiles/txt/yeastGEM.txt",
+      "sha256": "ee31e7ae444b82461e4ced39b06b8f2a4134875f4cd744a50409530c05acffd8",
+      "bytes": 360788,
+      "role": "upstream model, flat reaction listing"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/yeastGEM.yml",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/ModelFiles/yml/yeastGEM.yml",
+      "sha256": "9da00782b8435355c2da1951d4ada2c1744f8eb4cb8b4b08dce1d71a6e33d55a",
+      "bytes": 2497802,
+      "role": "upstream model, yaml serialisation"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/boundaryMets.txt",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/ModelFiles/boundaryMets.txt",
+      "sha256": "7eebf4cc0061e441f85955195fd43e5db20321f1a8d72fa1fa6532fca0fadcb0",
+      "bytes": 9788,
+      "role": "upstream boundary metabolite listing"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/dependencies.txt",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/ModelFiles/dependencies.txt",
+      "sha256": "7271cedfa700e414e416ec4a5f4e4841b04f855a0e8389562d6b9b30b01b4c73",
+      "bytes": 136,
+      "role": "upstream toolchain declaration"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/version.txt",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/version.txt",
+      "sha256": "59e9177fdde14dc567274a2477b0bc2136de2f13501ad4700fbe6a98a044b5ff",
+      "bytes": 5,
+      "role": "upstream version stamp (contents: 8.3.4)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/LICENSE.md",
+      "sha256": "bb5e0179a1e9bdb55634a4303784cf73c297a1dcee27b92cd546bf398075531c",
+      "bytes": 17068,
+      "role": "licence of the upstream yeast-GEM distribution (CC BY 4.0)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/README.md",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/README.md",
+      "sha256": "4556333bc625cf6f4f4eb1fd3588492c9da3b094ebd5d05dca7645de5f82e67a",
+      "bytes": 7757,
+      "role": "upstream repository readme"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/upstream_yeast_gem_v8.3.4/history.md",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/bf49eaafb997769e2fb5f4adff8b124fe6a93c8d/history.md",
+      "sha256": "583fe13e3da25ca58c0527352c9a8ff15f7fa788a39da37d6ed5eb21b0ee61ba",
+      "bytes": 9025,
+      "role": "upstream changelog, contains the v8.3.4 entry"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/thermo_reference/thermo_data.thermodb",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/732a1f6f2184688589c876480f3f98563e02bbbb/organism_data/info_ecoli/thermo_data/thermo_data.thermodb",
+      "sha256": "5cebea39ce102a16c750ee0c613099a1ad274d3293ee83b1203428df2d41eef0",
+      "bytes": 2184378,
+      "role": "THERMODYNAMIC REFERENCE actually consumed by the yETFL python code (pytfa load_thermoDB). name=DB_AlbertyUpdate, units=\"kcal/mol\". Copy taken from EPFL-LCSB/etfl; byte-identical to EPFL-LCSB/pytfa master data/thermo_data.thermodb and to this repo data/thermo_legacy/thermo_data.thermodb. Identity with the yeast deposit info_yeast/thermo/thermo_data.thermodb is UNVERIFIED (Zenodo blocked)."
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/thermo_reference/iJO1366_compartment_data.json",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/732a1f6f2184688589c876480f3f98563e02bbbb/organism_data/info_ecoli/thermo_data/iJO1366_compartment_data.json",
+      "sha256": "021227f679712eda741d9d417e9e39409088c7d98ed1829bfe6cddffcbb83747",
+      "bytes": 605,
+      "role": "FORMAT REFERENCE ONLY (E. coli). Shows the schema of the missing yeast_compartment_data.json - it is NOT yeast data."
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/thermo_reference/iJO1366_lexicon.csv",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/732a1f6f2184688589c876480f3f98563e02bbbb/organism_data/info_ecoli/thermo_data/iJO1366_lexicon.csv",
+      "sha256": "504dd789f439739cd95cb60449e17c16bd026714d285f79c321b3b24e91c7a1b",
+      "bytes": 31405,
+      "role": "FORMAT REFERENCE ONLY (E. coli). Shows the schema of the missing yeast_lexicon.csv - it is NOT yeast data."
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/LICENSE",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/README.md",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/README.md",
+      "sha256": "044452585a8ee6d7df649e07483c8cad8e386ff4c9a491b31e38405523d0e9ab",
+      "bytes": 676,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/Readme.txt",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/Readme.txt",
+      "sha256": "207f60b9b332d258511242246a37fc3f2904e2ff15db8fdcc6863e39cba8515c",
+      "bytes": 2718,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/fetch_data_zenodo",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/fetch_data_zenodo",
+      "sha256": "fbd11f001acf77d85447d98def0a6132e14ae80df8b37b4b78a8a030e93e7502",
+      "bytes": 178,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/benchmark_yeast_models.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/benchmark_yeast_models.py",
+      "sha256": "f5e574e34305a9d7562020be8b3de30d884b852c4dc55e1e20bdd1c079e2cd34",
+      "bytes": 7212,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/crabtree_cheby_parsim.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/crabtree_cheby_parsim.py",
+      "sha256": "921562ad94ecbac10c6e968635e2cd36117523d6ff9d53dee1ec8388e7fff9eb",
+      "bytes": 8813,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/gene_essentiality_FBA.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/gene_essentiality_FBA.py",
+      "sha256": "75edbf8a791464453707445b3c2be95e2bbed45c839c15e960c16d2421b4c1b9",
+      "bytes": 2899,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/gene_essentiality_yETFL.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/gene_essentiality_yETFL.py",
+      "sha256": "4596d9d993c2b9a2574bcc82b4bfdf397868aaaf45b4ff2cb3641ba2cadfe53b",
+      "bytes": 4850,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/gene_knockout.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/gene_knockout.py",
+      "sha256": "0dd0d421f6b26f9c61e017731b51f71ced9617361f7daac7e60e118cb69a261b",
+      "bytes": 2480,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/helper_gen_models_yeast.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/helper_gen_models_yeast.py",
+      "sha256": "de39cb0164ee00f4d65b95fe545ef478eacdb61411a7b9a449fe3e97dda44d2b",
+      "bytes": 14959,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/yeast.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/yeast.py",
+      "sha256": "cde0172538d2ffd968a04427aba1c939838daa67f1139c03d6936f68a370c701",
+      "bytes": 44346,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/code/yeast_utils.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/code/yeast_utils.py",
+      "sha256": "76b2ae7e39131ef48b91bb15e40560ad95673686a0d6a40b848566b096601637",
+      "bytes": 21304,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/get_info_yeast/aaseq_from_kegg_yeast.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/get_info_yeast/aaseq_from_kegg_yeast.py",
+      "sha256": "e9000009e6bab74411cbe14558452d27b7824677578e488eb6fe2ce3934bcafc",
+      "bytes": 1330,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/get_info_yeast/add_mitch_intermembrane.m",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/get_info_yeast/add_mitch_intermembrane.m",
+      "sha256": "aa857a665ae94bf92afc81105ea7f303e358945c92cfd95c631cbddef5b08b19",
+      "bytes": 1069,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/get_info_yeast/complex_sgd.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/get_info_yeast/complex_sgd.py",
+      "sha256": "38b971a878f4f0a6057750b6eabaf2f27d577633378117c839fbcd9ee3c4fdde",
+      "bytes": 3149,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/get_info_yeast/extract_kcat_from_gecko.m",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/get_info_yeast/extract_kcat_from_gecko.m",
+      "sha256": "7341e1ea60e9abac0966b8c616259218524c13de8c2432caa276701f1b93e695",
+      "bytes": 5731,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_SC/yetfl_code/get_info_yeast/ntseq_from_kegg_yeast.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/yetfl/acec4b30875741b10439f41910949d70e30f05e1/get_info_yeast/ntseq_from_kegg_yeast.py",
+      "sha256": "6fb02b38f29989dae180e231766bf1cef5907d194a9d64d045180cb9b930608b",
+      "bytes": 1330,
+      "role": "yETFL construction script / repo metadata (source of the conventions and exclusion rules recorded below)"
+    }
+  ],
+  "NOT_acquired_zenodo_only": [
+    {
+      "name": "organism_data/info_yeast/Y8_3_4_mod_curated.mat",
+      "why_it_matters": "THIS is the curated Yeast8.3.4-based metabolic input requested by the case. yeast.py:62 loads it as vanilla_model. It is a MODIFIED and CURATED derivative of yeast-GEM v8.3.4, not the stock release.",
+      "source": "Zenodo 10.5281/zenodo.4778047, inside info_yeast.zip"
+    },
+    {
+      "name": "input_models/yeast8_thermo_curated.mat (also referenced as thermo_curation/yeast8_thermo_curated.mat)",
+      "why_it_matters": "the thermodynamically curated FBA model used for the FBA gene-essentiality baseline (gene_essentiality_FBA.py:8) and by yeast.py:1128",
+      "source": "Zenodo 10.5281/zenodo.4778047, inside input_models.zip"
+    },
+    {
+      "name": "info_yeast/thermo/yeast_compartment_data.json",
+      "why_it_matters": "SOLE carrier of the pH, ionic strength, membrane potential and metabolite concentration bounds per compartment. Without it the case has NO compartment conventions. Also carries the compartment NAMES on which the membrane exclusion rule keys.",
+      "source": "Zenodo 10.5281/zenodo.4778047, inside info_yeast.zip"
+    },
+    {
+      "name": "info_yeast/thermo/yeast_lexicon.csv",
+      "why_it_matters": "metabolite id -> SEED compound id map; without it no metabolite can be annotated against the thermodb",
+      "source": "Zenodo 10.5281/zenodo.4778047, inside info_yeast.zip"
+    },
+    {
+      "name": "thermo_data_yeast8.mat",
+      "why_it_matters": "named in the Zenodo inventory. NOTE: no line of the released yETFL python code reads a .mat thermodynamic database - the code reads info_yeast/thermo/thermo_data.thermodb. The .mat is presumably the matTFA-format database used in the MATLAB curation stage.",
+      "source": "Zenodo 10.5281/zenodo.4778047"
+    }
+  ],
+  "acquired_files": [
+    {
+      "path": "PUB_SC/info_yeast/Y8_3_4_mod_curated.mat",
+      "sha256": "2327b5e6d49bfd9145370a246d566c2e49d551037a9ae6189640ad73a25b820a",
+      "bytes": 592829,
+      "what_it_is": "the publication's own curated Yeast8.3.4 metabolic input"
+    },
+    {
+      "path": "PUB_SC/info_yeast/thermo/thermo_data.thermodb",
+      "sha256": "85e71dff3da5276faad09ea2cf11ef755235a3a389b0c9c425ab3e3e819c4dcc",
+      "bytes": 82038,
+      "what_it_is": "the Gibbs database (zlib-pickled pyTFA container, kcal/mol)"
+    },
+    {
+      "path": "PUB_SC/info_yeast/thermo/yeast_lexicon.csv",
+      "sha256": "fa6ee9f37f17483ed833f4808243e47b928b09731e423f077cf0bb89a198ba7a",
+      "bytes": 65382,
+      "what_it_is": "metabolite id -> SEED/KEGG compound id"
+    },
+    {
+      "path": "PUB_SC/info_yeast/thermo/yeast_compartment_data.json",
+      "sha256": "3b96940ad301622309758d501ac1276cfa90e1c6063d77d0d328868318e99dcb",
+      "bytes": 3849,
+      "what_it_is": "per-compartment pH, ionic strength, concentration range, membrane potential matrix"
+    }
+  ],
+  "acquisition_route": {
+    "date_utc": "2026-09-11T13:44:40Z",
+    "by": "repository owner, by hand",
+    "deposit": "10.5281/zenodo.4778047 (data), licence CC-BY-4.0",
+    "why_not_automated": "zenodo.org is network-blocked from this machine; see RECOVERY_ATTEMPT_2.json for the seven routes tried before the manual acquisition"
+  },
+  "verification_on_arrival": {
+    "reaction_count": "3969, which reconciles exactly with RECOVERY_ATTEMPT_2's prediction from the archived cEFL model: 3991 upstream reactions less the 22 absent ones",
+    "compartments": "15, including the 'im' inter-membrane space holding exactly one metabolite h_i, as the Supplementary Information describes the curation adding",
+    "metabolite_count": "2670, matching the lexicon's 2669 rows plus one pseudo-metabolite (s_3720_c, 'DNA') that carries no SEED id",
+    "compartment_table_agreement": "the .mat's embedded CompartmentData, the deposited yeast_compartment_data.json and Supplementary Table S6/S7 agree on all 15 compartments and all 225 membranePot cells",
+    "potential_field_cross_check": "every non-zero entry of the deposited matrix reproduces this repository's independently curated tests/data/compartment_data/yeast.json exactly; that curation has no 'im'",
+    "canonical_conversion": "verified coordinate by coordinate: 14909 stoichiometric nonzeros, max |dS| = 0.0, bounds and objective exact"
+  }
+}

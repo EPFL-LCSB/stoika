@@ -1,0 +1,252 @@
+{
+  "case_id": "PUB_HS",
+  "recorded_utc": "2026-09-09",
+  "target": "redHUMAN-associated FULL thermodynamically curated Recon3D, before redGEM/lumpGEM reduction and before leukemia contextualisation",
+  "publication": {
+    "doi": "10.1038/s41467-020-16549-2",
+    "journal": "Nature Communications",
+    "year": 2020,
+    "title_as_printed_on_supplementary_information": "Analysis of human metabolism by reducing the complexity of the genome-scale models using redHUMAN",
+    "title_given_in_the_order": "A thermodynamic framework for identifying free energy inflection points in large-scale metabolic networks",
+    "title_discrepancy_note": "The supplementary PDF served by Springer under this exact DOI carries the redHUMAN title, not the title quoted in the order. The DOI, not the quoted title, was used to locate the artefacts.",
+    "authors": "Masid, Ataman, Hatzimanikatis",
+    "model_embedded_citation_field_PleaseCite2": "Thermodynamic curation - Masid et al, Nat Commun, 2020; doi:10.1038/s41467-020-16549-2"
+  },
+  "sources": [
+    {
+      "kind": "git",
+      "url": "https://github.com/EPFL-LCSB/redhuman",
+      "branch": "master",
+      "commit": "323b00324d697e6df120f127ca55ca0cf0386aea",
+      "commit_date": "2020-08-31",
+      "commit_subject": "MNT: added in the models the reference to the redHUMAN article",
+      "tags_present": "NONE - the repository publishes no tags and no releases, so there is no publication-era tag to select",
+      "lfs": "all *.mat are git-lfs; media retrieved with `git lfs pull` (git-lfs/3.3.0); every retrieved file's sha256 equals the oid in its pointer"
+    },
+    {
+      "kind": "git",
+      "url": "https://github.com/EPFL-LCSB/mattfa",
+      "tag": "v1.0",
+      "commit": "51bea7d7dafb2160bdbf21831df503194b3a8776",
+      "used_for": "reading unit and constant conventions from source only; no mattfa file was copied and mattfa was not installed",
+      "note": "mattfa thermoDatabases/thermo_data.mat was left as an LFS pointer; it is the generic matTFA database, NOT the Recon3-specific one used here"
+    },
+    {
+      "kind": "http",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-16549-2/MediaObjects/41467_2020_16549_MOESM1_ESM.pdf",
+      "http_status": 200,
+      "used_for": "Supplementary Table 10 (compartment thermodynamic parameters)"
+    }
+  ],
+  "network": {
+    "zenodo": "not attempted - the order states zenodo.org is blocked and no zenodo lead was needed",
+    "github": "reachable",
+    "springer_static_content": "reachable"
+  },
+  "artefacts": [
+    {"path": "models/GEM_Recon3_thermocurated_redHUMAN.mat", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/models/GEM_Recon3_thermocurated_redHUMAN.mat", "sha256": "b8626f14ae9dbc046c5618e11478ff5ec5e4cf8da96f099df9eb6204babcec6f", "bytes": 5001085, "role": "PRIMARY - full thermodynamically curated Recon3D, pre-reduction, matTFA-converted"},
+    {"path": "models/recon3_redHUMAN_curated.mat", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/redhuman/GEMs/recon3_redHUMAN_curated.mat", "sha256": "4fd8dec31dc2dd2eafdf6b2ab3960411233e500061caf532e0da3ce5842c5f93", "bytes": 3798773, "role": "CONTRAST - reduced-scope curated GEM that redGEM actually consumes; carries the leukemia medium"},
+    {"path": "models/redHUMAN_recon3.mat", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/models/redHUMAN_recon3.mat", "sha256": "210fb8e1855e0f12b498316b4819f57080a79fd5b8218b93f538178e8aaa7b64", "bytes": 4483199, "role": "CONTRAST - reduced redHUMAN model (OnePerBBB)"},
+    {"path": "models/redHUMAN_recon3_smin.mat", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/models/redHUMAN_recon3_smin.mat", "sha256": "0cf910d58a34ffbdf3681019fbc74939e2191fb9aacc290aa3d4156f0b709434", "bytes": 4351685, "role": "CONTRAST - reduced redHUMAN model (Smin)"},
+    {"path": "thermo/thermoData_Recon3.mat", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/data/thermoData_Recon3.mat", "sha256": "f71c886f93ac04a7117862055142df55bfbcb6321fcc74e7a2f5c566a92cba34", "bytes": 166439, "role": "THERMO REFERENCE - matTFA thermo database for Recon3"},
+    {"path": "cell_line_condition/data_Leukemia.mat", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/data/data_Leukemia.mat", "sha256": "1725c655821e25d0af9ae7626fd7b6236ba42b1b79367c651a5414565e5c99b4", "bytes": 1983, "role": "CELL-LINE CONDITION - NOT a generic condition; do not use as the full-model baseline"},
+    {"path": "compartment_conditions/41467_2020_16549_MOESM1_ESM_supplementary_information.pdf", "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-16549-2/MediaObjects/41467_2020_16549_MOESM1_ESM.pdf", "sha256": "20af12da7a2023a5cb438bef7f86ca84d71a388a8e7c8b439b324da4463a2241", "bytes": 139272, "role": "Supplementary Information containing Supplementary Table 10"},
+    {"path": "compartment_conditions/supplementary_table_10_extracted.txt", "url": "derived from the PDF above via pdftotext -layout", "sha256": "3a7f704e3b65f59c3c83dee05175a347a21c72e62be3ddcdd5caac9564b2dd1d", "bytes": 1646, "role": "layout-preserved extraction of Supplementary Table 10"},
+    {"path": "repo_docs/redhuman_README.rst", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/README.rst", "sha256": "019d6fc8950384c6ee5adfc15d7a9fa8edaad25f2a834d4bbd1c7839d6c3e40f", "bytes": 2394, "role": "repo documentation"},
+    {"path": "repo_docs/models_README.rst", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/models/README.rst", "sha256": "1fe540ebb22439bcb5787dac355820dee67c82aa434f41ab0631e29f9498253c", "bytes": 344, "role": "repo documentation"},
+    {"path": "repo_docs/data_README.rst", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/data/README.rst", "sha256": "264eee3e7d4e4ebbfda776b4bcd04e95a1fdea2f779eda06cedfdb6fb9d1ab5f", "bytes": 758, "role": "repo documentation"},
+    {"path": "repo_docs/GEMs_README.rst", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/redhuman/GEMs/README.rst", "sha256": "db232a3d6b92851e8355d7bfc05a849d938a5c39e2fea2164c2c71c4e10f1e45", "bytes": 565, "role": "repo documentation"},
+    {"path": "repo_docs/get_redHUMAN_recon3.m", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/redhuman/get_redHUMAN_recon3.m", "sha256": "c00146640f4878d5a10443075e76a639cc7d0f4a160545fd37ed39c97939198e", "bytes": 6016, "role": "redGEM run file - documents that redGEM consumes recon3_redHUMAN_curated, not the full GEM"},
+    {"path": "repo_docs/LICENSE", "url": "https://github.com/EPFL-LCSB/redhuman/raw/323b00324d697e6df120f127ca55ca0cf0386aea/LICENSE", "sha256": "205941787fb3c24ce6329a144cd4f16806eea67d1e528b8c98ed18faf848fcd1", "bytes": 11366, "role": "licence"}
+  ],
+  "byte_identity": {
+    "verdict": "publication-associated, historical byte identity unverified",
+    "reasoning": "The repository publishes no tags, no releases, and no checksums, and the paper distributes no model bytes; there is therefore nothing against which byte identity to a published artefact could be checked. HEAD is nonetheless the publication-CONSISTENT revision: see thermo_reparameterisation_trap.",
+    "thermo_reparameterisation_trap": {
+      "summary": "The only two revisions of GEM_Recon3_thermocurated_redHUMAN.mat are 62f517a (2019-09-02) and 323b003 (2020-08-31, HEAD). The HEAD commit message reads 'MNT: added in the models the reference to the redHUMAN article', which understates the change: HEAD also re-parameterises the thermodynamics.",
+      "pre_publication_revision_sha256": "2f9e23edfc7c988a2910064b2b729d931fdb98279ae8cc4cdaddc0b4ecf81628",
+      "pre_publication_revision_bytes": 5008205,
+      "measured_differences_HEAD_vs_2019": {
+        "rxnDeltaGR": "1993 of 10602 values differ, max abs difference 25.6325 kcal/mol",
+        "rxnDeltaGRerr": "2470 of 10602 values differ (transport error 2 -> 2.22 kcal/mol)",
+        "var_lb": "6958 of 67977 differ; LC_* lower bounds move from ln(1e-9) = -20.723266 to ln(1e-11) = -25.328436",
+        "var_ub": "2830 of 67977 differ",
+        "S_nnz": "40777 (2019) -> 40776 (HEAD)",
+        "A_nnz": "227638 (2019) -> 227636 (HEAD)",
+        "unchanged": "rxns, mets, genes, comps, varNames, constraintNames, lb, ub, c, rxnThermo, isTrans, metDeltaGFstd, vartypes, rhs, constraintType all identical",
+        "fields_added_at_HEAD": ["PleaseCite2"]
+      },
+      "compartment_condition_differences": {
+        "compMinConc": "1e-9 (2019) -> 1e-11 (HEAD)",
+        "extracellular_pH": "7.0 (2019) -> 7.4 (HEAD)",
+        "inner_mito_membrane_space_pH": "7.0 (2019) -> 7.2 (HEAD)",
+        "membranePot_cytosol_to_mitochondria_mV": "-110 (2019) -> -155 (HEAD)",
+        "membranePot_cytosol_to_extracellular_mV": "50 (2019) -> 30 (HEAD)",
+        "membranePot_cytosol_to_peroxisome_mV": "0 (2019) -> 12 (HEAD)",
+        "membranePot_cytosol_to_lysosome_mV": "0 (2019) -> 19 (HEAD)"
+      },
+      "conclusion": "Every one of those HEAD values matches published Supplementary Table 10 and every corresponding 2019 value contradicts it. HEAD is the revision consistent with the paper; the 2019 revision must not be used."
+    }
+  },
+  "model_candidates": [
+    {
+      "path": "models/GEM_Recon3_thermocurated_redHUMAN.mat",
+      "matlab_variable": "model",
+      "description_field": "Recon3thermoCurated",
+      "modelID": "Recon3DModel",
+      "version_field": "Recon3D_01",
+      "format": "MATLAB v5 (not v7.3); scipy.io.loadmat reads it; NOT a pyTFA object",
+      "scope": "metabolic (full genome-scale), thermodynamically curated, matTFA-converted, PRE-reduction",
+      "reactions": 10602,
+      "metabolites": 5835,
+      "genes": 2248,
+      "compartments": "9: c, e, g, i, l, m, n, r, x",
+      "S_nnz": 40776,
+      "objective": "model.c has a single nonzero at 0-based index 4885 (MATLAB index 4886), reaction id 'biomass', name 'Generic Human Biomass Reaction', subSystem 'Exchange/demand reaction'; osense = -1 (maximise); TFA objective model.f selects variable 'F_biomass'",
+      "tfa_structure": "A: 64473 constraints x 67977 variables; vartypes 46773 C + 21204 B; constraintType 42626 '<' + 21847 '='; varName prefixes F/R/FU/BU/NF (10602 each), DG 5410, DGo 5410, LC 4147; constraintName prefixes SU/UF/UR/NF (10602 each), M 5835, G/FU/BU 5410 each",
+      "thermo_coverage": "rxnThermo == 1 for 5417 of 10602 reactions; rxnDeltaGR finite for 5417; metDeltaGFstd covered for 4147 of 5835 metabolites; isTrans == 1 for 4187 reactions",
+      "thermo_units_field": "kcal/mol"
+    },
+    {
+      "path": "models/recon3_redHUMAN_curated.mat",
+      "matlab_variable": "model",
+      "description_field": "Recon3thermoCurated4redHUMAN",
+      "format": "MATLAB v5",
+      "scope": "reduced (scope-trimmed pre-reduction input, NOT the full model) AND contextualised (leukemia medium already applied)",
+      "reactions": 8092,
+      "metabolites": 4521,
+      "genes": 2248,
+      "compartments": "9: c, e, g, i, l, m, n, r, x",
+      "relation_to_full": "strict subset: 0 reactions and 0 metabolites present here are absent from the full model; the full model has 2510 extra reactions and 1314 extra metabolites",
+      "objective": "single nonzero at 0-based index 4172, reaction 'biomass', osense = -1",
+      "tfa_structure": "A: 51220 x 53503; 37319 C + 16184 B; DG 4777, DGo 4777, LC 3489",
+      "note": "This is the file get_redHUMAN_recon3.m names as GEMname, i.e. what redGEM actually consumes. It carries the leukemia medium and must NOT be treated as the generic full model."
+    },
+    {
+      "path": "models/redHUMAN_recon3.mat",
+      "matlab_variable": "redHUMAN_recon3_28Aug2019_121053",
+      "description_field": "redHUMAN_recon3_Date_28Aug2019_121053_Generated_by_redGEMv1",
+      "format": "MATLAB v5",
+      "scope": "reduced (post redGEM/redGEMX/lumpGEM) and contextualised",
+      "reactions": 1632,
+      "metabolites": 591,
+      "genes": 747,
+      "tfa_structure": "A: 9969 x 10614; 7350 C + 3264 B; DG 950, DGo 950, LC 554"
+    },
+    {
+      "path": "models/redHUMAN_recon3_smin.mat",
+      "matlab_variable": "redHUMAN_recon3_smin_29Aug2019_122558",
+      "description_field": "redHUMAN_recon3_smin_Date_29Aug2019_122558_Generated_by_redGEMv1",
+      "format": "MATLAB v5",
+      "scope": "reduced (Smin lumping variant) and contextualised",
+      "reactions": 1732,
+      "metabolites": 599,
+      "genes": 748,
+      "tfa_structure": "A: 10494 x 11200; 7736 C + 3464 B; DG 989, DGo 989, LC 562"
+    }
+  ],
+  "thermo_data": {
+    "file": "thermo/thermoData_Recon3.mat",
+    "matlab_variable": "thermoData_Recon3",
+    "sha256": "f71c886f93ac04a7117862055142df55bfbcb6321fcc74e7a2f5c566a92cba34",
+    "bytes": 166439,
+    "thermo_units_field": "kcal/mol",
+    "top_level_fields": ["compound", "vartypes", "thermo_units", "cue"],
+    "compound": {
+      "n_entries": 2113,
+      "fields": ["ID", "metNames", "modelMets", "Mass_std", "Formula", "Charge_std", "deltaGf_std", "deltaGf_err", "struct_cues", "pKa", "nH_std", "error"],
+      "units": "deltaGf_std and deltaGf_err in kcal/mol; Mass_std in g/mol; Charge_std in elementary charge units; pKa is a '|'-separated string list; nH_std is a proton count",
+      "sentinel": "1e7 in deltaGf_std / deltaGf_err marks 'no estimate available' (it is a sentinel, not a value); the same 1e7 sentinel appears in the model's metDeltaGFstd, metDeltaGFerr, metDeltaGFtr, metMass, rxnDeltaGR and rxnDeltaGRerr"
+    },
+    "cue": {
+      "n_entries": 270,
+      "fields": ["ID", "AllNames", "Small_Molecule", "Energy", "Charge", "Error", "Formula", "struct_cues"],
+      "units": "Energy and Error in kcal/mol (group-contribution cue energies); -10000 appears as the 'NoGroup' sentinel"
+    },
+    "vartypes": {"n_entries": 33, "fields": ["prefix", "type"], "meaning": "matTFA variable prefix to semantic type map, e.g. F/FORWARD_FLUX, R/REVERSE_FLUX, DG/DELTAG, LC/LOG_CONC, FU/FORWARD_USE, BU/REVERSE_USE, NF/NET_FLUX"},
+    "constants_read_from_mattfa_v1.0_source": {
+      "GAS_CONSTANT": "1.9858775e-3 kcal/(K mol) when thermo_units == 'kcal/mol'; 8.314472e-3 kJ/(K mol) otherwise",
+      "TEMPERATURE": "298.15 K",
+      "RT": "GAS_CONSTANT * TEMPERATURE = 0.5921745... kcal/mol",
+      "source_files": ["matTFA/convToTFA.m", "matTFA/prepModelforTFA.m", "matTFA/thermo/calcDGspA.m", "matTFA/thermo/calcDGtpt_RHS.m", "matTFA/thermo/calcDGis.m"],
+      "caution": "matTFA/convToTFA_selections.m line 100 hard-codes the kcal/mol gas constant with no unit branch, unlike convToTFA.m which branches on thermo_units"
+    },
+    "LC_variable_convention": "LC_<met>_<comp> is the NATURAL log of concentration in mol/L; matTFA/convToTFA_selections.m sets metLConc_lb = log(compMinConc) and metLConc_ub = log(compMaxConc). Verified numerically: ln(1e-11) = -25.328436 equals the LC_* lower bound in the HEAD model."
+  },
+  "compartment_conditions": {
+    "status": "RESOLVED - available twice and the two agree exactly",
+    "source_a": "model.CompartmentData embedded in GEM_Recon3_thermocurated_redHUMAN.mat",
+    "source_b": "Supplementary Table 10 of the paper (PDF saved and extracted with layout preserved)",
+    "agreement": "exact for every compartment on pH, membrane potential, ionic strength and concentration range",
+    "embedded_structure": {
+      "fields": ["membranePot", "compSymbolList", "compNameList", "pH", "ionicStr", "compMaxConc", "compMinConc", "compVolume"],
+      "list_length": 13,
+      "note": "CompartmentData lists 13 compartments (the standard matTFA list); Recon3D uses only 9 of them (c, e, g, i, l, m, n, r, x). Vacuole (v), pool (t), periplasm (p) and boundary (s) are present in the table but unused by Recon3D.",
+      "membranePot_convention": "a 13x13 matrix in mV indexed by compSymbolList; membranePot[i][j] is the potential from compartment i to compartment j and is antisymmetric (membranePot[c][m] = -155, membranePot[m][c] = +155). Supplementary Table 10's single 'delta-Psi [mV]' column is row 'c', i.e. potential referenced to the cytosol."
+    },
+    "table": [
+      {"symbol": "c", "name": "Cytosol", "pH": 7.2, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.54, "used_by_recon3d": true},
+      {"symbol": "m", "name": "Mitochondria", "pH": 8.0, "deltaPsi_from_cytosol_mV": -155, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.22, "used_by_recon3d": true},
+      {"symbol": "i", "name": "Inner Mitochondrial-Membrane space", "pH": 7.2, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": null, "used_by_recon3d": true},
+      {"symbol": "x", "name": "Peroxisome", "pH": 7.0, "deltaPsi_from_cytosol_mV": 12, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.01, "used_by_recon3d": true},
+      {"symbol": "g", "name": "Golgi Apparatus", "pH": 6.35, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.03, "used_by_recon3d": true},
+      {"symbol": "r", "name": "Endoplasmic Reticulum", "pH": 7.2, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.12, "used_by_recon3d": true},
+      {"symbol": "n", "name": "Nucleus", "pH": 7.2, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.06, "used_by_recon3d": true},
+      {"symbol": "l", "name": "Lysosome", "pH": 4.7, "deltaPsi_from_cytosol_mV": 19, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": 0.02, "used_by_recon3d": true},
+      {"symbol": "e", "name": "Extra-organism", "pH": 7.4, "deltaPsi_from_cytosol_mV": 30, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.1, "compVolume": null, "used_by_recon3d": true},
+      {"symbol": "v", "name": "Vacuole", "pH": 7.0, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": null, "used_by_recon3d": false},
+      {"symbol": "t", "name": "Pool", "pH": 7.0, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": null, "used_by_recon3d": false},
+      {"symbol": "p", "name": "Periplasm", "pH": 7.0, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": null, "used_by_recon3d": false},
+      {"symbol": "s", "name": "Boundary", "pH": 7.0, "deltaPsi_from_cytosol_mV": 0, "ionicStr_M": 0.15, "minConc_M": 1e-11, "maxConc_M": 0.08, "compVolume": null, "used_by_recon3d": false}
+    ],
+    "literature_citations_given_in_supplementary_table_10": {
+      "pH": ["Casey et al. Sensors and regulators of intracellular pH. Nature Reviews, 2010", "Alberts et al. Molecular Biology of the Cell, 4th ed, Garland Science, 2002"],
+      "membrane_potential_and_ionic_strength": ["Haraldsdottir et al. Quantitative Assignment of Reaction Directionality in a Multicompartmental Human Metabolic Reconstruction. Biophysical Journal, 2012"]
+    }
+  },
+  "generic_full_model_condition": {
+    "objective": {
+      "status": "RESOLVED",
+      "value": "maximise reaction 'biomass' ('Generic Human Biomass Reaction'), model.c index 4885 zero-based / 4886 MATLAB, osense = -1; the TFA objective vector model.f selects variable 'F_biomass'"
+    },
+    "medium": {
+      "status": "UNRESOLVED",
+      "what_was_looked_at": [
+        "model.lb / model.ub of all 10602 reactions in GEM_Recon3_thermocurated_redHUMAN.mat",
+        "all 1806 single-metabolite drain reactions identified from the S matrix column structure",
+        "all 1559 EX_-prefixed, 151 DM_-prefixed and 96 sink_-prefixed reactions",
+        "redhuman/get_redHUMAN_recon3.m (the only run file for Recon3)",
+        "redhuman README.rst, models/README.rst, data/README.rst, redhuman/GEMs/README.rst",
+        "a grep of every *.m in the redhuman repository for medium / uptake / growth-rate / DMEM / RPMI / glc terms"
+      ],
+      "measurement": "Every one of the 1401 open EX_ reactions sits at exactly lb = -100, ub = +100. The other 158 EX_ reactions are at lb = ub = 0, as are all 151 DM_ and all 96 sink_ reactions. The set of distinct lower bounds over all EX_ reactions is exactly {-100, 0}. There is not a single exception.",
+      "conclusion": "The full model as distributed carries a uniform wide-open default exchange envelope, not a physiological medium. No generic, documented, physiological full-model medium exists anywhere in the redhuman repository. This is a named unresolved input and must not be replaced by an invented medium.",
+      "non_drain_bound_exceptions": "Only 6 of 10602 reactions carry a bound pair outside {(-100,100), (0,100), (0,0)}: r1391, r1392, HMR_0482, HMR_3996 at (-100, 0), and ARTPLM1, ARTPLM2 at (0, 1). These are directionality/scaling curation, not a medium."
+    },
+    "physiological_baseline_growth_rate": {
+      "status": "UNRESOLVED for a generic condition",
+      "note": "The only growth figure in the repository is cell-line specific: data_Leukemia.mat bounds the variable 'biomass' to [0, 0.03536465206938496] (per hour, NCI-60 leukemia, from Jain et al. Science 2012). It must not be adopted as a generic baseline."
+    },
+    "ATP_maintenance": {
+      "status": "UNRESOLVED for the full model",
+      "note": "ATPM is unconstrained in the full model. data_Leukemia.mat bounds ATPM to [1.07, 100] but that is part of the cell-line condition, not a generic one."
+    }
+  },
+  "cell_line_condition_do_not_use_as_generic": {
+    "file": "cell_line_condition/data_Leukemia.mat",
+    "structure": "67 x 3 MATLAB cell array: column 1 = matTFA variable name, column 2 = lower bound, column 3 = upper bound",
+    "content": "24 EX_ flux bounds, EX_o2_e fixed at -2, ATPM [1.07, 100], biomass [0, 0.03536465206938496], and 40 LC_* natural-log concentration bounds",
+    "source_cited_by_the_repo": "Jain M. et al. Metabolite profiling identifies a key role for glycine in rapid cancer cell proliferation. Science 2012, 336(6084):1040-1044",
+    "already_baked_into": "models/recon3_redHUMAN_curated.mat and both reduced models, whose 33 constrained drains reproduce these values (e.g. EX_glc_D_e lb = -3.32302412861523, EX_gln_L_e lb = -0.63978624638464, EX_o2_e = -2, EX_lac_L_e ub = 3.779075242642615)",
+    "naming_trap": "data_Leukemia.mat spells the glucose drain EX_glc_e while the model spells it EX_glc_D_e; postprocessing/utilities/redHUMAN_minmax.m line 11 patches this with strrep"
+  },
+  "licence": {
+    "spdx": "Apache-2.0",
+    "copyright_line_as_stated_in_the_file": "Copyright 2019 Laboratory of Computational Systems Biotechnology, EPFL, Switzerland",
+    "redistribution": "Apache 2.0 permits redistribution and modification, in source or object form, with or without modification, provided recipients get a copy of the licence, modified files carry change notices, and existing copyright/patent/trademark/attribution notices are retained. No field-of-use restriction, no non-commercial clause, no share-alike. The LICENSE file is retained at repo_docs/LICENSE.",
+    "underlying_model_provenance_note": "The model derives from Recon3D (Brunk et al, Nat Biotechnol 2018, doi:10.1038/nbt.4072, recorded in the model's own PleaseCite field, obtained per the repo from https://www.vmh.life/files/reconstructions/Recon/3D.01/Recon3D_301.zip). Recon3D's own VMH terms were not retrieved in this session and are NOT covered by the redhuman Apache-2.0 grant.",
+    "supplementary_pdf": "Nature Communications is open access; this article's supplementary information is distributed under CC BY 4.0 per the journal's standard terms. The specific licence statement on the article page was not fetched in this session."
+  },
+  "not_a_pytfa_object": "CONFIRMED. Every candidate is a MATLAB v5 struct written by matTFA on MACI64, carrying matTFA-specific fields (A, constraintType, constraintNames, rhs, varNames, vartypes, var_lb, var_ub, f, objtype, types, CompartmentData, thermo_units, metDeltaGFstd, rxnDeltaGR, struct_cues). None is a pyTFA Python object and none is SBML. scipy.io.loadmat reads them directly; h5py was not needed because none is v7.3/HDF5.",
+  "solver_calls_made": "NONE. No optimisation, no FBA, no TFA, no .optimize(). All numbers above were read from files or measured from array contents."
+}

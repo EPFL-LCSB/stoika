@@ -1,0 +1,107 @@
+{
+  "agora2_paper": "https://doi.org/10.1038/s41587-022-01628-0",
+  "agora2_vs_2017_resources": {
+    "HighFiberDiet": {
+      "added": {
+        "EX_duri(e)": -1.0,
+        "EX_orot(e)": -1.0,
+        "EX_urea(e)": -1.0
+      },
+      "changed": {
+        "EX_na1(e)": [
+          -1.0,
+          -10.0
+        ]
+      },
+      "n_constraints": 178,
+      "removed": {
+        "EX_5aop(e)": -1.0,
+        "EX_anth(e)": -1.0,
+        "EX_avite1(e)": -1.0,
+        "EX_glyleu(e)": -2.0,
+        "EX_phyQ(e)": -1.0,
+        "EX_retinol(e)": -1.0,
+        "EX_thf(e)": -1.0,
+        "EX_vitd3(e)": -1.0
+      }
+    },
+    "WesternDiet": {
+      "added": {
+        "EX_duri(e)": -1.0,
+        "EX_orot(e)": -1.0,
+        "EX_urea(e)": -1.0
+      },
+      "changed": {
+        "EX_na1(e)": [
+          -1.0,
+          -10.0
+        ]
+      },
+      "n_constraints": 178,
+      "removed": {}
+    }
+  },
+  "application": "Match useDiet for an individual model: set all EX_ lower bounds to zero, then apply present literal-ID diet lower bounds; retain upper and nonexchange bounds. No added oxygen, no aliases, no source objective changes.",
+  "conditions": [
+    "western_anoxic",
+    "high_fiber_anoxic"
+  ],
+  "papers_commit": "66cd3db69759b231d1878ec73a71b4e558e9fe82",
+  "primary_paper": "https://doi.org/10.1038/nbt.3703",
+  "schema_version": 1,
+  "scope": "Published computational nutrient conditions, not an experimental validation or a human dietary dose model.",
+  "sources": [
+    {
+      "bytes": 3265,
+      "path": "data/media/diets/WesternDietAGORA2.txt",
+      "sha256": "2d656ee37438c68e9fa33a6d76bd4f1132b14bf73d5f8802fef50685b1568c2e",
+      "url": "https://raw.githubusercontent.com/opencobra/COBRA.papers/66cd3db69759b231d1878ec73a71b4e558e9fe82/2018_microbiomeModelingToolbox/input/WesternDietAGORA2.txt"
+    },
+    {
+      "bytes": 3256,
+      "path": "data/media/diets/HighFiberDietAGORA2.txt",
+      "sha256": "24b27ca0b4e67f0f5189edc3275956abae77f2500effac84b6fbba0bd0d21c14",
+      "url": "https://raw.githubusercontent.com/opencobra/COBRA.papers/66cd3db69759b231d1878ec73a71b4e558e9fe82/2018_microbiomeModelingToolbox/input/HighFiberDietAGORA2.txt"
+    },
+    {
+      "bytes": 3045,
+      "path": "data/media/diets/WesternDietAGORA_2017.txt",
+      "sha256": "77cef1f2c1934539c11f73ab6376e24601fe7a882dc7bd1b8cad96856d8edcf5",
+      "url": "https://raw.githubusercontent.com/opencobra/COBRA.papers/66cd3db69759b231d1878ec73a71b4e558e9fe82/2017_AGORA/WesternDietAGORA.txt"
+    },
+    {
+      "bytes": 3168,
+      "path": "data/media/diets/HighFiberDietAGORA_2017.txt",
+      "sha256": "6d992f25c82fc8f7038b8a21e3eae4b41f4ee2eb82d920fae32a787d3fa9f550",
+      "url": "https://raw.githubusercontent.com/opencobra/COBRA.papers/66cd3db69759b231d1878ec73a71b4e558e9fe82/2017_AGORA/HighFiberDietAGORA.txt"
+    },
+    {
+      "bytes": 352,
+      "path": "data/media/diets/input_README.txt",
+      "sha256": "6f3f3cf29b2a83171a80c71f9b54b013973d428d47fee72db720bbe15acc2219",
+      "url": "https://raw.githubusercontent.com/opencobra/COBRA.papers/66cd3db69759b231d1878ec73a71b4e558e9fe82/2018_microbiomeModelingToolbox/input/README.txt"
+    },
+    {
+      "bytes": 2582,
+      "path": "data/media/diets/useDiet.m",
+      "sha256": "f46b39b032ef2a6296d135cd88c0222a82a62923e4380d4a6891204c68c399f3",
+      "url": "https://raw.githubusercontent.com/opencobra/cobratoolbox/67c790dbac809d9d891fdbafc33e18c21fc9bddc/src/analysis/multiSpecies/microbiomeModelingToolbox/pairwiseInteractionModeling/useDiet.m"
+    },
+    {
+      "bytes": 3764119,
+      "path": "data/media/diets/AGORA2017_supplement.pdf",
+      "sha256": "82ab5d029f57a69c009c3da6be4f6245bc055f8d1cf7540effbc47ff51581fc0",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fnbt.3703/MediaObjects/41587_2017_BFnbt3703_MOESM2_ESM.pdf"
+    },
+    {
+      "bytes": 33706,
+      "path": "data/media/diets/individual_diet_tutorial.html",
+      "sha256": "9d696854218c5cb1f30c9f97570b702f319626862f755ab1e5256da65c969a97",
+      "url": "https://raw.githubusercontent.com/opencobra/cobratoolbox/67c790dbac809d9d891fdbafc33e18c21fc9bddc/documentation/source/_static/tutorials/analysis/simulateAGORAGrowthInDiets/tutorial_simulateAGORAGrowthInDiets.html"
+    }
+  ],
+  "toolbox_commit": "67c790dbac809d9d891fdbafc33e18c21fc9bddc",
+  "unit_basis": "Magnusdottir et al. 2017 Supplementary Table 12 (PDF page 29) explicitly defines individual-model diet uptake units; retain the author-maintained AGORA2 adaptations without numerical rescaling.",
+  "unit_caveat": "The 2018 folder README describes generic VMH Diet Designer human/day inputs. This study uses the separately named AGORA2 adaptations of the individual-model AGORA diets, not those generic community diet files.",
+  "units": "mmol gDW^-1 h^-1"
+}

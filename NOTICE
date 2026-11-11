@@ -1,0 +1,105 @@
+stoika
+Copyright 2025-2026 EPFL, Laboratory of Computational Systems Biotechnology
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+------------------------------------------------------------------------------
+Third-party data bundled under data/ and models/
+------------------------------------------------------------------------------
+
+The Apache License 2.0 above covers the stoika software. It does not relicense
+the third-party data files listed below, which keep their own terms. See
+models/README.md for every bundled file, its source, version, SHA-256 and
+licence.
+
+1. BiGG Models (models/e_coli/e_coli_core/model.json, tests/data/e_coli_core.json,
+   tests/data/e_coli_core.xml; iJO1366 in models/e_coli/iJO1366/, item 2, is a
+   BiGG reconstruction as well)
+
+   Copyright (c) 2019 The Regents of the University of California
+   All Rights Reserved
+
+   Permission to use, copy, modify and distribute any part of BiGG Models for
+   educational, research and non-profit purposes, without fee, and without a
+   written agreement is hereby granted, provided that the above copyright
+   notice, this paragraph and the following three paragraphs appear in all
+   copies.
+
+   Those desiring to incorporate BiGG Models into commercial products or use
+   for commercial purposes should contact the Technology Transfer &
+   Intellectual Property Services, University of California, San Diego, 9500
+   Gilman Drive, Mail Code 0910, La Jolla, CA 92093-0910, Ph: (858) 534-5815,
+   FAX: (858) 534-7345, e-mail: invent@ucsd.edu.
+
+   In no event shall the University of California be liable to any party for
+   direct, indirect, special, incidental, or consequential damages, including
+   lost profits, arising out of the use of this bigg database, even if the
+   University of California has been advised of the possibility of such
+   damage.
+
+   The BiGG Models provided herein is on an "as is" basis, and the University
+   of California has no obligation to provide maintenance, support, updates,
+   enhancements, or modifications. The University of California makes no
+   representations and extends no warranties of any kind, either implied or
+   express, including, but not limited to, the implied warranties of
+   merchantability or fitness for a particular purpose, or that the use of the
+   BiGG Models will not infringe any patent, trademark or other rights.
+
+   Source: https://bigg.ucsd.edu/license. King ZA et al., Nucleic Acids Res
+   44(D1):D515-D522 (2016), https://doi.org/10.1093/nar/gkv1049. iJO1366: Orth
+   JD et al., Mol Syst Biol 7:535 (2011), https://doi.org/10.1038/msb.2011.65.
+
+2. ETFL publication inputs for iJO1366 (models/e_coli/iJO1366/: model.json,
+   thermo.thermodb, compartments.json, lexicon.csv)
+
+   Acquired from https://github.com/EPFL-LCSB/etfl at commit
+   accb032560c71904f526b3fa27601a6f1f91a4ad, whose code is licensed under the
+   Apache License 2.0 (Copyright EPFL LCSB). Salvy P, Hatzimanikatis V, Nat
+   Commun 11:30 (2020), https://doi.org/10.1038/s41467-019-13818-7. A
+   data-specific licence for the bundled thermodynamic database
+   (DB_AlbertyUpdate) was not recorded.
+
+3. yETFL dataset and yeast-GEM v8.3.4 (models/yeast/yeast8.3.4/)
+
+   yETFL dataset v2 by Oftadeh O, Salvy P, Masid M, Curvat M, Miskovic L and
+   Hatzimanikatis V, https://doi.org/10.5281/zenodo.4778047, licensed under
+   Creative Commons Attribution 4.0 International
+   (https://creativecommons.org/licenses/by/4.0/). Parent model yeast-GEM
+   v8.3.4 (Lu H et al., Nat Commun 10:3586 (2019),
+   https://doi.org/10.1038/s41467-019-11581-3), CC BY 4.0. Changes: the curated
+   MATLAB model was converted to canonical JSON and its thermodynamic and
+   compartment data to the stoika JSON formats by acquisition scripts of the
+   authors' working repository (not distributed);
+   models/yeast/yeast8.3.4/PROVENANCE.json records the upstream files and
+   their SHA-256.
+
+4. redHUMAN thermodynamically curated Recon3D (models/human/recon3d/)
+
+   Copyright 2019 Laboratory of Computational Systems Biotechnology, EPFL,
+   Switzerland. Licensed under the Apache License 2.0
+   (https://github.com/EPFL-LCSB/redhuman, commit
+   323b00324d697e6df120f127ca55ca0cf0386aea). Masid M, Ataman M,
+   Hatzimanikatis V, Nat Commun 11:2821 (2020),
+   https://doi.org/10.1038/s41467-020-16549-2. Recon3D: Brunk E et al., Nat
+   Biotechnol 36:272-281 (2018), https://doi.org/10.1038/nbt.4072. Changes:
+   converted to canonical JSON (model, thermodynamic data, compartment data and
+   lexicon) by acquisition scripts of the authors' working repository (not
+   distributed); models/human/recon3d/PROVENANCE.json records the upstream
+   files and their SHA-256.
+
+5. eQuilibrator-derived thermodynamic data (models/e_coli/e_coli_core/
+   thermo.json)
+
+   Generated with eQuilibrator: Beber ME et al., Nucleic Acids Res
+   50(D1):D603-D609 (2022), https://doi.org/10.1093/nar/gkab1106. A licence
+   for the derived values was not recorded.
+
+6. data/media/yeast/yeast9_shipped_bounds.json lists the exchange bounds
+   shipped with yeast-GEM (yeast9), https://github.com/SysBioChalmers/yeast-GEM.
+
+Not bundled: the AGORA2 diet files (downloaded into data/media/diets/ by
+scripts/strata/cohort/acquire_conditions.py from the pinned URLs in
+data/media/diets/manifest.json) and the AGORA2 cohort models (in the data
+archive, data/archive/README.md) keep their own terms; models/README.md
+names their sources. AGORA2: Heinken A et al., Nat Biotechnol 41:1320-1331
+(2023), https://doi.org/10.1038/s41587-022-01628-0.

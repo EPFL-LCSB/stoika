@@ -1,0 +1,141 @@
+{
+  "name": "ecoli_m9_glucose",
+  "description": "M9 minimal medium with D-glucose as the sole carbon source, for the genome-scale E. coli K-12 MG1655 models iJO1366 and iML1515. The inorganic base reproduces the default open-exchange set shipped with both models (the in-silico M9 of Orth et al. 2011 and Monk et al. 2017): the M9 salts Na2HPO4/KH2PO4/NaCl/NH4Cl/MgSO4/CaCl2 plus the trace metals (Fe, Mn, Zn, Cu, Co, Ni, Mo, Se, W) that the biomass reaction requires, plus O2 for aerobic growth. Bound convention: every uptake-available component is opened to lower_bound = -100 mmol gDW^-1 h^-1, upper_bound = 0 (uptake-only); the three balancing species H2O, CO2 and H+ are bidirectional at [-100, +100]. The -100 is deliberately permissive ('model-centric') so that stoichiometry and thermodynamics determine the achievable physiology rather than a transport ceiling baked into the medium definition. It also carries the three trace organic cofactors biotin, cobalamin and thiamine (EX_btn_e, EX_cbl1_e, EX_thm_e): iML1515's and iJO1366's WT biomass reactions consume adenosylcobalamin (adocbl_c, coefficient -0.000223) and neither model has a de-novo corrin route, so without EX_cbl1_e the WT objective is exactly infeasible (mu = 0.0000, measured 2026-08-06). Components not listed are left to the workflow default. NOTE this is conditional on the application settings: it holds when the medium is applied with close_initial_exchanges='all_exchanges' (or 'uptakes_only'), which is what closes the model's own shipped-open exchanges first. Applied without that closing pass, any exchange the model ships open for uptake remains open and the medium is NOT the complete specification of what can be taken up. This medium is the LOW-DEGENERACY arm of a minimal/rich contrast: it offers exactly one carbon source, and therefore few alternative flux routes. Its inorganic base and its three trace organic cofactors are identical to ecoli_lb.json, so the two media differ only in carbon-source count.",
+  "exchange_constraints": [
+    {
+      "reaction_id": "EX_glc__D_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_o2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_nh4_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_pi_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_so4_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_ca2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_cl_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_k_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_mg2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_na1_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_fe2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_fe3_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_mn2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_zn2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_cu2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_cobalt2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_ni2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_mobd_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_sel_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_slnt_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_tungs_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_h2o_e",
+      "lower_bound": -100.0,
+      "upper_bound": 100.0
+    },
+    {
+      "reaction_id": "EX_co2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 100.0
+    },
+    {
+      "reaction_id": "EX_h_e",
+      "lower_bound": -100.0,
+      "upper_bound": 100.0
+    },
+    {
+      "reaction_id": "EX_btn_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_cbl1_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_thm_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    }
+  ]
+}

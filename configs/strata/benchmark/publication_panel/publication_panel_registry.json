@@ -1,0 +1,210 @@
+[
+  {
+    "case_id": "PUB_EC",
+    "display": "iJO1366 (ETFL)",
+    "organism": "E. coli",
+    "source_status": "publication-associated, historical byte identity unverified",
+    "publication_doi": "10.1038/s41467-019-13818-7",
+    "scope": "metabolic backbone, pre-expression",
+    "objective_provenance": "declared by the source's own code: paper_iJO1366_models.py:49 growth_reaction_id = 'BIOMASS_Ec_iJO1366_WT_53p95M', applied at :66",
+    "canonical_path": "models/e_coli/iJO1366/model.json",
+    "canonical_sha256": "60f4f6b87bbed1289441818069ef316339544314fe42508bd4905d3892ccc193",
+    "canonical_bytes": 1240599,
+    "reactions": 2583,
+    "metabolites": 1805,
+    "genes": 1367,
+    "compartments": [
+      "c",
+      "e",
+      "p"
+    ],
+    "n_compartments": 3,
+    "stoichiometric_nnz": 10183,
+    "objective_reactions": [
+      "BIOMASS_Ec_iJO1366_WT_53p95M"
+    ],
+    "objective_direction": "max",
+    "objective_coefficients": {
+      "BIOMASS_Ec_iJO1366_WT_53p95M": 1.0
+    },
+    "n_boundary_reactions": 330,
+    "n_open_uptakes": 25,
+    "n_reversible": 636,
+    "bound_magnitude_max": 1000.0,
+    "maintenance_bounds": {
+      "ATPM": [
+        3.15,
+        1000.0
+      ]
+    },
+    "reader_load_seconds_reference": 1.0905717425048351,
+    "figure2_bound_intervention": {
+      "state": "selected",
+      "reaction": "EX_glc__D_e",
+      "rule": "largest-magnitude finite active carbon-bearing uptake that is strictly inside the model's open bound envelope; ties broken by lexicographically smallest id; new lower bound = 0.8 x old (20 % tightening of magnitude, sign preserved)",
+      "sign_convention": "negative lower bound = uptake into the cell",
+      "old_bounds": [
+        -10.0,
+        1000.0
+      ],
+      "new_bounds": [
+        -8.0,
+        100.0
+      ],
+      "n_candidates": 2,
+      "all_candidates": {
+        "EX_glc__D_e": -10.0,
+        "EX_cbl1_e": -0.01
+      },
+      "runner_up": "EX_cbl1_e",
+      "metabolites": {
+        "glc__D_e": "C6H12O6"
+      },
+      "ceiling_note": "upper bound brought onto the declared footing (arch_medium.MAX_ABS_BOUND); 1000 was the placeholder the published file ships with"
+    },
+    "figure2_objective_intervention": {
+      "state": "selected",
+      "reaction": "ATPM",
+      "rule": "first available entry of ('ATPM', 'ATPS4rpp', 'r_4046', 'DM_atp_c_')",
+      "from_preference_list": true
+    }
+  },
+  {
+    "case_id": "PUB_SC",
+    "display": "Yeast8.3.4 (yETFL curated)",
+    "organism": "S. cerevisiae",
+    "source_status": "publication-associated, historical byte identity unverified. Y8_3_4_mod_curated.mat was obtained by the owner from Zenodo deposit 10.5281/zenodo.4778047 on 2026-09-11 and placed on this machine by hand, zenodo.org being unreachable from here. It SUPERSEDES the upstream parent yeast-GEM v8.3.4 that stood in for it as SUB_SC: 3969 reactions against the parent's 3991, and a 15th compartment 'im' holding one metabolite h_i.",
+    "publication_doi": "10.1038/s41467-021-25158-6",
+    "scope": "the publication's own curated metabolic input, pre-expression",
+    "objective_provenance": "declared by the source's own code: helper_gen_models_yeast.py:66 growth_reaction_id = 'r_4041', applied at :99. The .mat itself carries no objective coefficient",
+    "canonical_path": "models/yeast/yeast8.3.4/model.json",
+    "canonical_sha256": "377cc14c0868f981baad67886f40bcc063f8c718c8af89fdc40f65d00180651a",
+    "canonical_bytes": 1483229,
+    "reactions": 3969,
+    "metabolites": 2670,
+    "genes": 0,
+    "compartments": [
+      "c",
+      "ce",
+      "e",
+      "er",
+      "erm",
+      "g",
+      "gm",
+      "im",
+      "lp",
+      "m",
+      "mm",
+      "n",
+      "p",
+      "v",
+      "vm"
+    ],
+    "n_compartments": 15,
+    "stoichiometric_nnz": 14909,
+    "objective_reactions": [
+      "r_4041"
+    ],
+    "objective_direction": "max",
+    "objective_coefficients": {
+      "r_4041": 1.0
+    },
+    "n_boundary_reactions": 246,
+    "n_open_uptakes": 16,
+    "n_reversible": 1624,
+    "bound_magnitude_max": 1000.0,
+    "maintenance_bounds": {
+      "r_4046": [
+        0.7,
+        0.7
+      ]
+    },
+    "reader_load_seconds_reference": 1.2336909445002675,
+    "figure2_bound_intervention": {
+      "state": "selected",
+      "reaction": "r_1714",
+      "rule": "largest-magnitude finite active carbon-bearing uptake that is strictly inside the model's open bound envelope; ties broken by lexicographically smallest id; new lower bound = 0.8 x old (20 % tightening of magnitude, sign preserved)",
+      "sign_convention": "negative lower bound = uptake into the cell",
+      "old_bounds": [
+        -1.0,
+        1000.0
+      ],
+      "new_bounds": [
+        -0.8,
+        100.0
+      ],
+      "n_candidates": 1,
+      "all_candidates": {
+        "r_1714": -1.0
+      },
+      "runner_up": null,
+      "metabolites": {
+        "s_0563_e": "C6H12O6"
+      },
+      "ceiling_note": "upper bound brought onto the declared footing (arch_medium.MAX_ABS_BOUND); 1000 was the placeholder the published file ships with"
+    },
+    "figure2_objective_intervention": {
+      "state": "selected",
+      "reaction": "r_4046",
+      "rule": "first available entry of ('ATPM', 'ATPS4rpp', 'r_4046', 'DM_atp_c_')",
+      "from_preference_list": true
+    }
+  },
+  {
+    "case_id": "PUB_HS",
+    "display": "Recon3D (redHUMAN, thermocurated)",
+    "organism": "H. sapiens",
+    "source_status": "publication-associated, historical byte identity unverified",
+    "publication_doi": "10.1038/s41467-020-16549-2",
+    "scope": "full thermodynamically curated model, before redGEM/lumpGEM reduction",
+    "objective_provenance": "objective coefficient carried in the .mat itself",
+    "canonical_path": "models/human/recon3d/model.json",
+    "canonical_sha256": "0926a84bd72f5a49b27f0cc9976b7b7858670ae98fa48e2e839845dfeacc066b",
+    "canonical_bytes": 2959801,
+    "reactions": 10602,
+    "metabolites": 5835,
+    "genes": 0,
+    "compartments": [
+      "c",
+      "e",
+      "g",
+      "i",
+      "l",
+      "m",
+      "n",
+      "r",
+      "x"
+    ],
+    "n_compartments": 9,
+    "stoichiometric_nnz": 40776,
+    "objective_reactions": [
+      "biomass"
+    ],
+    "objective_direction": "max",
+    "objective_coefficients": {
+      "biomass": 1.0
+    },
+    "n_boundary_reactions": 1806,
+    "n_open_uptakes": 1401,
+    "n_reversible": 4924,
+    "bound_magnitude_max": 100.0,
+    "maintenance_bounds": {
+      "ATPM": [
+        0.0,
+        100.0
+      ]
+    },
+    "reader_load_seconds_reference": 4.155649568885565,
+    "figure2_bound_intervention": {
+      "state": "absent",
+      "reason": "the source supplies no finite active carbon-bearing uptake bound; no medium was invented to create one",
+      "n_candidates": 0
+    },
+    "figure2_objective_intervention": {
+      "state": "selected",
+      "reaction": "ATPM",
+      "rule": "first available entry of ('ATPM', 'ATPS4rpp', 'r_4046', 'DM_atp_c_')",
+      "from_preference_list": true
+    }
+  }
+]

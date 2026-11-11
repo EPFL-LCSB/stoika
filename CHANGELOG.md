@@ -1,0 +1,28 @@
+# Changelog
+
+All notable changes to stoika are documented in this file.
+
+## 0.1.0a2 - STRATA snapshot (unreleased)
+
+First STRATA content in stoika.
+
+- The Python package is named `stoika` (it was developed as `pytfa_next`).
+  Imports, entry points (`stoika-convert-thermodb`,
+  `stoika-build-thermodb-from-equilibrator`, `stoika-annotate-model`) and
+  environment variables (`STOIKA_*`) were renamed accordingly.
+- STRATA engine: metabolic model, stored optimization problem and solver
+  model as separate layers; FBA and TFA formulations; Gurobi and CPLEX
+  adapters; variability analysis.
+- `examples/strata/`: the examples cited by the paper, including Listing 1
+  (`medium_bounds.py`).
+- `tutorials/strata/`: five numbered tutorials on the E. coli core model, as
+  jupytext sources and executed notebooks.
+- `scripts/strata/`: one script per figure and table of the paper
+  (`figures/`), the construction and solve benchmark (`benchmark/`) and the
+  AGORA2 cohort harness (`cohort/`); `configs/strata/` holds the registries
+  and policies they read. See `docs/strata/README.md`.
+- `models/`: the E. coli core model and the three publication models
+  (iJO1366, Yeast8.3.4 as curated for yETFL, Recon3D as curated for
+  redHUMAN), each with its thermodynamic and compartment data
+  (`models/README.md`, `NOTICE`). `data/media/`: media and the diet download
+  manifest. `data/archive/`: download target of the Zenodo data archive.

@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "utc": "2026-10-03T15:55:34.637276+00:00",
+  "policy_sha256": "6386f57b6122bcc1ccb94571669a3cdb7c82a21c901c664df86c30f255f03c13",
+  "reviewed_by": [
+    "root",
+    "use_cases"
+  ],
+  "review_scope": "Fresh100MAT/CRC/canonicalsource, completeeightarm grid, identicalC2numericalpaths, independentfullflux/paritygates, nativepreparation/reloadboundary andtechnical-only pairedscreenstatistics."
+}

@@ -1,0 +1,192 @@
+{
+    "c": {
+        "name": "Cytosol",
+        "pH": 7.2,
+        "ionicStr": 0.15,
+        "potential": -30.0,
+        "membranePot": {
+            "c": 0.0,
+            "e": -30.0,
+            "g": 0.0,
+            "i": 0.0,
+            "l": -19.0,
+            "m": 155.0,
+            "n": 15.0,
+            "r": 0.0,
+            "x": -12.0
+        },
+        "symbol": "c",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "psi_c - psi_e = -30 mV (Han 2008, cytosol negative). Magnitude and sign unchanged from the previous revision -- this is the value the file already declared.",
+        "schema_note": "Potentials are stated absolutely (mV, psi_e = 0) and membranePot is their exact difference matrix, membranePot[X][Y] = psi_X - psi_Y. The previous revision stated only differences and left every organelle's row against 'e' at 0 while its row against 'c' carried a real value, so 150 ordered triples failed to close (c->e -30, e->g 0, g->c 0 sums to -30, not 0). ThermoModel._load_compartment_data resolves psi by iterating psi_src = psi_dest + membranePot[src][dest]; with an inconsistent matrix that iteration has no fixed point and settles wherever its key order leaves it. It settled at psi_e = -150 mV and psi_c = -131 mV, i.e. a plasma-membrane difference of +19 mV where this file declares -30 mV. 1421 of the 1897 charge-balanced cross-compartment Recon3D reactions carrying non-zero electrical work came out with the wrong SIGN. The loader said so ('Could not resolve all compartment potentials ... inconsistently defined') and nothing read it."
+    },
+    "e": {
+        "name": "Extracellular (culture medium / plasma)",
+        "pH": 7.4,
+        "ionicStr": 0.15,
+        "potential": 0.0,
+        "membranePot": {
+            "c": 30.0,
+            "e": 0.0,
+            "g": 30.0,
+            "i": 30.0,
+            "l": 11.0,
+            "m": 185.0,
+            "n": 45.0,
+            "r": 30.0,
+            "x": 18.0
+        },
+        "symbol": "e",
+        "c_max": 0.1,
+        "c_min": 1e-08,
+        "potential_note": "Reference compartment: psi_e = 0 by convention."
+    },
+    "g": {
+        "name": "Golgi apparatus",
+        "pH": 6.4,
+        "ionicStr": 0.15,
+        "potential": -30.0,
+        "membranePot": {
+            "c": 0.0,
+            "e": -30.0,
+            "g": 0.0,
+            "i": 0.0,
+            "l": -19.0,
+            "m": 155.0,
+            "n": 15.0,
+            "r": 0.0,
+            "x": -12.0
+        },
+        "symbol": "g",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "No characterised potential difference from the cytosol in this data set; held at psi_c. Declared 0 in the previous revision and left at 0 -- the Golgi lumen potential is not settled in the literature and closing the matrix does not require a call on it."
+    },
+    "i": {
+        "name": "Mitochondrial intermembrane space",
+        "pH": 7.2,
+        "ionicStr": 0.15,
+        "potential": -30.0,
+        "membranePot": {
+            "c": 0.0,
+            "e": -30.0,
+            "g": 0.0,
+            "i": 0.0,
+            "l": -19.0,
+            "m": 155.0,
+            "n": 15.0,
+            "r": 0.0,
+            "x": -12.0
+        },
+        "symbol": "i",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "Held at psi_c: the outer mitochondrial membrane carries porin and is freely permeable to ions, so the intermembrane space is at cytosolic potential and pH (Porcelli 2005). The whole inner-membrane \u0394\u03a8 therefore sits on the i/m pair, which is where the electron transport chain and ATP synthase are written in Recon3D."
+    },
+    "l": {
+        "name": "Lysosome",
+        "pH": 4.7,
+        "ionicStr": 0.15,
+        "potential": -11.0,
+        "membranePot": {
+            "c": 19.0,
+            "e": -11.0,
+            "g": 19.0,
+            "i": 19.0,
+            "l": 0.0,
+            "m": 174.0,
+            "n": 34.0,
+            "r": 19.0,
+            "x": 7.0
+        },
+        "symbol": "l",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "psi_l - psi_c = +19 mV, lysosomal lumen positive (Mindell 2012). POLARITY DELIBERATELY UNCHANGED. The lumen-positive reading is contested -- parts of the literature put the lysosome lumen-negative -- so it is left exactly as the previous revision declared it. Nothing in the 2026-08-09 repair depends on it."
+    },
+    "m": {
+        "name": "Mitochondrial matrix",
+        "pH": 8.0,
+        "ionicStr": 0.15,
+        "potential": -185.0,
+        "membranePot": {
+            "c": -155.0,
+            "e": -185.0,
+            "g": -155.0,
+            "i": -155.0,
+            "l": -174.0,
+            "m": 0.0,
+            "n": -140.0,
+            "r": -155.0,
+            "x": -167.0
+        },
+        "symbol": "m",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "psi_m - psi_c = -155 mV, matrix negative (Llopis 1998; -150 to -180 mV across mammalian inner mitochondrial membranes). SIGN CORRECTED 2026-08-09: the previous revision wrote membranePot[m][c] = +155, which puts the matrix 155 mV POSITIVE and makes Recon3D's ATP synthase (ATPS4mi, 4 H+ in from the intermembrane space, bounded (0, 1000) so forward-only) endergonic at Delta_r G'o = +76.8 kJ/mol. Matrix-negative gives -42.8 kJ/mol. The literature value -155 mV is quoted as inside-minus-outside, so it belongs in membranePot[m][c], not in membranePot[c][m]. This is the same transposition corrected in yeast.json on 2026-08-08, where r_0226 moved from +75.9 to -28.3 kJ/mol."
+    },
+    "n": {
+        "name": "Nucleus",
+        "pH": 7.4,
+        "ionicStr": 0.15,
+        "potential": -45.0,
+        "membranePot": {
+            "c": -15.0,
+            "e": -45.0,
+            "g": -15.0,
+            "i": -15.0,
+            "l": -34.0,
+            "m": 140.0,
+            "n": 0.0,
+            "r": -15.0,
+            "x": -27.0
+        },
+        "symbol": "n",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "psi_n - psi_c = -15 mV, nucleoplasm negative (Mazzanti 2001, measured in animal cells). SIGN CORRECTED 2026-08-09, separately from the matrix and for the same reason: the previous revision wrote membranePot[n][c] = +15, transposing an inside-minus-outside measurement. yeast.json took the same correction on 2026-08-08. Affects 51 Recon3D reactions."
+    },
+    "r": {
+        "name": "Endoplasmic reticulum",
+        "pH": 7.2,
+        "ionicStr": 0.15,
+        "potential": -30.0,
+        "membranePot": {
+            "c": 0.0,
+            "e": -30.0,
+            "g": 0.0,
+            "i": 0.0,
+            "l": -19.0,
+            "m": 155.0,
+            "n": 15.0,
+            "r": 0.0,
+            "x": -12.0
+        },
+        "symbol": "r",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "No characterised potential difference from the cytosol in this data set; held at psi_c, as the previous revision declared."
+    },
+    "x": {
+        "name": "Peroxisome",
+        "pH": 7.0,
+        "ionicStr": 0.15,
+        "potential": -18.0,
+        "membranePot": {
+            "c": 12.0,
+            "e": -18.0,
+            "g": 12.0,
+            "i": 12.0,
+            "l": -7.0,
+            "m": 167.0,
+            "n": 27.0,
+            "r": 12.0,
+            "x": 0.0
+        },
+        "symbol": "x",
+        "c_max": 0.08,
+        "c_min": 1e-06,
+        "potential_note": "psi_x - psi_c = +12 mV, peroxisomal lumen positive (Drago 2008, -10 to -15 mV cytosol-to-lumen). POLARITY DELIBERATELY UNCHANGED, for the same reason as the lysosome: the sign is contested and the matrix closes either way."
+    }
+}

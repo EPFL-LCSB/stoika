@@ -1,0 +1,22 @@
+{
+  "state": "passed",
+  "policy_sha256": "39dada413b1f26f63c8e24b2e47b66ef3a6fdb96e0b20b3969f9a4e792b95b69",
+  "hook_preflight_sha256": "5a1b03d5d963d6587a92e91853b7d419aa104a18205be3f425cbe6752af757c2",
+  "review_date": "2026-10-04",
+  "reviewers": [
+    "root",
+    "architecture_audit",
+    "use_cases"
+  ],
+  "scope": "Exactly20trials,100models,3conditions,4strategies,5pairedblocks; scientific gates and execution-local memory instrumentation independently reviewed; no automatic extension.",
+  "checks": [
+    "420dependencies and complete402production source set",
+    "218source hashes and fresh100MAT/CRC/parity gates",
+    "historical numeric producers unchanged; reviewed FVAapplication source delta",
+    "four explicit time boundaries and paired native preparation/reload",
+    "VmHWM heavy-parent and final-write hook regression",
+    "all saved full witnesses and status/scalar grid audited",
+    "exclusive coordinator lock before manifest mutation",
+    "no favorable-case filtering or technical replacement"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+    "c": {
+        "name": "Cytosol",
+        "pH": 7.6,
+        "ionicStr": 0.25,
+        "membranePot": {
+            "c": 0,
+            "p": -150,
+            "e": -150
+        },
+        "symbol": "c",
+        "c_max": 0.1,
+        "c_min": 1e-06
+    },
+    "p": {
+        "name": "Periplasm",
+        "pH": 7.0,
+        "ionicStr": 0.25,
+        "membranePot": {
+            "c": 150,
+            "p": 0,
+            "e": 0
+        },
+        "symbol": "p",
+        "c_max": 0.1,
+        "c_min": 1e-06
+    },
+    "e": {
+        "name": "Extracellular (M9 medium)",
+        "pH": 7.0,
+        "ionicStr": 0.25,
+        "membranePot": {
+            "c": 150,
+            "p": 0,
+            "e": 0
+        },
+        "symbol": "e",
+        "c_max": 0.1,
+        "c_min": 1e-08
+    }
+}

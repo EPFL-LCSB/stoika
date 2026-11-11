@@ -1,0 +1,16 @@
+{
+  "state": "passed",
+  "created_utc": "2026-10-19T09:02:10.008253+00:00",
+  "policy_sha256": "d38787c9245e50c436a68b4aca013a999e308332ebffbdce37eb0826c444456b",
+  "reviewer": "Independent query_budget_reviewer plus root protocol/source review",
+  "reviewed_source_sha256": {
+    "scripts/strata/cohort_query_budget_v1/run_pilot.py": "d85183c26d201ddd6d96ac5acf55bea9a0b56bc23f3dbe303494942041e96a78",
+    "scripts/strata/cohort_query_budget_v1/analyze_pilot.py": "58204a00dd12db3fe069dbbef303d893ad304ebf8da614283994450297c45e0c",
+    "scripts/strata/cohort_query_budget_v1/check_protocol.py": "b72fe0a179e4fe080efa2b0d2de4b76530fa83ea0fb9f2ac016332d30b9cb510",
+    "docs/strata/evidence/cohort_query_budget_v1/PROTOCOL.md": "68a180f748976a4ee73bbb8ebabc1fc650ab9cee5194bc48af2bac62e60fdf9d"
+  },
+  "packaging_amendment_review": "Explicitly recorded pyproject/lock provenance only; numerical helper hashes unchanged; failed solver-free preparation retained",
+  "authorized_execution": "16-worker four-model smoke; 48 full workers only after complete independent smoke parity",
+  "user_authorization": "User authorized query-budget analysis and revised Sigma drafts, resumed 19 October 2026",
+  "native_models_before_gate": 0
+}

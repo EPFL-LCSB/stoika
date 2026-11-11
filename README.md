@@ -152,3 +152,21 @@ The full license text is included in the repository's `LICENSE` file. Third-part
 ---
 
 Developed at the **Laboratory of Computational Systems Biotechnology, EPFL, Switzerland**.
+
+## STRATA
+
+STRATA (Joly and Hatzimanikatis, in preparation) separates a flux-analysis study
+into three layers that can each be inspected and edited: the metabolic model,
+the stored optimization problem (FBA linear program or TFA mixed-integer
+program) and the solver model. It is the first stoika component.
+
+```bash
+python -m pip install ".[gurobi]"
+python examples/strata/medium_bounds.py      # Listing 1 of the paper
+```
+
+* Guide, figure-to-script map and reproduction notes: [docs/strata/README.md](docs/strata/README.md)
+* Tutorials (notebooks): [tutorials/strata/](tutorials/strata/)
+* Examples: [examples/strata/](examples/strata/)
+* Bundled models and their licences: [models/README.md](models/README.md), [NOTICE](NOTICE)
+* How to cite: [CITATION.cff](CITATION.cff)

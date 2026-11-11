@@ -1,0 +1,1157 @@
+{
+  "schema_version": 1,
+  "state": "frozen_before_timing",
+  "purpose": "feasibility of distinct-model LP capability screening; no clinical or experimental validation claim",
+  "source_registry": "configs/strata/cohort/original/cohort_registry.json",
+  "source_registry_sha256": "365d35e665d7b9cb15f1d4a817a5b880125b60df7995fd0382127716a5925c76",
+  "models": [
+    {
+      "model_id": "Abiotrophia_defectiva_ATCC_49176",
+      "canonical_path": "data/cohort/original/canonical/Abiotrophia_defectiva_ATCC_49176.json",
+      "canonical_sha256": "4a776ca843f467d5e2e6ddf449a7a6e90522c1839169fc6db6767427d145cdc6",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass087": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1048,
+      "metabolites": 965
+    },
+    {
+      "model_id": "Acidaminococcus_fermentans_DSM_20731",
+      "canonical_path": "data/cohort/original/canonical/Acidaminococcus_fermentans_DSM_20731.json",
+      "canonical_sha256": "fbb8ca06ee6c82021b2ac77c25c43ecc430ba5c026b042964894e68ebd9aff99",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass400": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 1231,
+      "metabolites": 1163
+    },
+    {
+      "model_id": "Akkermansia_muciniphila_ATCC_BAA_835",
+      "canonical_path": "data/cohort/original/canonical/Akkermansia_muciniphila_ATCC_BAA_835.json",
+      "canonical_sha256": "8eb6eb78c727bb29e397d59cd3fb69e9b1caea3fe62bd633f759ea01080a0282",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass345": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1215,
+      "metabolites": 1105
+    },
+    {
+      "model_id": "Alistipes_finegoldii_DSM_17242",
+      "canonical_path": "data/cohort/original/canonical/Alistipes_finegoldii_DSM_17242.json",
+      "canonical_sha256": "52e4045a160182e1cbb56fec27083dd3ee7384bf438ad5faa262e746d65cdb35",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass406": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1253,
+      "metabolites": 1149
+    },
+    {
+      "model_id": "Anaerostipes_caccae_DSM_14662",
+      "canonical_path": "data/cohort/original/canonical/Anaerostipes_caccae_DSM_14662.json",
+      "canonical_sha256": "da27d36ea2d07079a9c319234ae9bfa01f1439f3c2c193b0b25e10acfe5e6808",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass525": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 1174,
+      "metabolites": 1080
+    },
+    {
+      "model_id": "Bacteroides_acidifaciens_1e8A",
+      "canonical_path": "data/cohort/original/canonical/Bacteroides_acidifaciens_1e8A.json",
+      "canonical_sha256": "34f52feb5024ed8ae43388f43fb7bd725ca41a38b7a25df0687e53dc02a9199a",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1072,
+      "metabolites": 1032
+    },
+    {
+      "model_id": "Bifidobacterium_adolescentis_ATCC_15703",
+      "canonical_path": "data/cohort/original/canonical/Bifidobacterium_adolescentis_ATCC_15703.json",
+      "canonical_sha256": "804acaeb18005489ebd73c0ce7ece3ec7fdabb643e838c23a0b1b3e141ab717e",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass345": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1053,
+      "metabolites": 946
+    },
+    {
+      "model_id": "Blautia_coccoides_YL58",
+      "canonical_path": "data/cohort/original/canonical/Blautia_coccoides_YL58.json",
+      "canonical_sha256": "649747cf148830d5553576b8ca6bbd1f07393b729f8e369dd2bf51e0f48eb6f9",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1130,
+      "metabolites": 1022
+    },
+    {
+      "model_id": "Clostridium_acetobutylicum_ATCC_824",
+      "canonical_path": "data/cohort/original/canonical/Clostridium_acetobutylicum_ATCC_824.json",
+      "canonical_sha256": "b29fc028552e843edd3f55592cf33b0909e1c5ea48d32e77192c582f8bbd88f7",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass028": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 1341,
+      "metabolites": 1195
+    },
+    {
+      "model_id": "Collinsella_aerofaciens_ATCC_25986",
+      "canonical_path": "data/cohort/original/canonical/Collinsella_aerofaciens_ATCC_25986.json",
+      "canonical_sha256": "71e9f71a3f910bf6a54c5b7484a27691f831f25da6dad90dd1750a902ade1909",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass524": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 886,
+      "metabolites": 832
+    },
+    {
+      "model_id": "Coprococcus_catus_ERR2221258",
+      "canonical_path": "data/cohort/original/canonical/Coprococcus_catus_ERR2221258.json",
+      "canonical_sha256": "6a13332d0e5d9e4e565a8831986b99bd6eaf02629988aa7dbc8b149340d53e7e",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 1064,
+      "metabolites": 996
+    },
+    {
+      "model_id": "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578",
+      "canonical_path": "data/cohort/original/canonical/Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578.json",
+      "canonical_sha256": "f17d9074ab7a433580053929474ce621ce5817960da52ab44facfe296d4b1c0a",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1252,
+      "metabolites": 1123
+    },
+    {
+      "model_id": "Eggerthella_lenta_1160AFAA",
+      "canonical_path": "data/cohort/original/canonical/Eggerthella_lenta_1160AFAA.json",
+      "canonical_sha256": "e3fe9f4980531d7b54d6e7986260a57a86804a6d4c92b6182c4ca788ba1fa86b",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1150,
+      "metabolites": 1174
+    },
+    {
+      "model_id": "Enterococcus_asini_ATCC_700915",
+      "canonical_path": "data/cohort/original/canonical/Enterococcus_asini_ATCC_700915.json",
+      "canonical_sha256": "dd9c37ef78fd1c0d3ed77772d0179c0c869f6a7022277e8d010ee54e4e42c84c",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass174": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1198,
+      "metabolites": 1081
+    },
+    {
+      "model_id": "Escherichia_albertii_EC06_170",
+      "canonical_path": "data/cohort/original/canonical/Escherichia_albertii_EC06_170.json",
+      "canonical_sha256": "60acc8f5845dff34c75dca6934db4b2143383106b6ceb2c778b26598cb62b97b",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1661,
+      "metabolites": 1385
+    },
+    {
+      "model_id": "Eubacterium_biforme_DSM_3989",
+      "canonical_path": "data/cohort/original/canonical/Eubacterium_biforme_DSM_3989.json",
+      "canonical_sha256": "3628a1e5cc5a9c1eb05c4b2920b73ff568e2dabb5667bdb88b89aaa6744e2158",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass525": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 849,
+      "metabolites": 841
+    },
+    {
+      "model_id": "Faecalibacterium_cf_ERR1022328",
+      "canonical_path": "data/cohort/original/canonical/Faecalibacterium_cf_ERR1022328.json",
+      "canonical_sha256": "655118ddd05fdd4f9568d9d8f0f25887dbb10d6fc161c412538567d7c021f891",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 973,
+      "metabolites": 913
+    },
+    {
+      "model_id": "Fusobacterium_gonidiaformans_3_1_5R",
+      "canonical_path": "data/cohort/original/canonical/Fusobacterium_gonidiaformans_3_1_5R.json",
+      "canonical_sha256": "f509bed50a5d5ffbfcc8da6effd99cab3b2eed452a9f92db84b33a7b72bc508b",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass525": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 1095,
+      "metabolites": 1051
+    },
+    {
+      "model_id": "Lactobacillus_acidipiscis_ACA_DC_1533",
+      "canonical_path": "data/cohort/original/canonical/Lactobacillus_acidipiscis_ACA_DC_1533.json",
+      "canonical_sha256": "eaccccb4ed3fa87aedd7be841bb6ad4910bcbcdb946f4a9b7383c82cf5d7b414",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 953,
+      "metabolites": 868
+    },
+    {
+      "model_id": "Methanobrevibacter_ruminantium_M1",
+      "canonical_path": "data/cohort/original/canonical/Methanobrevibacter_ruminantium_M1.json",
+      "canonical_sha256": "89f7adcf2d90eafbd38f64c847284d5781c2416a91f6eb6ef259b9a453e53d76",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass246": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 753,
+      "metabolites": 806
+    },
+    {
+      "model_id": "Parabacteroides_chinchillae_DSM_29073",
+      "canonical_path": "data/cohort/original/canonical/Parabacteroides_chinchillae_DSM_29073.json",
+      "canonical_sha256": "391b3a83d3d46352a85bd599562591e29016e91ac06c9a690827e23ec3d0451d",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1082,
+      "metabolites": 1029
+    },
+    {
+      "model_id": "Prevotella_albensis_DSM_11370",
+      "canonical_path": "data/cohort/original/canonical/Prevotella_albensis_DSM_11370.json",
+      "canonical_sha256": "363a089f0370e95f468b451ca9eaef4f5e3734ab57ed2b36bea6ed22550d8764",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass277": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1085,
+      "metabolites": 1048
+    },
+    {
+      "model_id": "Roseburia_faecis_ERR1022321",
+      "canonical_path": "data/cohort/original/canonical/Roseburia_faecis_ERR1022321.json",
+      "canonical_sha256": "cbf04f85f2c777e8dde8e1b6c09993d2f6de74cb35f3fed15519df8becdc4614",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "bio1": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "selected",
+          "coefficients": {
+            "EX_but(e)": 1.0
+          },
+          "reaction": "EX_but(e)",
+          "exchange_coefficient": -1.0
+        }
+      ],
+      "reactions": 1039,
+      "metabolites": 960
+    },
+    {
+      "model_id": "Ruminococcus_albus_7",
+      "canonical_path": "data/cohort/original/canonical/Ruminococcus_albus_7.json",
+      "canonical_sha256": "a7e30f583e2189659b54aa9e7bb1af371aaca02f5bcff024cf249d961c9a4945",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass167": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 2009,
+      "metabolites": 1753
+    },
+    {
+      "model_id": "Veillonella_atypica_ACS_049_V_Sch6",
+      "canonical_path": "data/cohort/original/canonical/Veillonella_atypica_ACS_049_V_Sch6.json",
+      "canonical_sha256": "8c40a3e27497a79edcbbfe1f9c077767c9e768a9fcfae09f3d6d8b0085056405",
+      "queries": [
+        {
+          "name": "growth",
+          "coefficients": {
+            "biomass116": 1.0
+          },
+          "state": "selected"
+        },
+        {
+          "name": "acetate",
+          "state": "selected",
+          "coefficients": {
+            "EX_ac(e)": 1.0
+          },
+          "reaction": "EX_ac(e)",
+          "exchange_coefficient": -1.0
+        },
+        {
+          "name": "butyrate",
+          "state": "unavailable",
+          "reason": "no_unique_prespecified_exchange",
+          "candidate_ids": [
+            "EX_but(e)",
+            "EX_but_e",
+            "EX_but[e]",
+            "EX_but_e_"
+          ]
+        }
+      ],
+      "reactions": 1260,
+      "metabolites": 1169
+    }
+  ],
+  "exclusions": [],
+  "source_conditions": "source canonical bounds and biomass objective unchanged; source conversion excluded",
+  "query_budgets": [
+    1,
+    3
+  ],
+  "growth_fraction": 0.9,
+  "growth_floor_allowance": 1e-07,
+  "repetitions": 3,
+  "passes": 2,
+  "frameworks": [
+    "cobra",
+    "strata"
+  ],
+  "strategies": [
+    "reconstruct",
+    "cache",
+    "union"
+  ],
+  "solver_profile": {
+    "Threads": 1,
+    "Method": 1,
+    "Presolve": -1,
+    "Seed": 0,
+    "FeasibilityTol": 1e-07,
+    "OptimalityTol": 1e-07,
+    "LPWarmStart": 2,
+    "TimeLimit": 30.0,
+    "OutputFlag": 0
+  },
+  "representation": "compact split forward/reverse fluxes in both frameworks",
+  "return_contract": "status, scalar objective, complete active member net flux and common source-matrix audit",
+  "audit_absolute_tolerance": 1e-06,
+  "timing_boundary": "in-process cohort after framework imports; includes canonical reads, union/mask construction, builds, switches, solves, active-flux extraction and independent checking",
+  "compute_lock": "/tmp/strata_pilot_compute.lock",
+  "selection_note": "all acquired models qualified structurally before solves; failed or unavailable outcomes retained",
+  "execution_order": "frameworks interleaved within strategy; two-position rotation by repetition, reversed in odd repetitions",
+  "negative_growth_policy": "growth LP has disabled floor; product queries skipped if maximal growth is negative",
+  "union_diagnostics": {
+    "member_count": 25,
+    "union_reactions": 4120,
+    "union_metabolites": 2866,
+    "union_nonzeros": 17487,
+    "member_reaction_counts": {
+      "Abiotrophia_defectiva_ATCC_49176": 1048,
+      "Acidaminococcus_fermentans_DSM_20731": 1231,
+      "Akkermansia_muciniphila_ATCC_BAA_835": 1215,
+      "Alistipes_finegoldii_DSM_17242": 1253,
+      "Anaerostipes_caccae_DSM_14662": 1174,
+      "Bacteroides_acidifaciens_1e8A": 1072,
+      "Bifidobacterium_adolescentis_ATCC_15703": 1053,
+      "Blautia_coccoides_YL58": 1130,
+      "Clostridium_acetobutylicum_ATCC_824": 1341,
+      "Collinsella_aerofaciens_ATCC_25986": 886,
+      "Coprococcus_catus_ERR2221258": 1064,
+      "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578": 1252,
+      "Eggerthella_lenta_1160AFAA": 1150,
+      "Enterococcus_asini_ATCC_700915": 1198,
+      "Escherichia_albertii_EC06_170": 1661,
+      "Eubacterium_biforme_DSM_3989": 849,
+      "Faecalibacterium_cf_ERR1022328": 973,
+      "Fusobacterium_gonidiaformans_3_1_5R": 1095,
+      "Lactobacillus_acidipiscis_ACA_DC_1533": 953,
+      "Methanobrevibacter_ruminantium_M1": 753,
+      "Parabacteroides_chinchillae_DSM_29073": 1082,
+      "Prevotella_albensis_DSM_11370": 1085,
+      "Roseburia_faecis_ERR1022321": 1039,
+      "Ruminococcus_albus_7": 2009,
+      "Veillonella_atypica_ACS_049_V_Sch6": 1260
+    },
+    "reaction_ids_with_stoichiometric_variants": {
+      "bio1": 10,
+      "biomass345": 2,
+      "biomass525": 2
+    },
+    "metabolite_metadata_conflicts": [],
+    "scope": "Plain LP coordinate embedding; no biological alias reconciliation or thermodynamic equivalence claim",
+    "embedding_audit": {
+      "verdict": "exact active LP embedding under the recorded coordinate maps",
+      "members": {
+        "Abiotrophia_defectiva_ATCC_49176": {
+          "active_columns": 1048,
+          "inactive_columns_fixed_zero": 3072,
+          "mapped_rows": 965,
+          "active_nonzeros": 4559,
+          "matrix_bound_objective_match": true
+        },
+        "Acidaminococcus_fermentans_DSM_20731": {
+          "active_columns": 1231,
+          "inactive_columns_fixed_zero": 2889,
+          "mapped_rows": 1163,
+          "active_nonzeros": 4833,
+          "matrix_bound_objective_match": true
+        },
+        "Akkermansia_muciniphila_ATCC_BAA_835": {
+          "active_columns": 1215,
+          "inactive_columns_fixed_zero": 2905,
+          "mapped_rows": 1105,
+          "active_nonzeros": 4862,
+          "matrix_bound_objective_match": true
+        },
+        "Alistipes_finegoldii_DSM_17242": {
+          "active_columns": 1253,
+          "inactive_columns_fixed_zero": 2867,
+          "mapped_rows": 1149,
+          "active_nonzeros": 5004,
+          "matrix_bound_objective_match": true
+        },
+        "Anaerostipes_caccae_DSM_14662": {
+          "active_columns": 1174,
+          "inactive_columns_fixed_zero": 2946,
+          "mapped_rows": 1080,
+          "active_nonzeros": 4992,
+          "matrix_bound_objective_match": true
+        },
+        "Bacteroides_acidifaciens_1e8A": {
+          "active_columns": 1072,
+          "inactive_columns_fixed_zero": 3048,
+          "mapped_rows": 1032,
+          "active_nonzeros": 4472,
+          "matrix_bound_objective_match": true
+        },
+        "Bifidobacterium_adolescentis_ATCC_15703": {
+          "active_columns": 1053,
+          "inactive_columns_fixed_zero": 3067,
+          "mapped_rows": 946,
+          "active_nonzeros": 4378,
+          "matrix_bound_objective_match": true
+        },
+        "Blautia_coccoides_YL58": {
+          "active_columns": 1130,
+          "inactive_columns_fixed_zero": 2990,
+          "mapped_rows": 1022,
+          "active_nonzeros": 4935,
+          "matrix_bound_objective_match": true
+        },
+        "Clostridium_acetobutylicum_ATCC_824": {
+          "active_columns": 1341,
+          "inactive_columns_fixed_zero": 2779,
+          "mapped_rows": 1195,
+          "active_nonzeros": 5769,
+          "matrix_bound_objective_match": true
+        },
+        "Collinsella_aerofaciens_ATCC_25986": {
+          "active_columns": 886,
+          "inactive_columns_fixed_zero": 3234,
+          "mapped_rows": 832,
+          "active_nonzeros": 3767,
+          "matrix_bound_objective_match": true
+        },
+        "Coprococcus_catus_ERR2221258": {
+          "active_columns": 1064,
+          "inactive_columns_fixed_zero": 3056,
+          "mapped_rows": 996,
+          "active_nonzeros": 4669,
+          "matrix_bound_objective_match": true
+        },
+        "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578": {
+          "active_columns": 1252,
+          "inactive_columns_fixed_zero": 2868,
+          "mapped_rows": 1123,
+          "active_nonzeros": 5080,
+          "matrix_bound_objective_match": true
+        },
+        "Eggerthella_lenta_1160AFAA": {
+          "active_columns": 1150,
+          "inactive_columns_fixed_zero": 2970,
+          "mapped_rows": 1174,
+          "active_nonzeros": 5147,
+          "matrix_bound_objective_match": true
+        },
+        "Enterococcus_asini_ATCC_700915": {
+          "active_columns": 1198,
+          "inactive_columns_fixed_zero": 2922,
+          "mapped_rows": 1081,
+          "active_nonzeros": 5205,
+          "matrix_bound_objective_match": true
+        },
+        "Escherichia_albertii_EC06_170": {
+          "active_columns": 1661,
+          "inactive_columns_fixed_zero": 2459,
+          "mapped_rows": 1385,
+          "active_nonzeros": 6772,
+          "matrix_bound_objective_match": true
+        },
+        "Eubacterium_biforme_DSM_3989": {
+          "active_columns": 849,
+          "inactive_columns_fixed_zero": 3271,
+          "mapped_rows": 841,
+          "active_nonzeros": 3637,
+          "matrix_bound_objective_match": true
+        },
+        "Faecalibacterium_cf_ERR1022328": {
+          "active_columns": 973,
+          "inactive_columns_fixed_zero": 3147,
+          "mapped_rows": 913,
+          "active_nonzeros": 4243,
+          "matrix_bound_objective_match": true
+        },
+        "Fusobacterium_gonidiaformans_3_1_5R": {
+          "active_columns": 1095,
+          "inactive_columns_fixed_zero": 3025,
+          "mapped_rows": 1051,
+          "active_nonzeros": 4395,
+          "matrix_bound_objective_match": true
+        },
+        "Lactobacillus_acidipiscis_ACA_DC_1533": {
+          "active_columns": 953,
+          "inactive_columns_fixed_zero": 3167,
+          "mapped_rows": 868,
+          "active_nonzeros": 4104,
+          "matrix_bound_objective_match": true
+        },
+        "Methanobrevibacter_ruminantium_M1": {
+          "active_columns": 753,
+          "inactive_columns_fixed_zero": 3367,
+          "mapped_rows": 806,
+          "active_nonzeros": 3343,
+          "matrix_bound_objective_match": true
+        },
+        "Parabacteroides_chinchillae_DSM_29073": {
+          "active_columns": 1082,
+          "inactive_columns_fixed_zero": 3038,
+          "mapped_rows": 1029,
+          "active_nonzeros": 4602,
+          "matrix_bound_objective_match": true
+        },
+        "Prevotella_albensis_DSM_11370": {
+          "active_columns": 1085,
+          "inactive_columns_fixed_zero": 3035,
+          "mapped_rows": 1048,
+          "active_nonzeros": 4497,
+          "matrix_bound_objective_match": true
+        },
+        "Roseburia_faecis_ERR1022321": {
+          "active_columns": 1039,
+          "inactive_columns_fixed_zero": 3081,
+          "mapped_rows": 960,
+          "active_nonzeros": 4537,
+          "matrix_bound_objective_match": true
+        },
+        "Ruminococcus_albus_7": {
+          "active_columns": 2009,
+          "inactive_columns_fixed_zero": 2111,
+          "mapped_rows": 1753,
+          "active_nonzeros": 7293,
+          "matrix_bound_objective_match": true
+        },
+        "Veillonella_atypica_ACS_049_V_Sch6": {
+          "active_columns": 1260,
+          "inactive_columns_fixed_zero": 2860,
+          "mapped_rows": 1169,
+          "active_nonzeros": 5059,
+          "matrix_bound_objective_match": true
+        }
+      }
+    }
+  },
+  "script_sha256": {
+    "scripts/strata/cohort_original_v1/run_pilot.py": "7a364c0fa06cfc9cf299e8936b266c7ada46e01cc3cbc282f96a855feadaaed0",
+    "scripts/strata/cohort_original_v1/union_model.py": "435edafca6e03b89c9114f947d0d5570c88a31f03508a68af791bf4846a705bd"
+  }
+}

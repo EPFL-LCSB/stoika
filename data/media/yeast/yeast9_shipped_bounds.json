@@ -1,0 +1,188 @@
+{
+  "name": "yeast9_shipped_bounds",
+  "description": "TRANSCRIPTION, NOT A NEW MEDIUM. data/media/ held no yeast entry, and inventing one would make every yeast9 number a property of the invention. This file is a verbatim readout of the 16 exchange reactions that models/yeast/yeast9.xml itself ships open for uptake, with the model's own lower bounds kept unchanged - aerobic glucose-limited minimal salts, glucose capped at 1.0 mmol/gDW/h by the model file, everything else unconstrained at -1000. Regenerate it by reading the model: any exchange with lower_bound < 0. upper_bound is set to 0.0 here because the arrangement re-opens secretion through open_initial_exchanges='secretions_only', exactly as the other census media do; the model's own upper bounds were all +1000. The extracellular compartment in data/compartment_data/yeast.json is documented as YNB at pH 5.0, which is the medium this bound set describes.",
+  "exchange_constraints": [
+    {
+      "reaction_id": "r_1654",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_1714",
+      "lower_bound": -1.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_1832",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_1861",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_1992",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_2005",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_2020",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_2049",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_2060",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_2100",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_4593",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_4594",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_4595",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_4596",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_4597",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "r_4600",
+      "lower_bound": -1000.0,
+      "upper_bound": 0.0
+    }
+  ],
+  "provenance": {
+    "source_model": "models/yeast/yeast9.xml",
+    "rule": "every exchange reaction with lower_bound < 0 in the shipped SBML",
+    "components": [
+      {
+        "reaction_id": "r_1654",
+        "metabolite": "s_0420",
+        "name": "ammonium",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_1714",
+        "metabolite": "s_0565",
+        "name": "D-glucose",
+        "shipped_lower_bound": -1.0
+      },
+      {
+        "reaction_id": "r_1832",
+        "metabolite": "s_0796",
+        "name": "H+",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_1861",
+        "metabolite": "s_0925",
+        "name": "iron(2+)",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_1992",
+        "metabolite": "s_1277",
+        "name": "oxygen",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_2005",
+        "metabolite": "s_1324",
+        "name": "phosphate",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_2020",
+        "metabolite": "s_1374",
+        "name": "potassium",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_2049",
+        "metabolite": "s_1438",
+        "name": "sodium",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_2060",
+        "metabolite": "s_1468",
+        "name": "sulphate",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_2100",
+        "metabolite": "s_0805",
+        "name": "H2O",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_4593",
+        "metabolite": "s_4200",
+        "name": "chloride",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_4594",
+        "metabolite": "s_4201",
+        "name": "Cu2(+)",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_4595",
+        "metabolite": "s_4202",
+        "name": "Mn(2+)",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_4596",
+        "metabolite": "s_4203",
+        "name": "Zn(2+)",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_4597",
+        "metabolite": "s_4204",
+        "name": "Mg(2+)",
+        "shipped_lower_bound": -1000.0
+      },
+      {
+        "reaction_id": "r_4600",
+        "metabolite": "s_4199",
+        "name": "Ca(2+)",
+        "shipped_lower_bound": -1000.0
+      }
+    ]
+  }
+}

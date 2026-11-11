@@ -1,0 +1,211 @@
+{
+  "name": "human_rpmi1640",
+  "description": "RPMI-1640 basal cell-culture medium (serum-free), mapped onto the Recon3D human genome-scale model (models/human/Recon3D.json). Composition is the canonical Moore/Roswell Park RPMI-1640 formulation (Moore, Gerner & Franklin, JAMA 1967) as distributed by cell-culture suppliers; each component was mapped by hand to a Recon3D BiGG exchange reaction and every reaction_id below was verified to exist in the model file. This is the MINIMAL arm of a minimal/rich pair: it offers glucose as the only bulk sugar plus the RPMI amino-acid and vitamin set, and it deliberately omits nucleosides, pyruvate, sterols and serum, so the number of carbon-bearing uptakes is held low (32 organic uptakes versus 54 in human_rich.json). ONE DELIBERATE DEPARTURE from the RPMI-1640 catalogue formulation: linoleate (EX_lnlc_e) is added. RPMI-1640 contains no lipid whatsoever and is never used without serum; with every boundary uptake closed except this medium, Recon3D returns EXACTLY ZERO biomass flux on RPMI-1640 as formulated, because mammals lack the delta-12/delta-15 desaturases and so cannot make an essential fatty acid de novo. Linoleate is the smallest sufficient repair (alpha-linolenate or arachidonate would each also work), it is the essential fatty acid that DMEM/F-12 itself carries at 0.042 mg/L, and it costs the degeneracy axis exactly one carbon source. See human_rpmi1640_doc.md. Bound convention: uptake-available components are set to lower_bound = -100.0, upper_bound = 0.0 (uptake-only); the three balancing species H2O, CO2 and H+ are bidirectional (-100.0, 100.0). The -100 is deliberately permissive (model-centric): bounds are open so that stoichiometry and thermodynamics determine the achievable physiology rather than a transport ceiling baked into the medium definition. Components not listed are left to the workflow default. NOTE this is conditional on the application settings: it holds when the medium is applied with close_initial_exchanges='all_exchanges' (or 'uptakes_only'), which is what closes the model's own shipped-open exchanges first. Applied without that closing pass, any exchange the model ships open for uptake remains open and the medium is NOT the complete specification of what can be taken up. Six formulation components have no exchange reaction in this Recon3D distribution and are therefore absent by necessity, not by choice - see human_rpmi1640_doc.md.",
+  "exchange_constraints": [
+    {
+      "reaction_id": "EX_o2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_h2o_e",
+      "lower_bound": -100.0,
+      "upper_bound": 100.0
+    },
+    {
+      "reaction_id": "EX_co2_e",
+      "lower_bound": -100.0,
+      "upper_bound": 100.0
+    },
+    {
+      "reaction_id": "EX_h_e",
+      "lower_bound": -100.0,
+      "upper_bound": 100.0
+    },
+    {
+      "reaction_id": "EX_hco3_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_pi_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_so4_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_na1_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_k_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_glc__D_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_arg__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_asn__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_asp__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_cysi__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_glu__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_gln__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_gly_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_his__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_4hpro_LT_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_ile__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_leu__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_lys__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_met__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_phe__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_pro__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_ser__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_thr__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_trp__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_tyr__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_val__L_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_gthrd_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_btn_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_chol_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_pnto__R_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_fol_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_inost_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_ncam_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_pydxn_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_ribflv_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_thm_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    },
+    {
+      "reaction_id": "EX_lnlc_e",
+      "lower_bound": -100.0,
+      "upper_bound": 0.0
+    }
+  ]
+}

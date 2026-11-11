@@ -1,0 +1,264 @@
+{
+  "case_id": "PUB_EC",
+  "acquired_utc": "2026-09-09",
+  "publication": {
+    "citation": "Salvy, P., Hatzimanikatis, V. The ETFL formulation allows multi-omics integration in thermodynamics-compliant metabolism and expression models. Nat Commun 11, 30 (2020).",
+    "doi": "10.1038/s41467-019-13818-7",
+    "preprint": "https://www.biorxiv.org/content/10.1101/590992v1"
+  },
+  "source_repository": {
+    "primary_url": "https://github.com/EPFL-LCSB/etfl",
+    "mirror_url": "https://gitlab.com/EPFL-LCSB/etfl",
+    "default_branch": "master",
+    "tags": [],
+    "github_releases": [],
+    "tags_note": "git ls-remote --tags returned NO tags on either GitHub or GitLab; the GitHub API /tags and /releases endpoints both return empty arrays. There is therefore NO tagged release associated with the 2019/2020 publication.",
+    "remote_refs_github_2026_09_09": {
+      "refs/heads/master": "732a1f6f2184688589c876480f3f98563e02bbbb",
+      "refs/heads/dev": "a9d1a29698ed3ca934f858b9c2dc98edce15c5fa",
+      "refs/heads/dev_yetfl": "a8b7a3a427e8d7a2f58a93cf1f2d5b52f39ce2a2",
+      "refs/heads/vector": "1d75ea611e1b3b50e70aa489a531f38b7c143cc4"
+    },
+    "remote_refs_gitlab_2026_09_09": {
+      "refs/heads/master": "f857a9d51a660912b74082f3f531ec5b22dbb00d",
+      "refs/heads/dev": "6107d27e68392e7b7428b79bfc6cadd4cb0e2dc3",
+      "refs/heads/dev_yetfl": "a8b7a3a427e8d7a2f58a93cf1f2d5b52f39ce2a2",
+      "refs/heads/vector": "1d75ea611e1b3b50e70aa489a531f38b7c143cc4"
+    }
+  },
+  "pinned_commit": {
+    "sha": "accb032560c71904f526b3fa27601a6f1f91a4ad",
+    "subject": "DOC: Link to paper and DOI",
+    "author_date": "2020-01-14T17:48:17+01:00",
+    "committer_date": "2020-01-14T17:48:17+01:00",
+    "justification": "No tag or GitHub release exists. This is the commit that introduced the published DOI 10.1038/s41467-019-13818-7 into README.rst, six days after publication (2020-01-08). It is the closest explicit repository-side marker of the published state.",
+    "reachable_from": "refs/heads/master (GitHub)"
+  },
+  "byte_identity": {
+    "label": "publication-associated, historical byte identity unverified",
+    "what_IS_verified": [
+      "models/iJO1366.json has exactly ONE commit in the entire repository history: 4f0396626f0383da94f2d4f233dfb8fdb7dd3b13 (2018-03-13). Its blob OID 2a43e010ad5a141a992ded195535fee717b19c0b is unchanged from 2018-03-13 through master@2025-07-08, therefore identical at publication time.",
+      "organism_data/info_ecoli/thermo_data/ was last modified by 4235f75ed2729b3dd4b7081f4c7609de124be25e (2019-04-24), before publication; the three thermo blob OIDs are identical at the pinned commit and at master@2025-07-08.",
+      "The independent GitLab mirror (EPFL-LCSB/etfl) reports the SAME blob OIDs for all four data files.",
+      "Each of the four data files was re-downloaded from raw.githubusercontent.com at the pinned SHA and its SHA-256 matches the local copy byte-for-byte."
+    ],
+    "what_is_NOT_verified": [
+      "The paper's own archived data deposit was not cross-checked: zenodo.org is blocked from this machine (403, 'unusual traffic from your network'), and the repository README carries no Zenodo record ID (its 'doi' badge points at the Nature DOI, not at a software archive).",
+      "Because no tag/release exists, there is no author-declared snapshot to compare against; the pinned commit is inferred from the README DOI commit, not declared by the publication."
+    ]
+  },
+  "licence": {
+    "file": "LICENSE.txt",
+    "spdx": "Apache-2.0",
+    "copyright_line_verbatim": "Copyright 2019 Laboratory of Computational Systems Biotechnology, EPFL, Switzerland",
+    "readme_statement_verbatim": "The software in this repository is put under an APACHE-2.0 licensing scheme - please see the LICENSE file for more details.",
+    "redistribution_terms_verbatim_excerpt": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+    "redistribution_note": "Apache-2.0 permits redistribution and modification with attribution, retention of the licence and NOTICE, and a statement of changes. The repository states no separate or additional licence for the data files under models/ or organism_data/; the repository-wide Apache-2.0 is the only stated term. Upstream provenance of iJO1366 itself is stated in the commit message: Orth et al., Mol Syst Biol 7:535 (2011).",
+    "third_party_note": "models/iJO1366.json is a BiGG-derived redistribution of the published iJO1366 reconstruction; thermo_data.thermodb is the pyTFA 'DB_AlbertyUpdate' thermodynamic database. Neither carries its own licence file inside this repository."
+  },
+  "artefacts": [
+    {
+      "path": "data/strata/publication_sources/PUB_EC/models/iJO1366.json",
+      "repo_path": "models/iJO1366.json",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/models/iJO1366.json",
+      "git_blob_oid": "2a43e010ad5a141a992ded195535fee717b19c0b",
+      "sha256": "753dfbd7a2ca06007b0380d779f8e36d850bf0cb26f15c02ae1283c167ffba51",
+      "bytes": 1240599,
+      "role": "metabolic backbone model (COBRA JSON v1) - the ORIGINAL metabolic input, pre-expression-expansion, original biomass accounting",
+      "url_redownload_sha256_match": true
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/thermo_data/thermo_data.thermodb",
+      "repo_path": "organism_data/info_ecoli/thermo_data/thermo_data.thermodb",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/organism_data/info_ecoli/thermo_data/thermo_data.thermodb",
+      "git_blob_oid": "2c91b3752b8df0c63622f1a804f12226211a17f6",
+      "sha256": "5cebea39ce102a16c750ee0c613099a1ad274d3293ee83b1203428df2d41eef0",
+      "bytes": 2184378,
+      "role": "thermodynamic database actually consumed by the code (pytfa.io.load_thermoDB; zlib-compressed pickle)",
+      "url_redownload_sha256_match": true
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/thermo_data/iJO1366_compartment_data.json",
+      "repo_path": "organism_data/info_ecoli/thermo_data/iJO1366_compartment_data.json",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/organism_data/info_ecoli/thermo_data/iJO1366_compartment_data.json",
+      "git_blob_oid": "7a2d988e19330ebc9b47029ddefde0e446f2d13a",
+      "sha256": "021227f679712eda741d9d417e9e39409088c7d98ed1829bfe6cddffcbb83747",
+      "bytes": 605,
+      "role": "compartment settings (pH, ionic strength, membrane potentials, concentration bounds)",
+      "url_redownload_sha256_match": true
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/thermo_data/iJO1366_lexicon.csv",
+      "repo_path": "organism_data/info_ecoli/thermo_data/iJO1366_lexicon.csv",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/organism_data/info_ecoli/thermo_data/iJO1366_lexicon.csv",
+      "git_blob_oid": "9896dfb780492e2f01186afc05cbf4adf6a8f0b9",
+      "sha256": "504dd789f439739cd95cb60449e17c16bd026714d285f79c321b3b24e91c7a1b",
+      "bytes": 31405,
+      "role": "metabolite id -> SEED compound id lexicon (annotate_from_lexicon); 1807 data rows",
+      "url_redownload_sha256_match": true
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/code/etfl_data_ecoli.py",
+      "repo_path": "etfl/data/ecoli.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/etfl/data/ecoli.py",
+      "git_blob_oid": "c22f6ea15af41ad2a681046aedfc9711ef1a7bdd",
+      "sha256": "9964019d0d2fb58d0421a9318b302d2faeabd0c745852a3a8b6e337e5d4bf397",
+      "bytes": 31235,
+      "role": "reference code: get_model() and get_thermo_data() - the load calls that were followed to identify the consumed files"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/code/paper_iJO1366_models.py",
+      "repo_path": "tutorials/paper_iJO1366_models.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/tutorials/paper_iJO1366_models.py",
+      "git_blob_oid": "35b29b3d1c9df8c38429b3795faf3387e97931cb",
+      "sha256": "bb042f6ab04a1bebc7353d45755dfe731be11a1396f0b6e1e6c613fe67579753",
+      "bytes": 11091,
+      "role": "reference code: the script that builds the published ETFL models; source of medium/objective/uptake settings"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/code/organism_data_ecoli_get_ec.py",
+      "repo_path": "organism_data/ecoli_get_ec.py",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/organism_data/ecoli_get_ec.py",
+      "git_blob_oid": "59cb62a01f7c9040a9c2a495b7107d0a0f1edcb7",
+      "sha256": "1a1a4c30679ebcbb79b327334d2e7807dff27900c145d4135e38c5996bae9d3c",
+      "bytes": 2017,
+      "role": "reference code: proves iJO1366_with_xrefs.json (the file get_model() opens, never committed) is models/iJO1366.json plus annotation-only notes"
+    },
+    {
+      "path": "data/strata/publication_sources/PUB_EC/LICENSE.txt",
+      "repo_path": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/EPFL-LCSB/etfl/accb032560c71904f526b3fa27601a6f1f91a4ad/LICENSE.txt",
+      "git_blob_oid": "e2c9d72c14d2b66dd17aa8f436a447802ccd69be",
+      "sha256": "5cbb3073906accbb3f0cdbe2dc983bf9e67fe1db705e0e42fa006631b7c0167c",
+      "bytes": 11399,
+      "role": "licence text as stated in the repository (Apache-2.0)"
+    }
+  ],
+  "measured_model_dimensions": {
+    "file": "models/iJO1366.json",
+    "format": "COBRA JSON (schema version 1)",
+    "model_id": "iJO1366",
+    "reactions": 2583,
+    "metabolites": 1805,
+    "genes": 1367,
+    "compartments": {"c": "cytosol", "e": "extracellular space", "p": "periplasm"},
+    "measurement_method": "stdlib json.load and len(); no solver call, no cobra import"
+  },
+  "objective_and_maintenance": {
+    "objective_in_file": {"reaction": "BIOMASS_Ec_iJO1366_core_53p95M", "objective_coefficient": 1.0},
+    "objective_used_by_publication_script": "BIOMASS_Ec_iJO1366_WT_53p95M",
+    "objective_used_by_publication_script_source": "tutorials/paper_iJO1366_models.py line 49: growth_reaction_id = 'BIOMASS_Ec_iJO1366_WT_53p95M'; set on the vanilla model at line 66",
+    "biomass_WT": {
+      "id": "BIOMASS_Ec_iJO1366_WT_53p95M",
+      "name": "E. coli biomass objective function (iJO1366) - WT - with 53.95 GAM estimate",
+      "n_metabolites": 106,
+      "lower_bound": 0.0,
+      "upper_bound": 1000.0,
+      "GAM_terms": {"atp_c": -54.119975, "adp_c": 53.95, "h2o_c": -48.752916, "pi_c": 53.945874, "h_c": 53.95}
+    },
+    "biomass_core": {
+      "id": "BIOMASS_Ec_iJO1366_core_53p95M",
+      "name": "E. coli biomass objective function (iJO1366) - core - with 53.95 GAM estimate",
+      "n_metabolites": 72,
+      "lower_bound": 0.0,
+      "upper_bound": 1000.0,
+      "GAM_terms": {"atp_c": -54.124831, "adp_c": 53.95, "h2o_c": -48.601527, "pi_c": 53.945662, "h_c": 53.95}
+    },
+    "ATP_maintenance": {
+      "reaction": "ATPM",
+      "name": "ATP maintenance requirement",
+      "lower_bound": 3.15,
+      "upper_bound": 1000.0,
+      "stoichiometry": {"atp_c": -1.0, "h2o_c": -1.0, "adp_c": 1.0, "pi_c": 1.0, "h_c": 1.0},
+      "note": "NGAM = 3.15 mmol ATP/gDW/h as a lower bound in the shipped file; GAM = 53.95 is embedded in the biomass reactions. Units are as in iJO1366; the file itself declares no units string."
+    },
+    "full_biomass_coefficients": "Not transcribed here - read them from the artefact at models/iJO1366.json (reactions -> id BIOMASS_Ec_iJO1366_WT_53p95M -> metabolites, 106 entries)."
+  },
+  "medium_and_exchange_bounds": {
+    "n_exchange_reactions": 324,
+    "all_exchange_upper_bounds": 1000.0,
+    "n_exchanges_open_for_uptake_in_file": 25,
+    "open_uptake_bounds_mmol_per_gDW_per_h": {
+      "EX_glc__D_e": -10.0,
+      "EX_cbl1_e": -0.01,
+      "EX_ca2_e": -1000.0, "EX_cl_e": -1000.0, "EX_co2_e": -1000.0, "EX_cobalt2_e": -1000.0,
+      "EX_cu2_e": -1000.0, "EX_fe2_e": -1000.0, "EX_fe3_e": -1000.0, "EX_h2o_e": -1000.0,
+      "EX_h_e": -1000.0, "EX_k_e": -1000.0, "EX_mg2_e": -1000.0, "EX_mn2_e": -1000.0,
+      "EX_mobd_e": -1000.0, "EX_na1_e": -1000.0, "EX_nh4_e": -1000.0, "EX_ni2_e": -1000.0,
+      "EX_o2_e": -1000.0, "EX_pi_e": -1000.0, "EX_sel_e": -1000.0, "EX_slnt_e": -1000.0,
+      "EX_so4_e": -1000.0, "EX_tungs_e": -1000.0, "EX_zn2_e": -1000.0
+    },
+    "remaining_299_exchanges": "lower_bound = 0.0 (closed to uptake)",
+    "demand_sink_reactions": ["DM_4crsol_c", "DM_5drib_c", "DM_aacald_c", "DM_amob_c", "DM_mththf_c", "DM_oxam_c"],
+    "medium_interpretation": "aerobic M9 glucose minimal medium as shipped by BiGG for iJO1366",
+    "publication_script_override": {
+      "source": "tutorials/paper_iJO1366_models.py lines 44-45, 63-64",
+      "glc_uptake": 7.54,
+      "glc_uptake_std": 0.56,
+      "EX_glc__D_e.lower_bound": -8.1,
+      "EX_glc__D_e.upper_bound": -6.98,
+      "reference_stated_in_code": "McCloskey2014 values",
+      "observed_growth": 0.61,
+      "observed_growth_std": 0.02,
+      "note": "The publication script CONSTRAINS glucose uptake to a two-sided interval [-8.10, -6.98]; it does NOT leave it at the shipped -10.0. No other exchange bound is changed by the script."
+    }
+  },
+  "thermodynamic_database": {
+    "file": "thermo_data/thermo_data.thermodb",
+    "consumed_by": "etfl/data/ecoli.py:82  ->  pytfa.io.load_thermoDB(pjoin(data_dir,'thermo_data','thermo_data.thermodb'))",
+    "container_format": "zlib-compressed Python pickle of a dict (read here with stdlib zlib + pickle; no pytfa import, no solver)",
+    "name_field_verbatim": "DB_AlbertyUpdate",
+    "units_field_verbatim": "kcal/mol",
+    "top_level_keys": ["name", "units", "metabolites", "cues"],
+    "n_metabolite_entries": 18307,
+    "metabolite_key_space": "ModelSEED compound ids (e.g. cpd00805)",
+    "metabolite_entry_fields": ["charge_std", "deltaGf_err", "deltaGf_std", "error", "formula", "id", "mass_std", "nH_std", "name", "other_names", "pKa", "struct_cues"],
+    "uncertainty_field": "deltaGf_err (same units as deltaGf_std, i.e. kcal/mol); a separate string field 'error' carries a status flag, observed value 'Nil' on the sampled entry",
+    "structural_cue_field": "struct_cues - dict of cue id -> integer multiplicity, e.g. {'RWOW': 1, 'Origin': 1, 'WCH2W': 2, 'prim_phos': 1, 'RWWCWW': 1, 'PrimOH': 4, 'RWCHWW': 3}",
+    "n_cue_entries": 279,
+    "cue_entry_fields": ["charge", "datfile", "energy", "error", "formula", "id", "names", "small"],
+    "cue_uncertainty_field": "error (numeric, in the same kcal/mol units as 'energy'); 'energy' = -10000 is the sentinel for an undetermined cue energy (observed on cue 'I2')",
+    "sampled_metabolite_entry": {
+      "id": "cpd00805", "name": "D-Tagatose 6-phosphate", "formula": "C6H12O9P",
+      "deltaGf_std": -431.67, "deltaGf_err": 1.3115, "charge_std": -1, "nH_std": 12, "mass_std": 259.0,
+      "pKa": [1.78, 6.77, 10.75, 13.08, 14.22, 14.87], "error": "Nil"
+    },
+    "lexicon": {
+      "file": "thermo_data/iJO1366_lexicon.csv",
+      "consumed_by": "etfl/data/ecoli.py:83 -> pytfa.io.read_lexicon(...), then curated in-place by curate_lexicon(): '-' -> '__' and a leading '_' prepended to ids starting with a digit",
+      "columns": ["<metabolite id, unnamed index column>", "seed_id"],
+      "n_data_rows": 1807,
+      "example_rows": ["10fthf_c,cpd00201", "12dgr120_c,cpd15306", "12dgr120_p,cpd15306"]
+    }
+  },
+  "compartment_settings": {
+    "file": "thermo_data/iJO1366_compartment_data.json",
+    "consumed_by": "etfl/data/ecoli.py:85 -> pytfa.io.read_compartment_data(...); applied by pytfa.io.apply_compartment_data(ecoli, compartment_data) in tutorials/paper_iJO1366_models.py:120",
+    "verbatim_content": {
+      "e": {"name": "Extra-organism", "pH": 7.0, "ionicStr": 0.0, "c_min": 1e-08, "c_max": 0.1, "membranePot": {"e": 0, "r": 0, "p": 0, "x": 0, "c": 0, "g": 0, "t": 0, "m": 0, "v": 0, "n": 0}},
+      "p": {"name": "Periplasm", "pH": 7.0, "ionicStr": 0.0, "c_min": 1e-06, "c_max": 0.05, "membranePot": {"e": 0, "r": 0, "p": 0, "x": 0, "c": -150, "g": 0, "t": 0, "m": 0, "v": 0, "n": 0}},
+      "c": {"name": "Cytosol", "pH": 7.5, "ionicStr": 0.25, "c_min": 1e-06, "c_max": 0.05, "membranePot": {"e": 0, "r": 0, "p": 0, "x": 0, "c": 0, "g": 0, "t": 0, "m": 0, "v": 0, "n": 0}}
+    },
+    "units_note": "The file declares NO units string. Read against the pyTFA convention: pH dimensionless; ionicStr in M; membranePot in mV, indexed as membranePot[source][destination]; c_min/c_max concentration bounds in M. The membrane potential is antisymmetric between c and p (c->p = +150 mV, p->c = -150 mV) and zero everywhere else, including across the outer membrane (p<->e).",
+    "compartment_id_match": "The three ids c/p/e match the three compartments declared in models/iJO1366.json exactly, so a strict-id compartment loader will not silently fall back to defaults."
+  },
+  "code_reading_findings": [
+    "etfl/data/ecoli.py:47 get_model() calls cobra.io.load_json_model('iJO1366_with_xrefs.json') - a bare relative path. That file is NOT in the repository at any commit on any branch (checked with git log --all --diff-filter=A -- '*with_xrefs*': no hits).",
+    "organism_data/ecoli_get_ec.py GENERATES it: it loads models/iJO1366.json, writes reaction.notes['ec_numbers'], reaction.notes['sabiork'] and gene.notes['ec_hints'] from the two BiGG TSVs, and saves iJO1366_with_xrefs.json. The transformation touches only 'notes'; no stoichiometry, no bounds, no biomass, no objective. models/iJO1366.json is therefore the metabolic backbone, and the xrefs file is an annotation-only derivative.",
+    "get_model() additionally (a) adds metabolite selcys__L_c (C3H7NO2Se, compartment c) and reaction PSEUDO_selenocystein_synthase (cys__L_c -> selcys__L_c), and (b) sanitizes ids by prefixing '_' to any id starting with a digit (292 metabolites and 130 reactions are affected in this file). A model built exactly as the publication does therefore has 2584 reactions and 1806 metabolites, not 2583/1805.",
+    "etfl/data/ecoli.py:308 remove_from_biomass_equation() MUTATES the growth reaction of the ETFL model: it removes every RNA nucleotide and amino acid term from the biomass equation, then adds ATP back in an amount equal to the ADP coefficient (53.95), which is NOT the original ATP coefficient (54.119975). This is the concrete mechanism behind the instruction not to benchmark the expression-expanded model as ordinary FBA - its biomass accounting is not the published iJO1366 accounting.",
+    "tutorials/paper_iJO1366_models.py:125-128 marks four reactions as thermodynamically un-computed before conversion: MECDPS, NDPK4, TMDPP, ARGAGMt7pp (ecoli.reactions.<id>.thermo['computed'] = False).",
+    "No expression-expanded ETFL model file is committed anywhere in the repository; models/ contains only iJO1366.json. The published ETFL models are produced by running tutorials/paper_iJO1366_models.py, which was NOT run here (no solver call was made in this acquisition)."
+  ],
+  "acquisition_method": {
+    "clone": "git clone --filter=blob:none --no-checkout https://github.com/EPFL-LCSB/etfl (and the GitLab mirror, for independent blob-OID comparison)",
+    "checkout": "git checkout accb032560c71904f526b3fa27601a6f1f91a4ad -- models organism_data etfl tutorials tests LICENSE.txt README.rst setup.py",
+    "independent_check": "each data artefact re-fetched from raw.githubusercontent.com at the pinned SHA; SHA-256 compared",
+    "solver_calls": "none",
+    "pip_installs": "none"
+  },
+  "blocked_or_unavailable": [
+    "zenodo.org - blocked from this machine (403 'unusual traffic from your network'); the paper's archived data deposit, if any, could not be checked. Tried once, per instruction.",
+    "No git tag and no GitHub release exists on either remote, so no author-declared publication snapshot could be used."
+  ]
+}

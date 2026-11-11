@@ -1,0 +1,29 @@
+# Proposed .gitignore for stoika (review aid; copy to .gitignore if wanted).
+
+# Zenodo data archive (figure records, cohort models, cohort model lists):
+# unpacked here by scripts/strata/fetch_data_archive.py; only its README is tracked.
+data/archive/*
+!data/archive/README.md
+# Diet files downloaded by scripts/strata/cohort/acquire_conditions.py.
+data/media/diets/*
+!data/media/diets/manifest.json
+# Measurement records and rendered figures written by the scripts.
+results/
+figures/
+
+# Python, packaging and test artefacts.
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.coverage
+coverage.xml
+.ipynb_checkpoints/
+
+# Solver logs and licences.
+gurobi.log
+gurobi.env
+*.lic

@@ -1,0 +1,4653 @@
+,seed_id
+10fthf5glu_c,10fthf5glu
+10fthf5glu_l,10fthf5glu
+10fthf5glu_m,10fthf5glu
+10fthf6glu_c,10fthf6glu
+10fthf6glu_l,10fthf6glu
+10fthf6glu_m,10fthf6glu
+10fthf7glu_c,10fthf7glu
+10fthf7glu_l,10fthf7glu
+10fthf7glu_m,10fthf7glu
+10fthf_c,cpd00201
+10fthf_l,cpd00201
+10fthf_m,cpd00201
+11docrtsl_c,C05488
+11docrtsl_m,C05488
+11docrtsl_r,C05488
+11docrtstrn_c,cpd02047
+11docrtstrn_m,cpd02047
+11docrtstrn_r,cpd02047
+13dampp_c,cpd00726
+h2o_c,cpd00001
+o2_c,cpd00007
+bamppald_c,cpd01504
+h2o2_c,cpd00025
+nh4_c,cpd00013
+h2o_m,cpd00001
+o2_m,cpd00007
+2425dhvitd2_m,2425dhvitd2
+h_m,cpd00067
+nadph_m,cpd00005
+1a2425thvitd2_m,HMDB06227
+nadp_m,C00006
+2425dhvitd3_m,cpd04848
+1a25dhvitd2_m,CHEBI:86320
+1a25dhvitd3_m,cpd01156
+h_c,cpd00067
+1mncam_c,cpd01866
+1mncam_e,cpd01866
+atp_c,C00002
+adp_c,cpd00008
+pi_c,cpd00009
+h_x,cpd00067
+1pipdn2c_x,cpd00922
+nadh_x,cpd00004
+Lpipecol_x,cpd00323
+nad_x,C00003
+2425dhvitd2_c,2425dhvitd2
+2425dhvitd2_e,2425dhvitd2
+2425dhvitd3_c,cpd04848
+2425dhvitd3_e,cpd04848
+25hvitd2_m,CHEBI:86319
+25hvitd3_m,cpd01099
+24nph_e,cpd01510
+24nph_c,cpd01510
+25hvitd2_c,CHEBI:86319
+25hvitd2_e,CHEBI:86319
+25hvitd3_c,cpd01099
+25hvitd3_e,cpd01099
+2amac_c,cpd01495
+pyr_c,cpd00020
+nadph_c,cpd00005
+nadp_c,C00006
+paps_c,C00053
+Lcyst_c,cpd00395
+pap_c,C00054
+L2aadp_c,cpd29948
+L2aadp_m,cpd29948
+akg_m,C00026
+akg_c,C00026
+2dr1p_c,cpd00509
+drib_c,cpd01242
+nadh_c,cpd00004
+nad_c,C00003
+2hb_c,cpd03561
+2obut_c,cpd00094
+h_e,cpd00067
+2hb_e,cpd03561
+hco3_e,cpd00242
+hco3_c,cpd00242
+na1_e,cpd00971
+na1_c,cpd00971
+2mcit_c,cpd01501
+2mcit_e,cpd01501
+nadh_m,cpd00004
+nad_m,C00003
+2oxoadp_m,cpd00269
+coa_m,cpd00010
+co2_m,cpd00011
+glutcoa_m,cpd00413
+2oxoadp_c,cpd00269
+34dhmald_c,cpd03307
+34dhoxpeg_c,cpd03306
+34dhoxpeg_e,cpd03306
+34dhpha_c,C01161
+amet_c,cpd00017
+ahcys_c,cpd00019
+homoval_c,cpd03312
+34dhphe_e,cpd00291
+34dhphe_c,cpd00291
+34dhpac_c,cpd02500
+34dhoxmand_c,cpd03310
+34hpp_m,cpd00868
+34hpl_m,C03672
+co2_c,cpd00011
+34hpp_c,cpd00868
+hgentis_c,cpd00426
+35cgmp_c,cpd00697
+35cgmp_n,cpd00697
+3aib_m,cpd02096
+2mop_m,cpd00287
+glu_L_m,cpd00023
+3aib_c,cpd02096
+3dphb_m,cpd25880
+3dpdhb_m,3dpdhb
+3dsphgn_c,cpd01879
+sphgn_c,cpd00623
+3hanthrn_c,cpd00483
+cmusa_c,cpd02692
+b2coa_m,cpd00650
+3hbcoa_R_m,cpd02234
+3hibutcoa_m,cpd02503
+3hmp_m,cpd19043
+glu_L_c,cpd00023
+hLkynr_c,cpd02065
+42A3HP24DB_c,cpd03356
+dopa_c,cpd02357
+coa_c,cpd00010
+3hpp_c,C01013
+3mox4hpac_c,cpd03311
+3mlda_c,cpd03459
+3mlda_e,cpd03459
+3mob_c,C00141
+3mob_m,C00141
+3mop_c,cpd19026
+3mop_m,cpd19026
+3m4hpga_c,cpd03313
+3mox4hoxm_c,cpd03314
+3moxtyr_c,cpd03316
+h2o_l,cpd00001
+pi_l,cpd00009
+adn_l,cpd00182
+3sala_m,cpd00467
+3sala_c,cpd00467
+asp_L_c,cpd00041
+asp_L_m,cpd00041
+hyptaur_c,cpd00406
+3snpyr_c,cpd03284
+3snpyr_m,cpd03284
+so3_c,cpd00081
+pyr_m,cpd00020
+so3_m,cpd00081
+adrnl_c,cpd00583
+mma_c,cpd00187
+nrpphr_c,cpd00429
+4abut_c,cpd00281
+4abut_m,cpd00281
+coucoa_m,cpd00192
+4hbzcoa_m,cpd01892
+accoa_m,cpd00022
+4hbz_m,cpd00136
+4hdebrisoquine_e,CHEBI:63800
+4hdebrisoquine_c,CHEBI:63800
+4hglusa_m,cpd03530
+e4hglu_m,cpd19042
+4hoxpacd_c,cpd02361
+4hphac_c,cpd00489
+4mop_c,C00233
+4mop_m,C00233
+4mptnl_c,cpd01585
+4mptnl_e,cpd01585
+4mptnl_m,cpd01585
+4mtolbutamide_e,CHEBI:63799
+4mtolbutamide_c,CHEBI:63799
+4nphsf_e,cpd22596
+4nphsf_c,cpd22596
+4nph_c,cpd00646
+4nph_e,cpd00646
+4pyrdx_c,cpd00631
+4pyrdx_e,cpd00631
+5adtststeroneglc_c,CHEBI:89417
+5adtststeroneglc_e,CHEBI:89417
+5adtststeroneglc_r,CHEBI:89417
+5adtststerones_c,HMDB06278
+5adtststerones_e,HMDB06278
+5adtststerone_c,cpd02435
+5adtststerone_e,cpd02435
+5adtststerone_r,cpd02435
+5aop_c,cpd00338
+5aop_m,cpd00338
+5dhf_c,5dhf
+5dhf_l,5dhf
+h2o_e,cpd00001
+5fthf_e,cpd02197
+5fthf_c,cpd02197
+5htrp_c,cpd00490
+srtn_c,cpd00579
+5homeprazole_e,CHEBI:63840
+5homeprazole_c,CHEBI:63840
+5hoxindact_c,cpd03345
+5hoxindoa_c,cpd03346
+5htrp_e,cpd00490
+5mthf_e,cpd00345
+5mthf_c,cpd00345
+5thf_c,5thf
+5thf_l,5thf
+5thf_m,5thf
+6dhf_c,6dhf
+6dhf_l,6dhf
+6dhf_m,6dhf
+6htststerone_c,cpd10196
+6htststerone_e,cpd10196
+6htststerone_r,cpd10196
+6thf_c,HMDB60217
+6thf_l,HMDB60217
+6thf_m,HMDB60217
+7dhchsterol_r,cpd00857
+7dhchsterol_c,cpd00857
+7dhf_c,CHEBI:89846
+7dhf_l,CHEBI:89846
+7dhf_m,CHEBI:89846
+7thf_c,7thf
+7thf_l,7thf
+7thf_m,7thf
+man_c,cpd00138
+m2mn_l,HMDB06537
+man_l,cpd00138
+mn_l,HMDB06535
+galgluside_hs_c,Galactosyl glucosyl ceramide
+udpgal_c,C00052
+thcrm_hs_c,cpd02885
+udp_c,C00015
+h_g,cpd00067
+galgluside_hs_g,Galactosyl glucosyl ceramide
+udpgal_g,C00052
+thcrm_hs_g,cpd02885
+udp_g,C00015
+T_antigen_g,cpd12605
+uacgam_g,cpd00037
+core2_g,Core2
+aact_c,cpd01298
+mthgxl_c,cpd00428
+aact_m,cpd01298
+L2aadp6sa_m,cpd01046
+fucgalacglcgalgluside_hs_g,cpd12834
+udpacgal_g,cpd00175
+acgalfucgalacglcgalgluside_hs_g,cpd21533
+galfucgalacglcgalgluside_hs_g,cpd12833
+fuc12gal14acglcgalgluside_hs_g,cpd21543
+fucgalacgalfuc12gal14acglcgalgluside_hs_g,cpd21546
+acgalfucgalacgalfuc12gal14acglcgalgluside_hs_g,cpd21547
+fucgalacglcgal14acglcgalgluside_hs_g,cpd21557
+acgalfucgalacglcgal14acglcgalgluside_hs_g,cpd21558
+galfucgalacglcgal14acglcgalgluside_hs_g,cpd21558
+fucfucgalacglcgalacglcgal14acglcgalgluside_hs_g,cpd21565
+galgalfucfucgalacglcgalacglcgal14acglcgalgluside_hs_g,G10387
+sucsal_m,cpd00199
+abt_c,cpd00417
+xylu_L_c,cpd00259
+abt_e,cpd00417
+h_l,cpd00067
+4abut_l,cpd00281
+4abut_e,cpd00281
+2maacoa_m,cpd02124
+ppcoa_m,cpd00086
+aacoa_m,cpd00279
+coa_x,cpd00010
+accoa_x,cpd00022
+aacoa_x,cpd00279
+acac_c,cpd00142
+acac_m,cpd00142
+3odcoa_x,cpd03119
+occoa_x,cpd01335
+3oddcoa_x,cpd03117
+dcacoa_x,cpd03128
+3otdcoa_x,cpd12689
+ddcacoa_x,cpd01260
+3ohdcoa_x,cpd03114
+tdcoa_x,cpd01695
+3ohodcoa_x,cpd14935
+pmtcoa_x,cpd00134
+3ohxccoa_x,cpd15207
+ttccoa_x,cpd15297
+acac_x,cpd00142
+acald_m,cpd00071
+acald_c,cpd00071
+acald_r,cpd00071
+acald_x,cpd00071
+atp_m,C00002
+adp_m,cpd00008
+pi_m,cpd00009
+hco3_m,cpd00242
+malcoa_m,cpd00070
+accoa_c,cpd00022
+accoa_g,cpd00022
+amp_m,C00020
+ppi_m,cpd00012
+ppa_m,cpd00141
+accoa_n,cpd00022
+accoa_r,cpd00022
+acetone_e,cpd00178
+acetone_c,cpd00178
+acetone_m,cpd00178
+acgalfucgalacgalfuc12gal14acglcgalgluside_hs_e,cpd21547
+acgalfucgalacgalfuc12gal14acglcgalgluside_hs_c,cpd21547
+acgal_c,cpd11809
+acgal1p_c,cpd15390
+itp_c,cpd00068
+idp_c,cpd00090
+acgal_g,cpd11809
+acgal_l,cpd11809
+gam6p_c,cpd00288
+acgam6p_c,cpd00293
+acgam_c,cpd00122
+acgam1p_c,cpd02611
+acgam_l,cpd00122
+acgbgbside_hs_c,Acgbgbside hs
+acgbgbside_hs_g,Acgbgbside hs
+acgbgbside_hs_l,Acgbgbside hs
+acgpail_hs_c,cpd11839
+ac_c,cpd00029
+gpail_hs_c,cpd12500
+acglu_m,C00624
+ac_e,cpd00029
+ach_e,cpd01367
+chol_e,cpd00098
+ach_n,cpd01367
+ach_c,cpd01367
+cit_c,cpd00137
+oaa_c,cpd00032
+acmanap_c,cpd02612
+pep_c,cpd00061
+acnamp_c,cpd03733
+man6p_c,cpd00235
+kdnp_c,Kdnp
+acnam_c,cpd00232
+acnam_l,cpd00232
+acnam_n,cpd00232
+acngalacglcgal14acglcgalgluside_hs_e,cpd21573
+acngalacglcgal14acglcgalgluside_hs_c,cpd21573
+acngalacglcgal14acglcgalgluside_hs_g,cpd21573
+acmana_c,cpd27563
+2mbcoa_m,cpd00760
+fad_m,cpd00015
+2mb2coa_m,cpd02125
+fadh2_m,C01352
+btcoa_m,cpd00120
+ivcoa_m,cpd01882
+3mb2coa_m,cpd01966
+ibcoa_m,cpd00481
+2mp2coa_m,cpd02187
+o2_x,cpd00007
+h2o2_x,cpd00025
+hdd2coa_x,cpd03126
+acorn_c,cpd00342
+orn_c,cpd00064
+cit_m,cpd00137
+icit_m,cpd00260
+fad_x,cpd00015
+fadh2_x,C01352
+dhcholoylcoa_x,cpd03230
+thcholoylcoa_x,cpd03231
+h2o_x,cpd00001
+cholcoas_x,cpd17481
+cholcoads_x,C05460
+fmn_c,cpd00050
+ribflv_c,cpd00220
+acrn_c,cpd01682
+acrn_m,cpd01682
+amp_c,C00020
+ppi_c,cpd00012
+ppcoa_c,cpd00086
+ppa_c,cpd00141
+ac_m,cpd00029
+Nacsertn_c,cpd00721
+melatn_c,cpd01124
+ac_g,cpd00029
+acetol_c,cpd03105
+adn_c,cpd00182
+ins_c,cpd00246
+nh4_e,cpd00013
+adn_e,cpd00182
+ins_e,cpd00246
+ade_e,cpd00128
+ade_c,cpd00128
+gtp_c,C00044
+gdp_c,C00035
+gtp_m,C00044
+gdp_m,C00035
+damp_c,cpd00294
+datp_c,C00131
+dadp_c,cpd00177
+ametam_c,cpd00837
+camp_c,cpd00446
+adn_m,cpd00182
+g1p_c,cpd00089
+adpman_c,cpd03700
+man1p_c,cpd00485
+adprib_e,cpd00251
+adprib_c,cpd00251
+adp_x,cpd00008
+adrncoa_c,cpd14891
+adrncoa_x,cpd14891
+crn_c,cpd00266
+adrncrn_c,Adrncrn
+adrncoa_m,cpd14891
+crn_m,cpd00266
+adrncrn_m,Adrncrn
+adrnl_e,cpd00583
+adrn_e,cpd16342
+adrn_c,cpd16342
+aps_c,cpd00193
+dcamp_c,cpd02375
+fum_c,cpd00106
+25aics_c,cpd19032
+aicar_c,cpd02851
+aflatoxin_e,cpd04172
+aflatoxin_c,cpd04172
+cdpchol_c,cpd00256
+cmp_c,C00055
+cdpea_c,cpd00444
+Rtotal2_c,Rtotal2
+agm_m,cpd00152
+ptrc_m,cpd00118
+urea_m,cpd00073
+Rtotal2coa_c,Rtotal2coa
+alpa_hs_c,cpd00517
+pa_hs_c,cpd11422
+ala_L_m,cpd00035
+glx_m,cpd00040
+gly_m,cpd00033
+pyr_x,cpd00020
+ala_L_x,cpd00035
+glx_x,cpd00040
+gly_x,cpd00033
+ahandrostanglc_c,C11136
+ahandrostanglc_e,C11136
+ahandrostanglc_r,C11136
+ahcys_r,cpd00019
+air_c,cpd02140
+5aizc_c,cpd02893
+succoa_m,cpd00078
+mal_L_c,cpd00130
+mal_L_m,cpd00130
+akg_e,C00026
+akg_x,C00026
+prgstrn_c,cpd00325
+aprgstrn_c,C04042
+xol7ah_c,cpd03234
+xol7ah2_c,cpd03235
+xoldioloneh_c,cpd03236
+xoltriol_c,cpd03237
+xol7aone_c,cpd03238
+xoldiolone_c,cpd03239
+ala_L_e,cpd00035
+ala_L_c,cpd00035
+asn_L_c,cpd00132
+asn_L_e,cpd00132
+cys_L_c,cpd00084
+cys_L_e,cpd00084
+ala_D_e,cpd00117
+ala_D_c,cpd00117
+gln_L_c,cpd00053
+gln_L_e,cpd00053
+gly_c,cpd00033
+gly_e,cpd00033
+ser_L_c,cpd00054
+ser_L_e,cpd00054
+thr_L_c,cpd00161
+thr_L_e,cpd00161
+12ppd_R_c,cpd00453
+lald_D_c,cpd00693
+12ppd_S_c,cpd19024
+lald_L_c,cpd00334
+etoh_c,cpd00363
+id3acald_c,cpd00486
+ind3ac_c,cpd00703
+id3acald_m,cpd00486
+ind3ac_m,cpd00703
+pristanal_c,CHEBI:49189
+prist_c,cpd27807
+aldstrn_c,cpd01228
+aldstrn_e,cpd01228
+aldstrn_m,cpd01228
+dhap_c,cpd00095
+arachd_c,cpd00188
+12HPET_c,cpd03554
+15HPET_c,cpd03555
+5HPET_c,C05356
+leuktrA4_c,cpd00675
+dhcholestancoa_x,C04644
+h2o_r,cpd00001
+o2_r,cpd00007
+dhcholestancoa_r,C04644
+cholcoar_x,cpd11262
+cholcoar_r,cpd11262
+amuco_c,cpd01496
+amet_r,cpd00017
+amet_m,cpd00017
+ahcys_m,cpd00019
+imp_c,C00130
+cgly_e,cpd01017
+amp_x,C00020
+amp_r,C00020
+strch1_e,Strch1
+glc_D_e,cpd00027
+strch2_e,Strch2
+andrstrnglc_c,cpd08017
+andrstrnglc_e,cpd08017
+andrstrnglc_r,cpd08017
+andrstrn_e,cpd00409
+andrstrn_c,cpd00409
+andrstrn_r,cpd00409
+antipyrene_e,cpd19134
+antipyrene_c,cpd19134
+2aobut_m,cpd02053
+msa_m,cpd00191
+ala_B_m,cpd00085
+apnnox_e,cpd01783
+apnnox_c,cpd01783
+apoC_c,cpd12848
+lys_L_c,cpd00549
+apoC_Lys_c,cpd12848
+apoC_m,cpd12848
+lys_L_m,cpd00549
+apoC_Lys_m,cpd12848
+apoC_Lys_btn_c,cpd12848
+biocyt_c,cpd03293
+apoC_Lys_btn_m,cpd12848
+biocyt_m,cpd03293
+appnn_e,cpd03747
+appnn_c,cpd03747
+aprut_c,cpd01758
+n4abutn_c,cpd03529
+aqcobal_e,cpd00730
+aqcobal_c,cpd00730
+arab_L_e,cpd00224
+arab_L_c,cpd00224
+arachcoa_c,cpd01393
+arachcoa_x,cpd01393
+arachcrn_c,CHEBI:73100
+arachcoa_m,cpd01393
+arachcrn_m,CHEBI:73100
+arachdcoa_c,cpd01519
+arachdcoa_x,cpd01519
+arachd_e,cpd00188
+arachd_r,cpd00188
+arach_e,cpd03848
+arach_c,cpd03848
+arg_L_m,cpd00051
+lys_L_e,cpd00549
+arg_L_e,cpd00051
+arg_L_c,cpd00051
+orn_m,cpd00064
+argsuc_c,C03406
+citr_L_c,cpd00274
+sgalside_hs_l,cpd12831
+galside_hs_l,C02686
+so4_l,cpd00048
+Rtotal3_c,Rtotal3crn
+pmtcoa_c,cpd00134
+hdcoa_c,HMDB06532
+tdcoa_c,cpd01695
+lnlncacoa_c,cpd14883
+lnlncgcoa_c,cpd01942
+strdnccoa_c,cpd14884
+dlnlcgcoa_c,HMDB03947
+tmndnccoa_c,cpd14886
+lnlccoa_c,cpd01398
+clpndcoa_c,HMDB06267
+dcsptn1coa_c,cpd14894
+c226coa_c,cpd14890
+stcoa_c,cpd00327
+odecoa_c,cpd00399
+octd11ecoa_c,HMDB06521
+lneldccoa_c,Lneldccoa
+nrvnccoa_c,cpd16346
+od2coa_c,cpd14937
+ttccoa_c,cpd15297
+hexccoa_c,Hexacosanoyl CoA n C260CoA
+eicostetcoa_c,cpd14885
+tetpent6coa_c,cpd14893
+tetpent3coa_c,cpd14888
+tettet6coa_c,C16171
+tethex3coa_c,cpd14889
+hdd2coa_c,cpd03126
+pmtcoa_m,cpd00134
+crm_hs_l,cpd00167
+sphings_l,cpd00267
+ascb_L_c,cpd00059
+o2s_c,cpd00532
+dhdascb_c,cpd00335
+ascb_L_e,cpd00059
+nh4_m,cpd00013
+asn_L_m,cpd00132
+Asn_X_Ser_Thr_l,cpd12235
+cbp_c,cpd00146
+cbasp_c,cpd00343
+asp_D_e,cpd00320
+asp_D_c,cpd00320
+k_c,cpd00205
+k_e,cpd00205
+asp_D_x,cpd00320
+Nacasp_m,cpd00767
+asp_L_e,cpd00041
+oaa_m,cpd00032
+atp_r,C00002
+adp_r,cpd00008
+atp_e,C00002
+pi_e,cpd00009
+amp_e,C00020
+adp_e,cpd00008
+atp_n,C00002
+atp_x,C00002
+avite2_e,cpd09852
+avite2_c,cpd09852
+gbside_hs_g,cpd02088
+ga2_hs_g,cpd03656
+ga1_hs_g,cpd03657
+gm2_hs_g,C04884
+gm1_hs_g,cpd12640
+gd2_hs_g,cpd03655
+gd1b_hs_g,cpd03661
+gt2_hs_g,cpd21587
+galgbside_hs_g,cpd21579
+acglcgalgluside_hs_g,cpd02942
+galacglcgalgluside_hs_g,cpd02989
+gal14acglcgalgluside_hs_g,cpd03740
+acglcgal14acglcgalgluside_hs_g,cpd03006
+galacglcgal14acglcgalgluside_hs_g,cpd21554
+galacgalfuc12gal14acglcgalgluside_hs_g,cpd21545
+acglcgalacglcgal14acglcgalgluside_hs_g,cpd21563
+galacglc13galacglcgal14acglcgalgluside_hs_g,cpd21556
+h2o_g,cpd00001
+gm1a_hs_g,G00131
+gluside_hs_g,cpd00878
+cholcoa_x,cpd01237
+gchola_x,cpd01318
+taur_x,cpd00210
+tchola_x,cpd03047
+dgcholcoa_x,cpd03164
+dgchol_x,C05466
+btn_c,cpd00104
+btamp_c,cpd03517
+btn_m,cpd00104
+btamp_m,cpd03517
+ala_B_c,cpd00085
+ala_B_e,cpd00085
+4tmeabutn_c,cpd00870
+succ_c,cpd00036
+caro_c,cpd01420
+retinal_c,cpd00304
+glc_D_c,cpd00027
+bhb_m,cpd00797
+gdpmann_c,cpd00083
+betald_m,cpd00447
+glyb_m,cpd00540
+bhb_e,cpd00797
+bhb_c,cpd00797
+hcys_L_c,cpd00135
+glyb_c,cpd00540
+dmgly_c,cpd00756
+met_L_c,cpd00060
+bildglcur_e,cpd03428
+bildglcur_c,cpd03428
+bildglcur_r,cpd03428
+bilglcur_e,cpd02141
+bilglcur_c,cpd02141
+bilglcur_r,cpd02141
+biliverd_c,cpd00389
+bilirub_c,cpd00376
+bilirub_e,cpd00376
+bilirub_r,cpd00376
+biocyt_n,cpd03293
+h_r,cpd00067
+dolp_L_r,cpd11619
+dolmanp_U_r,Dolmanp U
+h2o_n,cpd00001
+lys_L_n,cpd00549
+btn_n,cpd00104
+biocyt_e,cpd03293
+btn_e,cpd00104
+3uib_c,C05100
+3aib_D_c,cpd00886
+but_c,cpd00211
+but_m,cpd00211
+bvite_e,cpd09851
+bvite_c,cpd09851
+bz_e,cpd00153
+bz_c,cpd00153
+bz_r,cpd00153
+nadph_r,cpd00005
+nadp_r,C00006
+44mctr_r,cpd08302
+44mzym_r,cpd03038
+pmtcrn_c,cpd01915
+pmtcrn_m,cpd01915
+hdcecrn_c,Hdcecrn
+hdd2crn_c,CHEBI:86031
+hdcoa_m,HMDB06532
+hdcecrn_m,Hdcecrn
+hdd2coa_m,cpd03126
+hdd2crn_m,CHEBI:86031
+stcrn_c,CHEBI:73074
+stcoa_m,cpd00327
+stcrn_m,CHEBI:73074
+odecrn_c,HMDB05065
+odecoa_m,cpd00399
+odecrn_m,HMDB05065
+arachdcrn_c,Arachdcrn
+arachdcoa_m,cpd01519
+arachdcrn_m,Arachdcrn
+c226coa_x,cpd14890
+c226crn_c,HMDB62467
+c226coa_m,cpd14890
+c226crn_m,HMDB62467
+co2_r,cpd00011
+4mzym_int1_r,cpd14544
+4mzym_int2_r,cpd14552
+nadh_r,cpd00004
+nad_r,C00003
+zym_int2_r,cpd24507
+zymst_r,cpd03221
+ca2_c,cpd00063
+ca2_e,cpd00063
+caro_e,cpd01420
+carveol_e,cpd00711
+carveol_c,cpd00711
+etoh_x,cpd00363
+h2o2_m,cpd00025
+cbl2_c,C00541
+cbl2_m,C00541
+nh4_r,cpd00013
+glc_D_r,cpd00027
+cbp_r,cpd00146
+g6p_r,cpd00079
+cbp_m,cpd00146
+pi_r,cpd00009
+ppi_r,cpd00012
+prostge1_c,cpd02889
+prostge2_c,cpd00454
+prostgf2_c,C00639
+cdpdag_hs_c,Cytidine-5''-Diphosphate-Diacylglycerol
+inost_c,cpd00121
+pail_hs_c,cpd11822
+cdpdag_hs_m,Cytidine-5''-Diphosphate-Diacylglycerol
+ctp_c,cpd00052
+pa_hs_m,cpd11422
+ctp_m,cpd00052
+dag_hs_c,cpd11423
+pchol_hs_c,cpd11624
+pe_hs_c,cpd11456
+crm_hs_c,cpd00167
+crmp_hs_c,cpd01899
+crm_hs_g,cpd00167
+crm_hs_r,cpd00167
+gluside_hs_c,cpd00878
+gluside_hs_r,cpd00878
+cgly_c,cpd01017
+chsterol_r,cpd00160
+xol25oh_r,cpd11199
+chol_c,cpd00098
+coa_n,cpd00010
+chol_n,cpd00098
+cholp_c,C00588
+chol_m,cpd00098
+cholate_e,cpd00526
+cholate_c,cpd00526
+cholp_g,C00588
+cholp_l,C00588
+chol_g,cpd00098
+chol_r,cpd00098
+chsterol_c,cpd00160
+chsterols_c,cpd18026
+chsterol_l,cpd00160
+chsterol_m,cpd00160
+chsterol_g,cpd00160
+chtn_c,cpd11683
+acgam_e,cpd00122
+chtn_e,cpd11683
+itaccoa_m,cpd00416
+citmcoa_L_m,cpd00743
+citr_L_m,cpd00274
+cit_e,cpd00137
+pep_m,cpd00061
+creat_m,cpd00250
+pcreat_m,cpd01550
+creat_c,cpd00250
+pcreat_c,cpd01550
+cl_e,cpd00099
+cl_c,cpd00099
+for_c,cpd00047
+for_e,cpd00047
+i_c,cpd00534
+i_e,cpd00534
+oxa_c,cpd00180
+oxa_e,cpd00180
+clpndcoa_x,HMDB06267
+clpndcrn_c,HMDB06496
+clpndcoa_m,HMDB06267
+clpndcrn_m,HMDB06496
+clpnd_e,C16513
+clpnd_c,C16513
+pglyc_hs_c,cpd11652
+clpn_hs_c,cpd12801
+cmp_g,C00055
+cmpacna_c,cpd00112
+cmpacna_g,cpd00112
+cmpacna_n,cpd00112
+ppi_n,cpd00012
+ctp_n,cpd00052
+co2_g,cpd00011
+co2_x,cpd00011
+coa_g,cpd00010
+coa_l,cpd00010
+coa_r,cpd00010
+coke_r,cpd01014
+egme_r,cpd09199
+2dpmhobq_m,CHEBI:50771
+q10_m,cpd08232
+2dp6mobq_m,cpd23043
+2dp6mobq_me_m,cpd23044
+2dp6mep_m,cpd25881
+Tn_antigen_g,cpd12535
+core3_g,cpd11842
+core4_g,cpd02992
+co_c,cpd00204
+co_e,cpd00204
+T4hcinnm_m,cpd00604
+coumarin_e,cpd03479
+coumarin_c,cpd03479
+creat_e,cpd00250
+crmp_hs_e,cpd01899
+crn_x,cpd00266
+pcrn_x,cpd01934
+pcrn_c,cpd01934
+acrn_x,cpd01682
+crn_e,cpd00266
+dmnoncrn_x,CHEBI:63874
+dmnoncrn_m,CHEBI:63874
+crtsl_e,cpd00546
+crtsl_c,cpd00546
+crtsl_m,cpd00546
+crtsl_r,cpd00546
+crtstrn_e,cpd01450
+crtstrn_c,cpd01450
+crtstrn_m,cpd01450
+crvnc_e,C06429
+crvnc_c,C06429
+Ser_Gly_Ala_X_Gly_l,cpd12044
+pcrn_m,cpd01934
+dmnoncoa_x,CHEBI:63856
+ppcoa_x,cpd00086
+acrn_r,cpd01682
+crn_r,cpd00266
+csn_e,cpd00307
+csn_c,cpd00307
+cyan_e,cpd00150
+cyan_c,cpd00150
+cyan_m,cpd00150
+focytC_m,cpd00109
+q10h2_m,cpd28300
+Lcystin_c,cpd00381
+gthrd_c,cpd00042
+gthox_c,cpd00111
+mercppyr_c,cpd00706
+cys_L_m,cpd00084
+glu_L_e,cpd00023
+Lcystin_e,cpd00381
+cytd_c,cpd00367
+uri_c,cpd00249
+cmp_m,C00055
+cytd_m,cpd00367
+nh4_n,cpd00013
+h_n,cpd00067
+cytd_n,cpd00367
+uri_n,cpd00249
+cytd_e,cpd00367
+cytd_l,cpd00367
+cdp_c,cpd00096
+dgtp_c,cpd00241
+dgdp_c,cpd00295
+cmp_n,C00055
+cdp_n,cpd00096
+dgtp_n,cpd00241
+dgdp_n,cpd00295
+dcmp_c,cpd00206
+dcdp_c,cpd00533
+dcmp_n,cpd00206
+dcdp_n,cpd00533
+dctp_c,cpd00356
+dctp_n,cpd00356
+datp_n,C00131
+dadp_n,cpd00177
+utp_c,C00075
+udp_n,C00015
+utp_n,C00075
+cdp_m,cpd00096
+adp_n,cpd00008
+gtp_n,C00044
+gdp_n,C00035
+3aib_D_e,cpd00886
+3aib_D_m,cpd00886
+dad_2_c,cpd00438
+din_c,cpd03279
+dad_2_e,cpd00438
+din_e,cpd03279
+dag_hs_r,cpd11423
+pa_hs_n,cpd11422
+dag_hs_n,cpd11423
+dag_hs_e,cpd11423
+nh4_x,cpd00013
+ala_D_x,cpd00117
+arg_D_x,cpd00586
+5g2oxpt_x,cpd02364
+23doguln_c,cpd02784
+oaa_x,cpd00032
+dd2coa_m,cpd02060
+dd3coa_m,cpd01887
+dcmp_m,cpd00206
+dcyt_m,cpd00654
+dcyt_n,cpd00654
+dcsptn1coa_x,cpd14894
+dcsptn1crn_c,HMDB06321
+dcsptn1coa_m,cpd14894
+dcsptn1crn_m,HMDB06321
+dcsptn1_e,CHEBI:65136
+dcsptn1_c,CHEBI:65136
+L_dpchrm_c,cpd01169
+56dihindlcrbxlt_c,cpd02571
+dcyt_c,cpd00654
+duri_c,cpd00412
+duri_n,cpd00412
+dcyt_e,cpd00654
+4h2oglt_m,cpd00830
+debrisoquine_e,cpd09492
+debrisoquine_c,cpd09492
+decdp_c,cpd02746
+decdp_m,cpd02746
+dedoldp_L_c,C05859
+dedolp_L_c,Dedolp L
+dolichol_L_c,cpd11662
+tag_hs_c,cpd11677
+dgchol_e,C05466
+dgchol_c,C05466
+datp_m,C00131
+dadp_m,cpd00177
+dgdp_m,cpd00295
+dgmp_m,cpd00296
+dgsn_m,cpd00277
+dgsn_e,cpd00277
+dgsn_c,cpd00277
+3dhguln_c,cpd00473
+dhdascb_e,cpd00335
+dhap_x,cpd00095
+dhcholestanate_m,HMDB00359
+dhcholestanate_x,HMDB00359
+fad_r,cpd00015
+fadh2_r,C01352
+zymstnl_r,cpd02398
+chlstol_r,cpd03222
+lthstrl_r,cpd00877
+dsmsterol_r,cpd01243
+ddsmsterol_r,cpd03037
+dhcrm_hs_c,cpd08908
+fad_c,cpd00015
+fadh2_c,C01352
+3dpdhb_me_m,cpd25896
+dheas_e,cpd02774
+dheas_c,cpd02774
+dheas_r,cpd02774
+dhea_c,cpd00904
+dhea_r,cpd00904
+dhf_c,cpd00330
+dhf_l,cpd00330
+dhf_m,cpd00330
+dhor_S_c,cpd00282
+orot_c,cpd00247
+56dura_c,cpd00337
+cala_c,C02642
+56dthm_c,cpd00673
+dhbpt_c,cpd00231
+thbpt_c,cpd00233
+mlthf_c,cpd00125
+didp_c,cpd00976
+didp_n,cpd00976
+digalsgalside_hs_c,cpd12831
+digalsgalside_hs_g,cpd12831
+digalside_hs_c,cpd03652
+digalside_hs_g,cpd03652
+digalside_hs_l,cpd03652
+ditp_c,cpd00977
+ditp_n,cpd00977
+dkmpp_c,cpd11295
+2kmb_c,cpd00869
+lac_D_e,cpd00221
+lac_D_c,cpd00221
+lac_D_m,cpd00221
+dlnlcgcrn_c,Dlnlcgcrn
+dlnlcgcoa_m,HMDB03947
+dlnlcgcrn_m,Dlnlcgcrn
+dlnlcg_e,C03242
+dlnlcg_c,C03242
+13_cis_oretn_n,13 cis oretn
+13_cis_retn_n,cpd00577
+dctp_m,cpd00356
+dgtp_m,cpd00241
+dttp_m,C00459
+dttp_n,C00459
+ethamp_r,cpd00285
+hretn_n,cpd16475
+kdn_c,HMDB00425
+melanin_c,cpd12744
+oretn_n,HMDB12789
+Ser_Thr_l,cpd12235
+sprm_c,cpd00558
+yvite_c,cpd01631
+dmantipyrine_e,C13008
+dmantipyrine_c,C13008
+ppi_x,cpd00012
+dmpp_x,cpd00202
+ipdp_x,cpd00113
+grdp_x,cpd00283
+fald_m,cpd00055
+dmgly_m,cpd00756
+sarcs_m,cpd00183
+dmhptcrn_c,CHEBI:84095
+dmhptcoa_m,CHEBI:84847
+dmhptcrn_m,CHEBI:84095
+dmhptcrn_e,CHEBI:84095
+dmnoncrn_c,CHEBI:63874
+dmnoncoa_c,CHEBI:63856
+dmnoncoa_m,CHEBI:63856
+dnad_c,cpd00638
+dnad_n,cpd00638
+dcdp_m,cpd00533
+dtdp_m,cpd00297
+dtdp_c,cpd00297
+dudp_c,cpd00978
+dudp_m,cpd00978
+dutp_c,C00460
+dutp_m,C00460
+dttp_c,C00459
+thrnt_c,cpd01138
+dolglcp_L_c,cpd11831
+dolglcp_L_r,cpd11831
+dolichol_L_r,cpd11662
+dolp_L_c,cpd11619
+dolmanp_U_c,Dolmanp U
+2c23dh56dhoxin_c,cpd03330
+dopaqn_c,cpd00612
+dopasf_c,cpd09522
+dopasf_e,cpd09522
+dopa_e,cpd02357
+orn_D_x,cpd00404
+5a2opntn_x,cpd00815
+dpcoa_l,cpd00655
+dpcoa_c,cpd00655
+3pg_c,cpd00169
+23dpg_c,cpd00853
+13dpg_c,cpd00203
+pi_x,cpd00009
+5dpmev_x,cpd00841
+ipdp_c,cpd00113
+frdp_c,cpd00350
+drib_e,cpd01242
+2dr5p_c,cpd00510
+g3p_c,cpd00102
+dtdp_n,cpd00297
+dudp_n,cpd00978
+dump_c,cpd00299
+dump_n,cpd00299
+ura_c,cpd00092
+thym_c,cpd00151
+dump_m,cpd00299
+duri_m,cpd00412
+duri_e,cpd00412
+dutp_n,C00460
+eaflatoxin_e,cpd20840
+eaflatoxin_c,cpd20840
+ebastineoh_e,Ebastineoh
+ebastineoh_c,Ebastineoh
+ebastineoh_r,Ebastineoh
+ebastine_e,D01478
+ebastine_c,D01478
+ebastine_r,D01478
+3hbcoa_m,cpd00842
+b2coa_x,cpd00650
+3hbcoa_x,cpd00842
+3hmbcoa_m,cpd02691
+eicostetcrn_c,Eicostetcrn
+eicostetcoa_m,cpd14885
+eicostetcrn_m,Eicostetcrn
+eicostet_e,HMDB02177
+eicostet_c,HMDB02177
+elaidcrn_c,CHEBI:86038
+od2coa_m,cpd14937
+elaidcrn_m,CHEBI:86038
+elaid_e,cpd01179
+elaid_c,cpd01179
+estradiolglc_e,C03033
+estradiolglc_c,C03033
+estradiolglc_r,C03033
+estradiol_e,cpd00702
+estradiol_c,cpd00702
+estradiol_r,cpd00702
+estriolglc_c,C05504
+estriolglc_e,C05504
+estriolglc_r,C05504
+estriol_r,cpd03061
+estriol_c,cpd03061
+estroneglc_c,cpd08015
+estroneglc_e,cpd08015
+estroneglc_r,cpd08015
+estrones_e,cpd01669
+estrones_c,cpd01669
+estrone_r,cpd00362
+estrone_c,cpd00362
+ethamp_c,cpd00285
+etha_c,cpd00162
+10fthf_e,cpd00201
+10fthf5glu_e,10fthf5glu
+10fthf6glu_e,10fthf6glu
+10fthf7glu_e,10fthf7glu
+13_cis_retnglc_e,13 cis retnglc
+35cgmp_e,cpd00697
+3aib_e,cpd02096
+4hphac_e,cpd00489
+5dhf_e,5dhf
+5thf_e,5thf
+6dhf_e,6dhf
+6thf_e,HMDB60217
+7dhf_e,CHEBI:89846
+7thf_e,7thf
+adprbp_e,cpd02079
+ak2lgchol_hs_e,cpd02649
+aprgstrn_e,C04042
+avite1_e,cpd01628
+camp_e,cpd00446
+chsterol_e,cpd00160
+cmp_e,C00055
+dhf_e,cpd00330
+digalsgalside_hs_e,cpd12831
+fucacgalfucgalacglcgalgluside_hs_e,cpd21534
+fucacngal14acglcgalgluside_hs_e,cpd21551
+fucfuc12gal14acglcgalgluside_hs_e,cpd21544
+fucfucgalacglcgalgluside_hs_e,cpd21536
+fucgalfucgalacglcgalgluside_hs_e,cpd21532
+fuc_L_e,cpd00751
+galfucgalacglcgal14acglcgalgluside_hs_e,cpd21558
+galgalfucfucgalacglcgalacglcgal14acglcgalgluside_hs_e,G10387
+gbside_hs_e,cpd02088
+gchola_e,cpd01318
+gdp_e,C00035
+gluala_e,cpd02343
+glyc_S_e,CHEBI:74324
+gmp_e,cpd00126
+gp1calpha_hs_e,CHEBI:87802
+gq1b_hs_e,cpd03659
+gq1balpha_hs_e,cpd21594
+gsn_e,cpd00311
+gt1a_hs_e,cpd03658
+gthox_e,cpd00111
+gthrd_e,cpd00042
+gtp_e,C00044
+h2o2_e,cpd00025
+ha_e,cpd23482
+ha_pre1_e,cpd02913
+hcoumarin_e,cpd06210
+hdca_e,cpd00214
+hdcea_e,cpd05274
+hestratriol_e,cpd09908
+hexc_e,cpd15240
+hista_e,cpd00312
+hom_L_e,cpd00227
+hpdca_e,cpd24916
+htaxol_e,Htaxol
+idp_e,cpd00090
+imp_e,C00130
+inost_e,cpd00121
+ksi_e,CHEBI:111173
+leuktrA4_e,cpd00675
+leuktrB4_e,cpd01464
+leuktrC4_e,cpd01465
+leuktrD4_e,cpd03540
+leuktrE4_e,cpd03541
+leuktrF4_e,cpd03878
+lgnc_e,cpd05235
+limnen_e,cpd00407
+lipoate_e,cpd00541
+lneldc_e,Lneldc
+lnlc_e,cpd01122
+lnlnca_e,cpd03850
+lnlncg_e,cpd03849
+lpchol_hs_e,cpd02601
+mag_hs_e,Monoacylglycerol 2
+meoh_e,cpd00116
+mercplaccys_e,HMDB06512
+mthgxl_e,cpd00428
+nad_e,C00003
+nadp_e,C00006
+ncam_e,cpd00133
+nifedipine_e,cpd04486
+no_e,cpd00418
+npthl_e,cpd00618
+nrpphr_e,cpd00429
+nrpphrsf_e,CHEBI:90022
+nrvnc_e,cpd05238
+o2s_e,cpd00532
+oagd3_hs_e,G00169
+ocdca_e,cpd01080
+octa_e,cpd03846
+omeprazole_e,cpd04529
+onpthl_e,cpd10483
+paf_hs_e,cpd02803
+pchol_hs_e,cpd11624
+pe_hs_e,cpd11456
+peplys_e,cpd12043
+perillyl_e,cpd01614
+pglyc_hs_e,cpd11652
+pheacgln_e,cpd02559
+phyQ_e,cpd01401
+phyt_e,cpd01130
+prgstrn_e,cpd00325
+pro_D_e,cpd00567
+prostgd2_e,cpd00527
+prostge1_e,cpd02889
+prostge2_e,cpd00454
+prostgf2_e,C00639
+ps_hs_e,cpd11455
+ptdca_e,cpd16351
+rbt_e,cpd00366
+retinol_e,cpd00365
+retinol_9_cis_e,cpd16480
+retinol_cis_11_e,cpd00667
+retnglc_e,13 cis retnglc
+Rtotal2_e,Rtotal2
+Rtotal3_e,Rtotal3crn
+sarcs_e,cpd00183
+ser_D_e,cpd00550
+sl_L_e,cpd08338
+spc_hs_e,cpd02284
+sph1p_e,cpd00824
+sphs1p_e,cpd03651
+srtn_e,cpd00579
+strdnc_e,cpd15016
+tag_hs_e,cpd11677
+tagat_D_e,cpd00589
+taxol_e,cpd04580
+tchola_e,cpd03047
+tcynt_e,cpd01211
+tdchola_e,C05465
+tethex3_e,HMDB13025
+tetpent3_e,CHEBI:77201
+tetpent6_e,CHEBI:77228
+tettet6_e,CHEBI:77227
+thf_e,C00101
+thmmp_e,cpd00793
+thmtp_e,cpd01937
+thym_e,cpd00151
+thyox_L_e,cpd01259
+tmndnc_e,C06428
+tolbutamide_e,cpd04409
+triodthy_e,cpd01621
+triodthysuf_e,CHEBI:35432
+tststerone_e,cpd00420
+tststeroneglc_e,cpd08016
+tststerones_e,CHEBI:84094
+tsul_e,cpd00268
+ttdca_e,cpd03847
+txa2_e,cpd01480
+tymsf_e,CHEBI:125571
+Tyr_ggn_e,Tyr ggn
+udp_e,C00015
+ump_e,cpd00091
+urate_e,cpd00300
+utp_e,C00075
+vacc_e,cpd05279
+vitd3_e,cpd03226
+whddca_e,cpd05232
+whhdca_e,cpd19486
+whtststerone_e,cpd03140
+whttdca_e,cpd30627
+xolest_hs_e,cpd01664
+xoltri24_e,cpd11198
+xoltri25_e,cpd11200
+xoltri27_e,cpd03782
+xylt_e,cpd00306
+yvite_e,cpd01631
+fuc1p_L_c,cpd01912
+gdpfuc_c,cpd00272
+gdp_g,C00035
+gdpfuc_g,cpd00272
+ddca_c,cpd01741
+ttdca_c,cpd03847
+ttdcea_c,9E-Tetradecenoic Acid (N-C14:1)
+hdca_c,cpd00214
+hdcea_c,cpd05274
+ocdca_c,cpd01080
+lnlc_c,cpd01122
+lneldc_c,Lneldc
+ptdca_c,cpd16351
+ptdcacoa_c,HMDB60165
+hpdca_c,cpd24916
+hpdcacoa_c,cpd11611
+vacc_c,cpd05279
+lnlncg_c,cpd03849
+lnlnca_c,cpd03850
+strdnc_c,cpd15016
+pristcoa_c,Pristcoa
+tmndnc_c,C06428
+phyt_c,cpd01130
+phytcoa_c,cpd01402
+lgnc_c,cpd05235
+nrvnc_c,cpd05238
+tettet6_c,CHEBI:77227
+tetpent6_c,CHEBI:77228
+tetpent3_c,CHEBI:77201
+tethex3_c,HMDB13025
+hexc_c,cpd15240
+occoa_c,cpd01335
+octa_c,cpd03846
+malcoa_c,cpd00070
+whddca_c,cpd05232
+whttdca_c,cpd30627
+whhdca_c,cpd19486
+fald_c,cpd00055
+Sfglutth_c,cpd00759
+fald_l,cpd00055
+tdcoa_m,cpd01695
+ptdcacoa_m,HMDB60165
+occoa_m,cpd01335
+hpdcacoa_m,cpd11611
+stcoa_x,cpd00327
+octd11ecoa_m,HMDB06521
+lnlccoa_m,cpd01398
+lneldccoa_m,Lneldccoa
+lnlncacoa_m,cpd14883
+lnlncgcoa_m,cpd01942
+lnlncgcoa_x,cpd01942
+strdnccoa_m,cpd14884
+strdnccoa_x,cpd14884
+tmndnccoa_m,cpd14886
+tmndnccoa_x,cpd14886
+odecoa_x,cpd00399
+nrvnccoa_x,cpd16346
+tettet6coa_x,C16171
+tetpent3coa_x,cpd14888
+tetpent6coa_x,cpd14893
+tethex3coa_x,cpd14889
+hexccoa_x,Hexacosanoyl CoA n C260CoA
+dcacoa_c,cpd03128
+ddcacoa_c,cpd01260
+xu1p_D_c,HMDB06534
+gcald_c,cpd00229
+glyald_c,cpd01458
+tag1p_D_c,HMDB06328
+f6p_c,cpd00072
+f26bp_c,cpd00503
+fe2_m,cpd10515
+pheme_m,cpd00028
+ppp9_m,cpd01476
+formcoa_c,cpd00592
+fe2_e,cpd10515
+fe2_c,cpd10515
+fe3_e,cpd10516
+fuc_L_c,cpd00751
+Lfmkynr_c,cpd01749
+Lkynr_c,cpd00275
+fol_c,cpd00393
+fol_e,cpd00393
+formcoa_x,cpd00592
+for_m,cpd00047
+for_r,cpd00047
+5dhf_m,5dhf
+thf_m,C00101
+frdp_x,cpd00350
+frdp_r,cpd00350
+fru_e,cpd30321
+fru_c,cpd30321
+thf_c,C00101
+fucacgalfucgalacglcgalgluside_hs_c,cpd21534
+fucacgalfucgalacglcgalgluside_hs_g,cpd21534
+fucacngal14acglcgalgluside_hs_c,cpd21551
+fucacngal14acglcgalgluside_hs_g,cpd21551
+fuc_L_l,cpd00751
+ksi_l,CHEBI:111173
+fucfuc12gal14acglcgalgluside_hs_c,cpd21544
+fucfuc12gal14acglcgalgluside_hs_g,cpd21544
+fucfucgalacglcgalgluside_hs_c,cpd21536
+fucfucgalacglcgalgluside_hs_g,cpd21536
+fucgalfucgalacglcgalgluside_hs_c,cpd21532
+fucgalfucgalacglcgalgluside_hs_g,cpd21532
+4fumacac_c,cpd00780
+fum_m,cpd00106
+so4_m,cpd00048
+so4_c,cpd00048
+tsul_m,cpd00268
+tsul_c,cpd00268
+fucgalacglc13galacglcgal14acglcgalgluside_hs_g,cpd21569
+acngal14acglcgalgluside_hs_g,cpd03004
+glyc3p_c,cpd00080
+glu5sa_m,cpd00858
+1pyr5c_m,cpd02431
+glu5p_m,cpd02097
+6pgl_r,cpd00911
+g6p_c,cpd00079
+gudac_c,cpd00451
+paps_g,C00053
+pap_g,C00054
+sgalside_hs_g,cpd12831
+galside_hs_g,C02686
+gal_l,cpd00108
+galfucgalacglcgal14acglcgalgluside_hs_c,cpd21558
+galgalfucfucgalacglcgalacglcgal14acglcgalgluside_hs_c,G10387
+galgluside_hs_l,Galactosyl glucosyl ceramide
+gm3_hs_g,cpd12599
+gd3_hs_g,cpd03654
+gt3_hs_g,cpd03742
+Ser_Thr_g,cpd12235
+gal_c,cpd00108
+galt_c,cpd01171
+galside_hs_c,C02686
+gal_e,cpd00108
+l2xser_g,cpd12629
+xser_g,cpd12092
+gam_e,C00329
+gam_c,C00329
+malt_e,cpd00179
+oagd3_hs_c,G00169
+gd3_hs_c,cpd03654
+oagd3_hs_g,G00169
+gt3_hs_c,cpd03742
+gar_c,cpd02394
+fgam_c,cpd02678
+glc_D_l,cpd00027
+gluside_hs_l,cpd00878
+gbside_hs_c,cpd02088
+gbside_hs_l,cpd02088
+gcald_m,cpd00229
+glyclt_m,cpd00139
+lpam_m,cpd00213
+alpam_m,cpd15217
+mlthf_m,cpd00125
+dhlam_m,cpd00449
+lpro_m,cpd12005
+alpro_m,cpd11830
+dhlpro_m,cpd12225
+gchola_c,cpd01318
+gmp_g,cpd00126
+gmp_c,cpd00126
+gdpddman_c,cpd00900
+glu_L_l,cpd00023
+thf_l,C00101
+5oxpro_c,C01879
+Tyr_ggn_c,Tyr ggn
+udpg_c,cpd00026
+ggn_c,cpd11937
+ttc_ggdp_c,cpd08211
+glu_L_r,cpd00023
+leuktrC4_r,cpd01465
+leuktrD4_r,cpd03540
+leuktrE4_c,cpd03541
+leuktrF4_c,cpd03878
+ser_L_m,cpd00054
+3htmelys_c,cpd00923
+4tmeabut_c,cpd00845
+glac_c,cpd01735
+glcr_c,cpd00609
+glac_r,cpd01735
+glcur_l,C00191
+ha_l,cpd23482
+ha_pre1_l,cpd02913
+udpglcur_g,C00167
+uacgam_c,cpd00037
+ump_c,cpd00091
+glc_D_g,cpd00027
+glcur_c,C00191
+glcur_r,C00191
+guln_r,cpd00594
+gullac_r,cpd00765
+gln_L_m,cpd00053
+gullac_c,cpd00765
+glucys_c,C00669
+5forthf_c,cpd00502
+forglu_c,C00439
+oxa_x,cpd00180
+glx_c,cpd00040
+glyb_e,cpd00540
+glyc3p_m,cpd00080
+2pg_c,cpd00482
+glyc_R_c,cpd00223
+glyclt_c,cpd00139
+glyclt_x,cpd00139
+glyc_S_c,CHEBI:74324
+glyc_c,cpd00100
+glyc_m,cpd00100
+gthrd_m,cpd00042
+lgt_S_m,cpd02182
+gmp_n,cpd00126
+6pgc_r,cpd00284
+ru5p_D_r,cpd00171
+sarcs_c,cpd00183
+gp1calpha_hs_c,CHEBI:87802
+gp1calpha_hs_g,CHEBI:87802
+hdca_r,cpd00214
+gq1balpha_hs_c,cpd21594
+gq1balpha_hs_g,cpd21594
+gq1b_hs_c,cpd03659
+gq1b_hs_g,cpd03659
+gsn_c,cpd00311
+gsn_l,cpd00311
+gt1a_hs_c,cpd03658
+gt1a_hs_g,cpd03658
+gthox_m,cpd00111
+gthrd_r,cpd00042
+gua_c,cpd00207
+xan_c,cpd00309
+guln_c,cpd00594
+glcur1p_c,cpd00880
+pe_hs_r,cpd11456
+h2o2_l,cpd00025
+h2o2_n,cpd00025
+udpglcur_c,C00167
+hcoumarin_c,cpd06210
+hestratriol_c,cpd09908
+hestratriol_r,cpd09908
+4mlacac_c,cpd00763
+his_L_c,cpd00119
+hista_c,cpd00312
+his_L_e,cpd00119
+im4act_c,cpd03052
+aacoa_c,cpd00279
+hmgcoa_c,cpd00292
+hmgcoa_m,cpd00292
+hmgcoa_x,cpd00292
+hom_L_c,cpd00227
+pheme_c,cpd00028
+pristanal_x,CHEBI:49189
+phyt2ohcoa_x,cpd04546
+hpdcacrn_c,CHEBI:131887
+hpdcacrn_m,CHEBI:131887
+hpyr_c,cpd00145
+hpyr_m,cpd00145
+hpyr_x,cpd00145
+hretn_c,cpd16475
+cortsn_r,cpd00566
+tststerone_r,cpd00420
+andrstndn_r,cpd00237
+nadph_x,cpd00005
+nadp_x,C00006
+cholcoaone_x,C05467
+eandrstrn_r,cpd03059
+andrstandn_r,cpd00511
+prgnlone_c,cpd01342
+prgstrn_r,cpd00325
+prgnlone_r,cpd01342
+17ahprgnlone_c,cpd03058
+17ahprgstrn_c,cpd00866
+17ahprgnlone_r,cpd03058
+17ahprgstrn_r,cpd00866
+xol7aone_r,cpd03238
+xol7a_r,cpd02262
+hs_l,cpd11779
+htaxol_c,Htaxol
+hxan_c,cpd00226
+hxan_x,cpd00226
+pydam_c,cpd00419
+pyam5p_c,cpd00493
+taur_c,cpd00210
+icit_c,cpd00260
+icit_x,cpd00260
+3ityr_L_c,cpd01654
+iodine_c,cpd00994
+35diotyr_c,cpd00779
+triodthy_c,cpd01621
+thyox_L_c,cpd01259
+tyr_L_c,cpd00069
+idour_l,cpd03888
+idour_c,cpd03888
+idp_n,cpd00090
+ile_L_e,cpd00322
+ile_L_c,cpd00322
+ile_L_m,cpd00322
+itacon_m,cpd00380
+itp_n,cpd00068
+f1p_c,cpd00802
+tagat_D_c,cpd00589
+k_g,cpd00205
+anth_c,cpd00093
+4aphdob_c,cpd00920
+kynate_c,cpd01182
+lcts_e,C00243
+lgt_S_c,cpd02182
+lald_L_m,cpd00334
+lac_L_m,cpd00159
+lcts_g,C00243
+3spyr_c,cpd03285
+leuktrA4_r,cpd00675
+leuktrB4_c,cpd01464
+leuktrB4_r,cpd01464
+leuktrC4_c,cpd01465
+leuktrD4_c,cpd03540
+leu_L_e,cpd00107
+leu_L_c,cpd00107
+leu_L_m,cpd00107
+nformanth_c,cpd03364
+limnen_c,cpd00407
+xyl_D_l,cpd00154
+lipoate_c,cpd00541
+lac_L_c,cpd00159
+lneldccrn_c,CHEBI:72715
+lneldccrn_m,CHEBI:72715
+lnlccrn_c,CHEBI:73072
+lnlccrn_m,CHEBI:73072
+lnlncacrn_c,HMDB06319
+lnlncacrn_m,HMDB06319
+lnlncgcrn_c,HMDB06318
+lnlncgcrn_m,HMDB06318
+44mctr_c,cpd08302
+lanost_c,cpd01188
+lanost_r,cpd01188
+Ssq23epx_r,cpd00776
+lpchol_hs_c,cpd02601
+g3pc_c,C00670
+thp2c_x,cpd00352
+mag_hs_c,Monoacylglycerol 2
+glyc_e,cpd00100
+retinol_c,cpd00365
+retinol_cis_11_c,cpd00667
+retinol_9_cis_c,cpd16480
+pd3_c,cpd04847
+trp_L_c,cpd00065
+trypta_c,cpd00318
+lys_L_x,cpd00549
+6a2ohxnt_x,cpd02074
+3mldz_c,cpd03458
+malt_l,cpd00179
+malt_c,cpd00179
+man_e,cpd00138
+normete_L_c,cpd03318
+3mgcoa_m,cpd02068
+malcoa_x,cpd00070
+mercplaccys_c,HMDB06512
+mercplac_c,cpd03455
+tcynt_c,cpd01211
+5mdru1p_c,cpd02791
+mescon_m,cpd01194
+mescoa_m,cpd03589
+fna5moxam_c,cpd03353
+6hoxmelatn_c,cpd03354
+meoh_c,cpd00116
+meoh_l,cpd00116
+mepi_c,cpd03317
+mepi_e,cpd03317
+met_L_e,cpd00060
+mev_R_x,cpd00332
+5pmev_x,cpd00812
+mhista_c,C05127
+minohp_c,cpd00885
+mi1345p_c,C01272
+mi134p_c,cpd00914
+mi13p_c,cpd02512
+mi34p_c,cpd02513
+mi1p_D_c,cpd00867
+mi145p_c,cpd00916
+mi14p_c,cpd00898
+mi4p_D_c,cpd02230
+mi14p_n,cpd00898
+mi1p_D_n,cpd00867
+mi3p_D_c,cpd02484
+minohp_n,cpd00885
+malttr_c,cpd01262
+malttr_e,cpd01262
+malttr_l,cpd01262
+mmcoa_S_m,cpd00519
+mmcoa_R_m,cpd00891
+5mta_c,cpd00147
+5mdr1p_c,cpd02574
+methf_m,cpd00347
+4aabutn_c,cpd01889
+Nacasp_c,cpd00767
+nac_e,cpd00218
+nac_c,cpd00218
+adprbp_c,cpd02079
+ncam_c,cpd00133
+nad_n,C00003
+udp_l,C00015
+udpacgal_l,cpd00175
+Tn_antigen_l,cpd12535
+na1_g,cpd00971
+na1_x,cpd00971
+carn_c,cpd00310
+udp_r,C00015
+ump_r,cpd00091
+pi_g,cpd00009
+ump_g,cpd00091
+nicrns_c,cpd03471
+nicrnt_c,cpd00873
+nicrnt_n,cpd00873
+nifedipine_c,cpd04486
+nmn_m,C00455
+nmn_n,C00455
+nmn_c,C00455
+prpp_c,cpd00103
+nwharg_c,cpd03527
+no_c,cpd00418
+r1p_c,cpd00475
+npthl_c,cpd00618
+nrpphrsf_c,CHEBI:90022
+sT_antigen_g,cpd02982
+dimp_c,cpd03704
+uri_e,cpd00249
+uri_l,cpd00249
+ump_l,cpd00091
+cmp_l,C00055
+dtmp_l,C00364
+thymd_l,cpd00184
+dtmp_m,C00364
+thymd_m,cpd00184
+amp_l,C00020
+gmp_l,cpd00126
+xmp_c,cpd00497
+o2s_m,cpd00532
+o2s_n,cpd00532
+o2s_x,cpd00532
+o2_n,cpd00007
+succ_m,cpd00036
+omeprazole_c,cpd04529
+onpthl_c,cpd10483
+oretn_c,HMDB12789
+13_cis_oretn_c,13 cis oretn
+13_cis_retn_c,cpd00577
+orn_e,cpd00064
+orot5p_c,cpd00810
+prgnlone_m,cpd01342
+xoltriol_m,cpd03237
+xoltetrol_m,cpd03229
+thcholst_m,cpd00955
+thcholstoic_m,C04722
+xol7ah2_m,cpd03235
+xol7ah3_m,cpd03227
+xol7ah2al_m,C05445
+xol27oh_m,cpd03781
+taxol_c,cpd04580
+tolbutamide_c,cpd04409
+perillyl_c,cpd01614
+xoltri24_r,cpd11198
+xol24oh_r,cpd09461
+whtststerone_r,cpd03140
+12harachd_r,CHEBI:19138
+wharachd_r,cpd10445
+leuktrB4woh_r,cpd02949
+18harachd_r,CHEBI:90790
+xoltri25_r,cpd11200
+xoltri27_r,cpd03782
+xol27oh_r,cpd03781
+xoldiolone_r,cpd03239
+leuktrB4wcooh_r,cpd03539
+pro_L_m,cpd00129
+pa_hs_r,cpd11422
+pa_hs_g,cpd11422
+pac_c,cpd00430
+phaccoa_c,cpd00452
+ak2lgchol_hs_c,cpd02649
+paf_hs_c,cpd02803
+pail_hs_n,cpd11822
+pail45p_hs_c,cpd12582
+pail45p_hs_n,cpd12582
+pail4p_hs_c,cpd22880
+pail4p_hs_n,cpd22880
+pan4p_c,cpd00834
+pchol_hs_m,cpd11624
+pchol_hs_r,cpd11624
+pchol_hs_g,cpd11624
+am6sa_c,cpd02385
+pcollg5hlys_c,cpd00889
+amp_g,C00020
+camp_g,cpd00446
+35cgmp_g,cpd00697
+pdx5p_c,cpd00478
+pydx5p_c,cpd00016
+pydxn_c,cpd00263
+pe_hs_m,cpd11456
+peamn_c,cpd03161
+pacald_c,cpd00464
+pristcoa_x,Pristcoa
+3php_c,cpd02069
+prostgd2_c,cpd00527
+prostgh2_c,cpd00336
+prostgd2_r,cpd00527
+prostgh2_r,cpd00336
+prostge2_r,cpd00454
+prostgi2_r,cpd00960
+pgp_hs_c,CHEBI:14805
+pheacgln_c,cpd02559
+1p3h5c_m,cpd02625
+phe_L_e,cpd00066
+phe_L_c,cpd00066
+phe_L_m,cpd00066
+phpyr_m,C00166
+thbpt4acam_c,cpd03897
+succ_x,cpd00036
+phytcoa_x,cpd01402
+phyQ_c,cpd01401
+pail345p_hs_c,cpd12802
+pi_n,cpd00009
+pail345p_hs_n,cpd12802
+pail34p_hs_c,cpd13383
+pail34p_hs_n,cpd13383
+pail3p_hs_n,cpd12572
+pail3p_hs_c,cpd12572
+pail35p_hs_c,cpd13384
+pail5p_hs_c,cpd13385
+pail35p_hs_r,cpd13384
+pail5p_hs_r,cpd13385
+pail5p_hs_n,cpd13385
+pail_hs_r,cpd11822
+ppmi12346p_c,cpd08361
+ppmi12346p_n,cpd08361
+pnto_R_c,cpd00644
+cysam_c,cpd01160
+pnto_R_e,cpd00644
+pppi_c,cpd00421
+ppa_e,cpd00141
+phpyr_c,C00166
+2hyoxplac_c,C05852
+pppg9_c,cpd00791
+pppg9_m,cpd00791
+pram_c,cpd01982
+prgnlones_c,cpd18027
+prist_x,cpd27807
+pro_D_c,cpd00567
+prostgh2_e,cpd00336
+prostgi2_e,cpd00960
+prostgi2_c,cpd00960
+pro_L_c,cpd00129
+pro_L_e,cpd00129
+3hpcoa_m,cpd03375
+ps_hs_c,cpd11455
+ps_hs_m,cpd11455
+ptdcacrn_c,CHEBI:131886
+ptdcacrn_m,CHEBI:131886
+hdca_x,cpd00214
+phyt_x,cpd01130
+ahdt_c,cpd02978
+6pthp_c,cpd00622
+ptrc_c,cpd00118
+4abutn_c,cpd00434
+pydx_c,cpd00215
+quln_c,cpd02333
+retinal_11_cis_c,cpd01430
+ru5p_D_c,cpd00171
+rbl_D_c,cpd00258
+rbt_c,cpd00366
+retinol_cis_13_c,cpd21201
+retnglc_c,13 cis retnglc
+13_cis_retnglc_c,13 cis retnglc
+13_cis_retnglc_r,13 cis retnglc
+retnglc_r,13 cis retnglc
+13_cis_retn_r,cpd00577
+ribflv_e,cpd00220
+rib_D_e,cpd00105
+rib_D_c,cpd00105
+rnam_c,cpd02016
+Rtotal3crn_c,Rtotal3crn
+Rtotal3crn_m,Rtotal3crn
+saccrp_L_m,cpd00351
+fald_x,cpd00055
+sarcs_x,cpd00183
+sphgn_r,cpd00623
+sph1p_r,cpd00824
+sphings_r,cpd00267
+sphs1p_r,cpd03651
+sbt_D_c,cpd00588
+selmeth_c,cpd03163
+ser_D_c,cpd00550
+ser_L_x,cpd00054
+sgalside_hs_c,cpd12831
+sph1p_c,cpd00824
+sl_L_c,cpd08338
+sphmyln_hs_g,cpd00431
+sphmyln_hs_l,cpd00431
+sphings_c,cpd00267
+spc_hs_c,cpd02284
+sphmyln_hs_c,cpd00431
+so4_e,cpd00048
+xolest_hs_c,cpd01664
+sphs1p_c,cpd03651
+spmd_c,cpd00264
+o2_e,cpd00007
+sql_r,cpd00559
+gm1b_hs_g,cpd21591
+gd1a_hs_g,cpd02999
+gt1b_hs_g,cpd03660
+gt1alpha_hs_g,cpd21593
+strdnccrn_c,HMDB06463
+strdnccrn_m,HMDB06463
+so4_r,cpd00048
+estrones_r,cpd01669
+succ_e,cpd00036
+sucr_e,cpd00076
+T4hcinnm_c,cpd00604
+taur_e,cpd00210
+tchola_c,cpd03047
+tcynt_m,cpd01211
+tdchola_c,C05465
+tdchola_x,C05465
+thmmp_c,cpd00793
+thmpp_c,C00068
+thmmp_m,cpd00793
+thmpp_m,C00068
+tetpent3crn_c,Tetpent3crn
+tetpent3coa_m,cpd14888
+tetpent3crn_m,Tetpent3crn
+tetpent6crn_c,Tetpent6crn
+tetpent6coa_m,cpd14893
+tetpent6crn_m,Tetpent6crn
+tettet6crn_c,HMDB60158
+tettet6coa_m,C16171
+tettet6crn_m,HMDB60158
+thcholstoic_x,C04722
+thymd_e,cpd00184
+thymd_c,cpd00184
+thm_c,cpd00305
+thm_m,cpd00305
+thmtp_c,cpd01937
+thp2c_c,cpd00352
+tmlys_c,cpd02374
+tmndnccrn_c,Tmndnccrn
+tmndnccrn_m,Tmndnccrn
+trdrd_c,cpd11421
+trdox_c,cpd11420
+q10_c,cpd08232
+q10h2_c,cpd28300
+tre_c,cpd00794
+tre_e,cpd00794
+triodthysuf_c,CHEBI:35432
+trp_L_e,cpd00065
+tststeroneglc_c,cpd08016
+tststeroneglc_r,cpd08016
+tststerones_c,CHEBI:84094
+tststerone_c,cpd00420
+ttdcrn_m,CHEBI:73061
+ttdcrn_c,CHEBI:73061
+txa2_c,cpd01480
+txa2_r,cpd01480
+tymsf_c,CHEBI:125571
+tym_c,cpd00374
+tyr_L_e,cpd00069
+tyr_L_m,cpd00069
+udpacgal_c,cpd00175
+udpglcur_r,C00167
+udpg_r,cpd00026
+udpxyl_g,cpd00163
+udpxyl_c,cpd00163
+udpxyl_r,cpd00163
+ahandrostan_r,cpd02677
+ump_n,cpd00091
+ura_e,cpd00092
+urate_c,cpd00300
+urate_x,cpd00300
+urea_e,cpd00073
+urea_c,cpd00073
+val_L_e,cpd00156
+val_L_c,cpd00156
+val_L_m,cpd00156
+vitd3_c,cpd03226
+dhcholestanate_r,HMDB00359
+thcholstoic_r,C04722
+whtststerone_c,cpd03140
+xan_x,cpd00309
+xoltri24_c,cpd11198
+xoltri25_c,cpd11200
+xoltri27_c,cpd03782
+xser_r,cpd12092
+xu5p_D_c,cpd00198
+xylt_c,cpd00306
+Ser_Gly_Ala_X_Gly_r,cpd12044
+xyl_D_c,cpd00154
+4abutn_e,cpd00434
+acmana_e,cpd27563
+ahdt_e,cpd02978
+ctp_e,cpd00052
+dgmp_e,cpd00296
+dgtp_e,cpd00241
+dha_e,cpd00157
+dhap_e,cpd00095
+dtmp_e,C00364
+dttp_e,C00459
+fad_e,cpd00015
+fald_e,cpd00055
+g1p_e,cpd00089
+HC00250_e,cpd00239
+HC01104_e,cpd02135
+HC01361_e,cpd02961
+HC01440_e,cpd03193
+HC01441_e,Lactose-6P
+HC01444_e,cpd03197
+HC01446_e,cpd03199
+HC01577_e,cpd03407
+HC01609_e,cpd03414
+cpppg1_e,cpd03416
+HC01700_e,cpd03646
+itp_e,cpd00068
+orot_e,cpd00247
+prpp_e,cpd00103
+pydx5p_e,cpd00016
+udpg_e,cpd00026
+HC00822_l,cpd01157
+dpcoa_m,cpd00655
+ppi_e,cpd00012
+HC01672_c,cpd03566
+HC01434_m,cpd03187
+HC01434_x,cpd03187
+HC00591_c,cpd00695
+HC00591_m,cpd00695
+uacgam_r,cpd00037
+acmana_r,cpd27563
+cdp_e,cpd00096
+HC01118_r,cpd02169
+lac_L_x,cpd00159
+fdp_c,cpd00290
+HC00250_c,cpd00239
+HC01496_m,cpd03283
+glyc3p_x,cpd00080
+HC01668_m,cpd03560
+glyald_m,cpd01458
+r5p_r,cpd00101
+ptrc_e,cpd00118
+HC01408_m,cpd03123
+arachd_x,cpd00188
+pmtcoa_r,cpd00134
+HC00342_m,cpd00331
+56dthm_m,cpd00673
+thym_m,cpd00151
+3pg_m,cpd00169
+glyc_R_m,cpd00223
+3hpp_m,C01013
+HC00682_m,cpd00836
+2mpdhl_m,cpd02700
+HC01377_m,cpd03046
+HC01254_c,cpd02608
+e4p_c,cpd00236
+HC00361_c,cpd00349
+s7p_c,cpd00238
+HC10859_c,CHEBI:86047
+HC10859_m,CHEBI:86047
+HC10859_x,CHEBI:86047
+pmtcrn_r,cpd01915
+pmtcrn_x,cpd01915
+lnlccoa_r,cpd01398
+lnlccrn_r,CHEBI:73072
+lnlccoa_x,cpd01398
+lnlccrn_x,CHEBI:73072
+arachdcoa_r,cpd01519
+arachdcrn_r,Arachdcrn
+arachdcrn_x,Arachdcrn
+hdcoa_r,HMDB06532
+hdcecrn_r,Hdcecrn
+HC01712_m,cpd03672
+dgmp_c,cpd00296
+HC00576_c,cpd00657
+HC00718_c,cpd00888
+mev_R_c,cpd00332
+dtdp_e,cpd00297
+fol_m,cpd00393
+5fthf_m,cpd02197
+hxdcal_c,cpd00405
+pac_m,cpd00430
+pacald_m,cpd00464
+betald_c,cpd00447
+HC01522_c,cpd03315
+HC00460_c,cpd00479
+HC00900_m,cpd01468
+cholcoa_r,cpd01237
+cholate_r,cpd00526
+pan4p_m,cpd00834
+L2aadp6sa_c,cpd01046
+HC01376_m,cpd03045
+HC00664_c,cpd00805
+HC01180_c,cpd02371
+1p3h5c_c,cpd02625
+4hpro_LT_c,cpd00851
+4hpro_LT_m,cpd00851
+thcholstoic_c,C04722
+cholcoa_c,cpd01237
+HC01415_m,cpd03130
+3odcoa_m,cpd03119
+c8crn_m,cpd01833
+c8crn_x,cpd01833
+ddcacoa_m,cpd01260
+3otdcoa_m,cpd12689
+2mop_c,cpd00287
+HC00900_c,cpd01468
+C02470_c,cpd01625
+HC00955_e,cpd01651
+co2_e,cpd00011
+C02528_r,cpd01663
+C02528_c,cpd01663
+HC01412_m,cpd03127
+3ohdcoa_m,cpd03114
+3hddcoa_m,cpd03116
+dd2coa_x,cpd02060
+3hddcoa_x,cpd03116
+fpram_c,cpd02826
+4ppcys_c,cpd02666
+dhcholestanate_c,HMDB00359
+xol7ah2al_c,C05445
+HC01397_m,cpd03113
+HC01397_x,cpd03113
+3htdcoa_m,cpd03115
+3htdcoa_x,cpd03115
+HC01412_x,cpd03127
+3oddcoa_m,cpd03117
+dcacoa_m,cpd03128
+3hdcoa_m,cpd03118
+3hdcoa_x,cpd03118
+dc2coa_m,cpd03129
+dc2coa_x,cpd03129
+HC01405_m,cpd03120
+HC01406_m,cpd03121
+hxcoa_m,cpd03124
+HC01407_m,cpd03122
+hx2coa_m,cpd03125
+xol7ah3_c,cpd03227
+xoltetrol_c,cpd03229
+HC01459_x,cpd03233
+34dhmald_m,cpd03307
+34dhoxmand_m,cpd03310
+homoval_m,cpd03312
+3mox4hpac_m,cpd03311
+3m4hpga_m,cpd03313
+3mox4hoxm_m,cpd03314
+HC02228_c,cpd01800
+HC01842_c,cpd09444
+citr_L_e,cpd00274
+inost_r,cpd00121
+HC00319_c,cpd00308
+HC00319_m,cpd00308
+r5p_c,cpd00101
+atp_l,C00002
+adp_l,cpd00008
+cmp_r,C00055
+acgam_r,cpd00122
+arachd_l,cpd00188
+hdca_l,cpd00214
+spmd_e,cpd00264
+na1_r,cpd00971
+strdnc_l,cpd15016
+strdnc_r,cpd15016
+lnlc_l,cpd01122
+lnlc_r,cpd01122
+C02528_e,cpd01663
+c8crn_c,cpd01833
+C02470_e,cpd01625
+thr_L_m,cpd00161
+met_L_m,cpd00060
+his_L_m,cpd00119
+dtmp_c,C00364
+HC02110_r,cpd03035
+2obut_m,cpd00094
+cdpchol_r,cpd00256
+HC02020_r,cpd08114
+hdd2coa_r,cpd03126
+HC02021_r,CHEBI:84323
+stcoa_r,cpd00327
+HC02022_r,CHEBI:82750
+odecoa_r,cpd00399
+HC02023_r,cpd10340
+HC02024_r,cpd11132
+lnlncgcoa_r,cpd01942
+HC02025_r,cpd29069
+HC02027_r,C02530
+hdcea_r,cpd05274
+lnlnca_r,cpd03850
+lnlncg_r,cpd03849
+lnlncg_l,cpd03849
+hdcea_l,cpd05274
+lnlnca_l,cpd03850
+dlnlcg_l,C03242
+dlnlcg_r,C03242
+HC00822_e,cpd01157
+HC02121_c,cpd09879
+xtsn_c,cpd01217
+btcoa_c,cpd00120
+dlnlcgcoa_r,HMDB03947
+HC10856_m,"Trans,Cis-Octadeca-2,9-Dienoyl Coenzyme A"
+HC10857_m,(S)-3-Hydroxyoleyleoyl Coenzyme A
+HC10858_m,3-Oxooleoyl Coenzyme A
+HC02192_e,cpd01694
+HC02192_c,cpd01694
+HC02193_e,cpd11226
+HC02193_c,cpd11226
+HC02195_e,cpd17168
+HC02195_c,cpd17168
+HC02196_e,CHEBI:132030
+HC02196_c,CHEBI:132030
+HC02220_e,Sulfochenodeoxycholate
+HC02220_c,Sulfochenodeoxycholate
+dca_c,cpd01107
+dca_e,cpd01107
+HC02200_c,C11175
+HC02200_e,C11175
+HC02201_c,S-glutathionyl-ethacrynic-acid
+HC02201_e,S-glutathionyl-ethacrynic-acid
+pyr_e,cpd00020
+acac_e,cpd00142
+lac_L_e,cpd00159
+but_e,cpd00211
+HC02191_e,cpd02475
+HC02191_c,cpd02475
+HC02194_e,cpd04945
+HC02194_c,cpd04945
+HC02197_e,cpd08159
+HC02197_c,cpd08159
+HC02198_e,cpd02286
+HC02198_c,cpd02286
+HC02187_e,cpd19082
+HC02187_c,cpd19082
+HC02180_e,cpd03552
+HC02180_c,cpd03552
+wharachd_e,cpd10445
+wharachd_c,cpd10445
+HC02202_e,cpd02853
+HC02202_c,cpd02853
+HC02203_e,cpd03542
+HC02203_c,cpd03542
+HC02204_e,cpd00707
+HC02204_c,cpd00707
+HC02205_e,cpd03543
+HC02205_c,cpd03543
+HC02206_e,cpd02854
+HC02206_c,cpd02854
+HC02207_e,cpd03544
+HC02207_c,cpd03544
+HC02208_e,cpd03858
+HC02208_c,cpd03858
+HC02210_e,cpd09623
+HC02210_c,cpd09623
+HC02213_e,cpd03859
+HC02213_c,cpd03859
+HC02214_e,cpd03891
+HC02214_c,cpd03891
+HC02216_e,cpd01552
+HC02216_c,cpd01552
+HC02217_e,cpd03545
+HC02217_c,cpd03545
+HC00342_c,cpd00331
+oxa_m,cpd00180
+c4crn_c,cpd01840
+c4crn_m,cpd01840
+so3_e,cpd00081
+sprm_e,cpd00558
+6pgc_c,cpd00284
+glcn_c,cpd00222
+trdrd_n,cpd11421
+trdox_n,cpd11420
+CE2421_m,(3S)-3-Hydroxylinoleoyl Coenzyme A
+CE0713_m,3-Oxolinoleoyl Coenzyme A
+CE2421_x,(3S)-3-Hydroxylinoleoyl Coenzyme A
+CE0713_x,3-Oxolinoleoyl Coenzyme A
+C10164_c,cpd07053
+CE2251_c,3-Oxoeicosanoyl Coenzyme A
+CE2247_c,3-Hydroxyeicosanoyl Coenzyme A
+CE2243_c,(2E)-Eicosenoyl Coenzyme A
+CE2250_c,3-Oxodocosanoyl Coenzyme A
+coa_e,cpd00010
+malcoa_e,cpd00070
+arachcoa_e,cpd01393
+CE2250_e,3-Oxodocosanoyl Coenzyme A
+CE2246_c,3-Hydroxydocosanoyl Coenzyme A
+CE2242_c,(2E)-Docosenoyl Coenzyme A
+CE2253_c,3-Oxotetracosanoyl Coenzyme A
+CE2249_c,3-Hydroxytetracosanoyl Coenzyme A
+CE2245_c,(2E)-Tetracosenoyl Coenzyme A
+docoscoa_c,cpd16343
+docosac_c,cpd05196
+docoscoa_m,cpd16343
+docoscoa_x,cpd16343
+3ohodcoa_c,cpd14935
+CE2248_c,3-Hydroxyoctadecanoyl Coenzyme A
+CE1935_e,Spermine monoaldehyde
+CE1940_e,Spermidine monoaldehyde 2
+CE1943_e,Spermidine dialdehyde
+CE1944_c,cpd11311
+CE1936_e,HMDB13076
+CE1939_e,Spermidine monoaldehyde 1
+thbpt4acam_n,cpd03897
+CE2870_c,"3,3''-diiodo-L-thyronine 4''-O-sulfate"
+CE2866_c,cpd22927
+maltttr_c,cpd01376
+maltttr_e,cpd01376
+CE2873_c,"3,5-Diiodo-L-Thyronine 4-O-Sulfate"
+CE2872_c,cpd22928
+CE2875_c,HMDB60076
+CE2874_c,cpd23694
+maltpt_e,cpd03720
+malthx_e,cpd01329
+CE2915_e,Beta-casomorphin
+CE4722_e,HMDB60168
+CE2916_e,HMDB60164
+CE4723_e,HMDB60144
+CE2917_e,cpd14586
+CE4724_e,HMDB60264
+malthp_e,cpd03718
+CE2839_c,HMDB12999
+CE2838_c,HMDB13001
+CE2839_e,HMDB12999
+CE2838_e,HMDB13001
+CE1950_e,HMDB12916
+cynt_e,cpd01015
+CE0737_c,cpd20696
+CE1243_c,"(12S)-12-hydroxyheptadeca-5,8,10-trienoic acid (12S-HHT)"
+andrstndn_c,cpd00237
+CE1352_c,CHEBI:133742
+chsterols_r,cpd18026
+prgnlones_r,cpd18027
+N1aspmd_c,cpd00470
+n8aspmd_c,cpd00758
+CE2028_c,C20827
+atp_g,C00002
+adp_g,cpd00008
+pail_hs_g,cpd11822
+pail45p_hs_m,cpd12582
+CE2434_m,"Trans,Cis,Cis-2,9,12-Octadecatrienoyl Coenzyme A"
+CE2434_x,"Trans,Cis,Cis-2,9,12-Octadecatrienoyl Coenzyme A"
+CE0849_m,"Cis,Cis-Palmito-7,10-Dienoyl Coenzyme A"
+CE2433_m,"Trans,Cis,Cis-2,7,10-Hexadecatrienoyl Coenzyme A"
+CE0849_x,"Cis,Cis-Palmito-7,10-Dienoyl Coenzyme A"
+CE2433_x,"Trans,Cis,Cis-2,7,10-Hexadecatrienoyl Coenzyme A"
+CE0785_m,"Cis,Cis-Myristo-5,8-Dienoyl Coenzyme A"
+CE2432_m,"Trans-2-Cis,Cis-5,8-Tetradecatrienoyl Coenzyme A"
+CE0785_x,"Cis,Cis-Myristo-5,8-Dienoyl Coenzyme A"
+CE2432_x,"Trans-2-Cis,Cis-5,8-Tetradecatrienoyl Coenzyme A"
+dec24dicoa_x,"2,4-Decadienoyl Coenzyme A"
+dece4coa_x,4-Decenoyl Coenzyme A
+C05279_m,cpd03131
+CE2420_m,(3S)-3-Hydroxydodec-Cis-6-Enoyl Coenzyme A
+C05279_x,cpd03131
+CE2420_x,(3S)-3-Hydroxydodec-Cis-6-Enoyl Coenzyme A
+CE2417_m,"3(S)-Hydroxy-5Z,8Z-Tetradecadienoyl Coenzyme A"
+CE2417_x,"3(S)-Hydroxy-5Z,8Z-Tetradecadienoyl Coenzyme A"
+CE2418_m,"(3S)-3-Hydroxy-Cis,Cis-Palmito-7,10-Dienoyl Coenzyme A"
+CE2418_x,"(3S)-3-Hydroxy-Cis,Cis-Palmito-7,10-Dienoyl Coenzyme A"
+CE2422_m,"3-Oxo-Cis,Cis-7,10-Hexadecadienoyl Coenzyme A"
+CE2422_x,"3-Oxo-Cis,Cis-7,10-Hexadecadienoyl Coenzyme A"
+CE2424_m,"3-Oxo-Cis,Cis-5,8-Tetradecadienoyl Coenzyme A"
+CE2424_x,"3-Oxo-Cis,Cis-5,8-Tetradecadienoyl Coenzyme A"
+CE0693_m,3-Oxolaur-6-Cis-Enoyl Coenzyme A
+CE0693_x,3-Oxolaur-6-Cis-Enoyl Coenzyme A
+C05280_m,cpd03132
+C05280_x,cpd03132
+dece4coa_m,4-Decenoyl Coenzyme A
+C05298_c,cpd03143
+C05301_c,cpd03146
+C05299_c,cpd03144
+CE4888_c,cpd03308
+CE5236_c,HMDB13031
+CE5236_n,HMDB13031
+CE1918_c,cpd23049
+xol7aone_m,cpd03238
+xol27oh_c,cpd03781
+CE0233_c,HMDB60138
+CE4990_c,C05949
+CE4990_m,C05949
+CE4990_x,C05949
+cholcoa_m,cpd01237
+cholate_m,cpd00526
+cholate_x,cpd00526
+dhcholestancoa_c,C04644
+CE1589_c,Deoxycholoyl Coenzyme A
+tdechola_c,cpd03244
+23cump_e,cpd01572
+3ump_e,cpd00989
+CE5586_c,cpd14584
+CE1617_r,cpd11177
+retinal_r,cpd00304
+CE1617_c,cpd11177
+CE1261_c,cpd17921
+CE5026_c,HMDB62425
+C09642_c,C09642
+CE5626_c,HMDB13068
+CE5629_c,CHEBI:193796
+CE4890_c,CHEBI:88540
+CE1401_c,CHEBI:60315
+retinol_r,cpd00365
+pail345p_hs_r,cpd12802
+C11695_c,cpd08505
+C02712_m,cpd01756
+C02356_c,cpd01573
+no2_c,cpd00075
+C13856_c,cpd09673
+prostge2_m,cpd00454
+HC02203_m,cpd03542
+C05957_r,cpd03546
+C05957_c,cpd03546
+CE4877_c,15-deoxy-prostaglandin J2
+CE2026_m,3-methylcrotonoylglycine
+dchac_c,cpd02733
+dchac_r,cpd02733
+CE2176_c,HMDB01434
+bgly_c,C01586
+CE2934_c,CHEBI:68455
+CE2172_c,CHEBI:110006
+C03681_c,cpd02312
+CE2211_c,cpd09544
+CE5072_c,cpd09545
+CE1297_c,CHEBI:89982
+CE1310_m,cpd04181
+C05300_c,cpd03145
+C05300_r,cpd03145
+CE5786_e,cpd14603
+CE5788_e,HMDB12984
+CE5789_e,HMDB12985
+CE5797_e,cpd14599
+CE5798_e,HMDB13021
+CE5276_c,cpd17852
+CE5025_c,5-S-glutathionyl-dopamine
+CE5787_e,HMDB12983
+CE5791_e,HMDB12987
+CE5021_c,Alpha-tocopheryl hydroquinone
+CE5022_c,Alpha-tocopheryl quinone
+CE2576_c,cpd22111
+CE2577_c,CHEBI:58972
+C05302_c,cpd03147
+avite1_c,cpd01628
+CE1925_c,HMDB62349
+CE5853_c,cpd11859
+CE1926_c,Gama-carboxyethyl-hydroxychroman
+CE5854_c,Gama-CEHC-glucuronide
+C05109_c,cpd03039
+dsmsterol_c,cpd01243
+ddsmsterol_c,cpd03037
+CE4968_m,CHEBI:133611
+CE4970_m,CHEBI:240943
+CE4969_m,CHEBI:133610
+CE5867_e,N-acetyl-seryl-aspartyl-lysyl-proline
+CE5869_e,CHEBI:74567
+CE4633_e,cpd20945
+no2_e,cpd00075
+CE4881_e,HMDB62505
+CE5665_c,cpd17853
+CE5643_c,cpd17155
+glcur_e,C00191
+CE1926_e,Gama-carboxyethyl-hydroxychroman
+CE5854_e,Gama-CEHC-glucuronide
+CE6205_c,cpd23195
+CE6252_c,CHEBI:89161
+C01041_c,cpd00766
+cholcoar_m,cpd11262
+CE1273_c,HMDB02208
+CE1589_r,Deoxycholoyl Coenzyme A
+HC02191_r,cpd02475
+HC02192_x,cpd01694
+HC02191_x,cpd02475
+C02712_c,cpd01756
+CE1556_c,N-acetyl-L-asparagine
+udpgal_e,C00052
+galside_hs_e,C02686
+crm_hs_e,cpd00167
+udpgal_n,C00052
+galside_hs_n,C02686
+crm_hs_n,cpd00167
+udpgal_r,C00052
+galside_hs_r,C02686
+CE7047_c,Gama-tocopheroxyl radical
+CE5986_c,5-nitro-gama-tocopherol
+C01747_l,cpd01205
+C01747_c,cpd01205
+CE5125_x,(2S)-Pristanoyl Coenzyme A
+CE5126_x,(2R)-Pristanoyl Coenzyme A
+alltn_c,cpd01092
+CE0074_c,cpd24434
+CE0074_e,cpd24434
+hdcea_m,cpd05274
+CE0955_r,C05961
+pail35p_hs_n,cpd13384
+CE4795_m,"2-Trans-Cis,Cis,Cis,Cis-4,8,11,14-Eicosapentaenoyl Coenzyme A"
+CE4795_x,"2-Trans-Cis,Cis,Cis,Cis-4,8,11,14-Eicosapentaenoyl Coenzyme A"
+CE5114_x,"Trans-2-Cis,Cis,Cis-8,11,14-Eicosatetraenoyl Coenzyme A"
+CE4791_x,3(S)-Hydroxy-Dihomo-Gama-Linolenoyl Coenzyme A
+CE4793_x,3-Oxo-Dihomo-Gama-Linolenoyl Coenzyme A
+CE2439_x,"3-Oxo-6Z,9Z,12Z-Octadecatrienoyl Coenzyme A"
+CE2440_x,"4Z,7Z,10Z-Hexadecatrienoyl Coenzyme A"
+CE2437_x,"2E,6Z,9Z,12Z-Octadecatetraenoyl Coenzyme A"
+CE2438_x,"3(S)-Hydroxy-6Z,9Z,12Z-Octadecatrienoyl Coenzyme A"
+CE2442_m,"3Z,7Z,10Z-Hexadecatrienoyl Coenzyme A"
+CE2442_x,"3Z,7Z,10Z-Hexadecatrienoyl Coenzyme A"
+CE2441_x,"2E,4Z,7Z,10Z-Hexadecatetraenoyl Coenzyme A"
+CE5117_m,"(3E,5Z,8Z)-Tetradecatrienoyl Coenzyme A"
+CE5118_m,"Trans-2-Cis,Cis-4,8-Tetradecatrienoyl Coenzyme A"
+CE5119_m,Trans-3-Cis-8-Tetradecadienoyl Coenzyme A
+CE5120_m,Trans-2-Cis-8-Tetradecadienoyl Coenzyme A
+CE4790_m,(3S)-3-Hydroxy-Cis-8-Tetradecenoyl Coenzyme A
+CE4792_m,3-Oxo-Cis-8-Tetradecenoyl Coenzyme A
+CE4794_m,Cis-6-Dodecenoyl Coenzyme A
+leuktrB4_m,cpd01464
+leuktrB4_x,cpd01464
+leuktrB4woh_m,cpd02949
+CE2053_m,CHEBI:63979
+CE2053_r,CHEBI:63979
+leuktrB4wcooh_c,cpd03539
+CE2053_c,CHEBI:63979
+leuktrB4wcooh_m,cpd03539
+leuktrB4woh_c,cpd02949
+CE2056_r,CHEBI:133437
+CE3554_r,CHEBI:133434
+CE2567_c,"5(S),6(S)-epoxy-15(S)-hydroxy-7E,9E,11Z,13E-eicosatetraenoic acid anion; 5(S),6(S)-epoxy-15(S)-HETE"
+15HPET_n,cpd03555
+h2o2_r,cpd00025
+15HPET_r,cpd03555
+CE7172_c,CHEBI:88459
+C06315_c,cpd03756
+C06314_c,cpd03755
+cpppg1_c,cpd03416
+C05769_c,cpd03417
+cpppg3_c,cpd02083
+C05770_c,C05770
+uppg3_c,cpd00774
+CE2038_x,"Trans-2,3-Dehydropristanoyl Coenzyme A"
+CE5934_x,3(R)-Hydroxy-Pristanoyl Coenzyme A
+C07297_x,C07297
+tmtrdcoa_x,cpd04507
+CE4793_c,3-Oxo-Dihomo-Gama-Linolenoyl Coenzyme A
+CE5114_c,"Trans-2-Cis,Cis,Cis-8,11,14-Eicosatetraenoyl Coenzyme A"
+CE4812_c,"Eicosa-2E,8Z,11Z,14Z,17Z-pentaenoyl-CoA"
+eicostetcoa_r,cpd14885
+CE2209_c,cpd02403
+CE4811_c,"3-keto-eicosa-8,11,14,17-all-cis-tetraenoyl-CoA"
+strdnccoa_r,cpd14884
+CE4810_c,CHEBI:37685
+lnlncacoa_r,cpd14883
+CE4821_c,HMDB60197
+clpndcoa_r,HMDB06267
+CE4819_c,HMDB60200
+tmndnccoa_r,cpd14886
+CE4817_c,HMDB60205
+tmndnc_r,C06428
+CE2313_c,HMDB60147
+CE2314_c,cpd14644
+zymstnl_c,cpd02398
+lthstrl_c,cpd00877
+tethex3coa_r,cpd14889
+tethex3_r,HMDB13025
+adrncoa_r,cpd14891
+CE4833_c,HMDB60206
+CE4831_c,HMDB60212
+CE4835_c,CHEBI:76416
+CE4834_c,HMDB60229
+CE4849_c,HMDB60234
+CE4820_x,"3-Oxo-All-Cis-6,9,12,15,18-Tetracosapentaenoyl Coenzyme A"
+CE4832_x,"3(S)-Hydroxy-Tetracosa-6,9,12,15,18-All-Cis-Pentaenoyl Coenzyme A"
+CE4838_x,"Trans-2-All-Cis-6,9,12,15,18-Tetracosahexaenoyl Coenzyme A"
+tetpent6coa_r,cpd14893
+tetpent6_r,CHEBI:77228
+CE4841_c,HMDB60187
+CE4840_c,HMDB60189
+CE4842_c,HMDB60186
+CE4843_c,cpd14900
+CE4843_r,cpd14900
+CE4845_c,HMDB60211
+CE4844_c,HMDB60214
+CE4846_c,HMDB60209
+CE4847_c,"10Z,13Z,16Z-Docosatrienoyl Coenzyme A"
+CE4852_c,HMDB60201
+CE4854_c,"10Z,13Z,16Z,19Z-Docosatetraenoyl Coenzyme A"
+CE4850_c,HMDB60204
+CE4848_c,HMDB60210
+CE4853_c,HMDB60223
+CE4855_c,"12Z,15Z,18Z,21Z-Tetracosatetraenoyl Coenzyme A"
+CE4851_c,HMDB60226
+CE4801_m,"3(S)-Hydroxy-4(R),8-Dimethyl-Nonanoyl Coenzyme A"
+CE4803_m,"3-Oxo-4(R),8-Dimethyl-Nonanoyl Coenzyme A"
+CE4800_m,"3(S)-Hydroxy-2(S),6-Dimethyl-Heptanoyl Coenzyme A"
+CE4796_m,3-Oxo-(2S)-Methylisocapryloyl Coenzyme A
+CE4802_m,3(S)-Hydroxy-4-Methyl-Pentanoyl Coenzyme A
+CE4804_m,3-Oxo-4-Methyl-Pentanoyl Coenzyme A
+CE4806_m,"4(R),8-Dimethyl-Trans-2-Nonenoyl Coenzyme A"
+CE4798_m,"2(S),6-Dimethyl-Heptanoyl Coenzyme A"
+CE4799_m,"2,6-Dimethyl-Trans-2-Heptenoyl Coenzyme A"
+CE4808_m,4-Methyl-Pentanoyl Coenzyme A
+CE4807_m,4-Methyl-Trans-2-Pentenoyl Coenzyme A
+CE4797_m,"2(R),6-Dimethyl-Heptanoyl Coenzyme A"
+CE1562_c,cpd17924
+CE6031_c,C04555
+CE5144_c,3-Oxo-11-Cis-Eicosenoyl Coenzyme A
+CE5151_c,11Z-Eicosenoyl Coenzyme A
+CE5152_c,3-Oxo-13Cis-Docosenoyl Coenzyme A
+CE5151_r,11Z-Eicosenoyl Coenzyme A
+CE5155_c,cpd16345
+CE5156_c,3-Oxo-Cis-15-Tetracosaenoyl Coenzyme A
+CE5155_r,cpd16345
+CE5148_c,3(S)-Hydroxy-11-Cis-Eicosenoyl Coenzyme A
+CE5150_c,"Trans,Cis-2,11-Eicosadienoyl Coenzyme A"
+CE5153_c,3(S)-Hydroxy-13Cis-Docosenoyl Coenzyme A
+CE5154_c,"Trans,Cis-2,13-Docosadienoyl Coenzyme A"
+CE5157_c,3(S)-Hydroxy-Cis-15-Tetracosaenoyl Coenzyme A
+CE5158_c,"Trans,Cis-2,15-Tetracosadienoyl Coenzyme A"
+nrvnccoa_r,cpd16346
+CE2510_c,C16526
+doco13ac_c,cpd05231
+CE5160_c,3-oxo-cis-9-octadecenoyl-CoA
+CE5161_c,3(S)-hydroxy-cis-9-octadecenoyl-CoA
+CE5162_c,"Trans,cis-2,9-octadecadienoyl-CoA"
+cholcoads_m,C05460
+CE4874_c,"5beta-cholestane-3alpha,7alpha,12alpha,27,27-pentaol"
+CE4874_m,"5beta-cholestane-3alpha,7alpha,12alpha,27,27-pentaol"
+C14826_c,C14826
+CE2049_c,cpd10526
+C14825_c,C14825
+CE2047_c,cpd10525
+cdpea_e,cpd00444
+12dgr120_e,"1,2-Diacyl-sn-glycerol (didodecanoyl, n-C12:0)"
+C14768_c,C14768
+C14770_c,C14770
+C14769_c,C14769
+C14771_c,C14771
+CE2445_c,CHEBI:63981
+CE5178_c,HMDB12824
+C11821_c,cpd08625
+dmpp_c,cpd00202
+CE1925_e,HMDB62349
+CE5853_e,cpd11859
+C04717_c,C04717
+C01601_c,cpd01126
+CE6504_c,cpd09403
+CE2006_c,cpd22829
+CE6506_c,HMDB60286
+C08261_c,cpd05177
+CE4876_r,cpd03547
+CE5304_c,CHEBI:63999
+CE4876_c,cpd03547
+CE5944_c,HMDB12498
+CE5944_m,HMDB12498
+CE5944_x,HMDB12498
+CE4987_c,CHEBI:133324
+CE4988_c,"10,11-dihydro-12-epi-leukotriene B4"
+CE4988_m,"10,11-dihydro-12-epi-leukotriene B4"
+CE4988_x,"10,11-dihydro-12-epi-leukotriene B4"
+CE4989_c,"20-OH-10,11-dihydro-leukotriene B4"
+CE5945_c,CHEBI:133322
+CE5946_c,CHEBI:133323
+CE5947_c,"20-COOH-10,11-Dihydro-Leukotriene B4"
+CE7097_c,"5-oxo-12(S)-hydroxy-eicosa-6E,8Z,10E,14Z-tetraenoate"
+CE7097_m,"5-oxo-12(S)-hydroxy-eicosa-6E,8Z,10E,14Z-tetraenoate"
+C04805_c,cpd02918
+C04805_r,cpd02918
+CE7096_c,CHEBI:90813
+CE2084_c,cpd10430
+C04805_m,cpd02918
+CE2084_m,cpd10430
+CE6508_c,5-hydroperoxy-EPA
+CE7091_c,15(S)-Hydroperoxy-Epe
+CE7091_r,15(S)-Hydroperoxy-Epe
+CE7082_c,"15(S)-(15R)-15-Hydroxyeicosa-5Z,8Z,11Z,13E,17Z-Pentaenoate"
+CE7083_c,CHEBI:133302
+CE7085_c,CHEBI:72801
+CE7088_c,C00427
+CE7081_r,CHEBI:90819
+CE7090_c,cpd19447
+CE6247_c,"5,12,20-TriHETE"
+12HPET_e,cpd03554
+C04849_e,cpd02946
+leuktrB4wcooh_x,cpd03539
+CE6230_c,HMDB60106
+CE2537_c,CHEBI:17897
+CE6232_c,CHEBI:133084
+CE6234_c,CHEBI:90793
+CE5947_m,"20-COOH-10,11-Dihydro-Leukotriene B4"
+CE5947_x,"20-COOH-10,11-Dihydro-Leukotriene B4"
+dec24dicoa_m,"2,4-Decadienoyl Coenzyme A"
+dece3coa_m,3-Decenoyl Coenzyme A
+CE2089_c,S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine
+CE2088_c,N-acetyl-S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine
+urcan_c,cpd00581
+C05767_c,cpd03415
+2mb2coa_c,cpd02125
+3hbcoa_R_c,cpd02234
+adpac_c,cpd03642
+adpcoa_c,Adipoyl-CoA; 5-Carboxypentanoyl-CoA
+adpac_x,cpd03642
+adpcoa_x,Adipoyl-CoA; 5-Carboxypentanoyl-CoA
+c6dc_x,Adipoyl carnitine; 5-Carboxypentanoyl carnitine
+3bcrn_c,CHEBI:72995
+3bcrn_e,CHEBI:72995
+c10crn_c,CHEBI:68830
+c101crn_c,CHEBI:86063
+c101crn_e,CHEBI:86063
+decdicrn_c,CHEBI:86064
+c10crn_e,CHEBI:68830
+c10dc_x,CHEBI:73057
+c10dc_c,CHEBI:73057
+sebcoa_c,cpd16607
+c10dc_e,CHEBI:73057
+3hdcoa_c,cpd03118
+3deccrn_c,CHEBI:73051
+ddeccrn_c,CHEBI:73054
+dd2coa_c,cpd02060
+ddece1crn_c,CHEBI:86065
+c12dccoa_x,Dodecanedioyl Coenzyme A
+dodecanac_x,cpd01740
+c12dccoa_c,Dodecanedioyl Coenzyme A
+dodecanac_c,cpd01740
+c12dc_c,HMDB13327
+c12dc_e,HMDB13327
+3hddcoa_c,cpd03116
+3ddcrn_c,CHEBI:73056
+3tetd7ecoa_m,3-Hydroxy Tetradecenoyl-7 Coenzyme A
+3tetd7ecoa_c,3-Hydroxy Tetradecenoyl-7 Coenzyme A
+tetdece1coa_c,Tetradecenoyl Coenzyme A
+tetdece1crn_c,CHEBI:86066
+3ttetddcoa_m,"3-Hydroxy Trans5,8Tetradecadienoyl Coenzyme A"
+3ttetddcoa_c,"3-Hydroxy Trans5,8Tetradecadienoyl Coenzyme A"
+tetdec2crn_c,CHEBI:86069
+3htdcoa_c,cpd03115
+3tdcrn_c,CHEBI:73063
+3hdececrn_c,3-Hydroxyhexadecenoylcarnitine
+3thexddcoa_m,"3-Hydroxy Trans7,10-Hexadecadienoyl Coenzyme A"
+3thexddcoa_c,"3-Hydroxy Trans7,10-Hexadecadienoyl Coenzyme A"
+hexdicoa_c,CHEBI:77085
+c16dc_c,CHEBI:77087
+c16dc_e,CHEBI:77087
+3hexdcrn_c,CHEBI:73070
+3octdece1coa_c,3-Hydroxyoctadecenoyl Coenzyme A
+3octdece1crn_c,3-Hydroxy-Octadecenoyl Carnitine
+3octdec2crn_c,3-Hydroxyoctadecadienoylcarnitine
+3hodcoa_c,(S)-3-Hydroxyoctadecanoyl Coenzyme A
+3octdeccrn_c,CHEBI:73077
+c4crn_e,cpd01840
+c4dc_x,CHEBI:73034
+c4dc_c,CHEBI:73034
+c4dc_e,CHEBI:73034
+c4crn_x,cpd01840
+btcoa_x,cpd00120
+ivcoa_c,cpd01882
+ivcrn_c,C20826
+c51crn_c,CHEBI:71179
+c5dc_c,HMDB13130
+c5dc_e,HMDB13130
+hxcoa_c,cpd03124
+c6crn_c,CHEBI:70749
+hxcoa_x,cpd03124
+c6crn_x,CHEBI:70749
+c6crn_e,CHEBI:70749
+c6dc_c,Adipoyl carnitine; 5-Carboxypentanoyl carnitine
+c6dc_e,Adipoyl carnitine; 5-Carboxypentanoyl carnitine
+c81crn_c,CHEBI:86052
+c81crn_e,CHEBI:86052
+c8crn_e,cpd01833
+sbcoa_c,Suberyl-CoA; octadioyl-CoA
+c8dc_c,Suberyl carnitine; octanedioyl carnitine
+c8dc_e,Suberyl carnitine; octanedioyl carnitine
+dca_r,cpd01107
+3ddcrn_e,CHEBI:73056
+ddeccrn_e,CHEBI:73054
+ddece1crn_e,CHEBI:86065
+3deccrn_e,CHEBI:73051
+decdicrn_e,CHEBI:86064
+doco13ecoa_c,13-Docosenoyl Coenzyme A
+doco13ecoa_x,13-Docosenoyl Coenzyme A
+doco13ac_e,cpd05231
+docosac_e,cpd05196
+docosac_r,cpd05196
+docosdiac_r,Docosanedioicacid
+docosdiac_c,Docosanedioicacid
+docosdiac_e,Docosanedioicacid
+3hdececrn_e,3-Hydroxyhexadecenoylcarnitine
+3hexdcrn_e,CHEBI:73070
+3ivcrn_e,3-Hydroxy-Isovaleryl Carnitine
+3octdec2crn_e,3-Hydroxyoctadecadienoylcarnitine
+3octdeccrn_e,CHEBI:73077
+3octdece1crn_e,3-Hydroxy-Octadecenoyl Carnitine
+3tdcrn_e,CHEBI:73063
+c51crn_e,CHEBI:71179
+ivcrn_e,C20826
+tetdec2crn_e,CHEBI:86069
+tetdece1crn_e,CHEBI:86066
+dece3coa_x,3-Decenoyl Coenzyme A
+dec47dicoa_m,"4,7-Decadienoyl Coenzyme A"
+dectricoa_m,"2,4,7-Decatrienoyl Coenzyme A"
+dec47dicoa_x,"4,7-Decadienoyl Coenzyme A"
+dectricoa_x,"2,4,7-Decatrienoyl Coenzyme A"
+2decdicoa_m,"2,7-Decadienoyl Coenzyme A"
+octe5coa_m,5-Octenoyl Coenzyme A
+2decdicoa_x,"2,7-Decadienoyl Coenzyme A"
+octe5coa_x,5-Octenoyl Coenzyme A
+3decdicoa_m,"3,7-Decadienoyl Coenzyme A"
+3decdicoa_x,"3,7-Decadienoyl Coenzyme A"
+sebcoa_x,cpd16607
+sbcoa_x,Suberyl-CoA; octadioyl-CoA
+tmuncoa_x,"2,6,10-Trimethyl Undecanoyl Coenzyme A"
+undcoa_m,Undecanoyl Coenzyme A
+noncoa_m,Nonanoyl Coenzyme A
+dd5ecoa_m,5-Dodecenoyl Coenzyme A
+dd3coa_x,cpd01887
+2dodtricoa_m,"2,6,9-Dodecatrienoyl Coenzyme A"
+2dodtricoa_x,"2,6,9-Dodecatrienoyl Coenzyme A"
+3dodtricoa_m,"3,6,9-Dodecatrienoyl Coenzyme A"
+3dodtricoa_x,"3,6,9-Dodecatrienoyl Coenzyme A"
+c12dc_x,HMDB13327
+tridcoa_m,Tridecanoyl Coenzyme A
+tetd7ecoa_m,7-Tetradecenoyl Coenzyme A
+tetde5coa_x,5-Tetradecenoyl Coenzyme A
+ttetddcoa_m,"3-Hydroxy Trans5,8Tetradecadienoyl Coenzyme A"
+5tedtricoa_m,"5,8,11-Tetradecatrienoyl Coenzyme A"
+5tedtricoa_x,"5,8,11-Tetradecatrienoyl Coenzyme A"
+c14dccoa_x,Tetradecanedioyl Coenzyme A
+hexde7coa_x,7-Hexadecenoyl Coenzyme A
+hexddcoa_m,"7,10-Hexadecadienoyl Coenzyme A"
+thexddcoa_m,"Trans7,10-Hexadecadienoyl Coenzyme A"
+2hexdtricoa_x,"2,7,10-Hexadecatrienoyl Coenzyme A"
+hexdtrcoa_m,"7,10,13-Hexadecatrienoyl Coenzyme A"
+4hexdtricoa_m,"4,7,10-Hexadecatrienoyl Coenzyme A"
+hexdectecoa_m,"2,4,7,10-Hexadecatetraenoyl Coenzyme A"
+4hexdtricoa_x,"4,7,10-Hexadecatrienoyl Coenzyme A"
+hexdectecoa_x,"2,4,7,10-Hexadecatetraenoyl Coenzyme A"
+2hexdtricoa_m,"2,7,10-Hexadecatrienoyl Coenzyme A"
+3hexdtricoa_m,"3,7,10-Hexadecatrienoyl Coenzyme A"
+3hexdtricoa_x,"3,7,10-Hexadecatrienoyl Coenzyme A"
+2hexdtetcoa_m,"2,7,10,13-Hexadecatetraenoyl Coenzyme A"
+2hexdtetcoa_x,"2,7,10,13-Hexadecatetraenoyl Coenzyme A"
+4hexdtetcoa_m,"4,7,10,13-Hexadecatetraenoyl Coenzyme A"
+hexdpencoa_m,"2,4,7,10,13-Hexadecapentaenoyl Coenzyme A"
+4hexdtetcoa_x,"4,7,10,13-Hexadecatetraenoyl Coenzyme A"
+hexdpencoa_x,"2,4,7,10,13-Hexadecapentaenoyl Coenzyme A"
+3hexdtetcoa_m,"3,7,10,13-Hexadecatetraenoyl Coenzyme A"
+3hexdtetcoa_x,"3,7,10,13-Hexadecatetraenoyl Coenzyme A"
+hexdicoa_x,CHEBI:77085
+hexdicoa_r,CHEBI:77085
+hexdiac_r,Hexadecanediocacid
+whhdca_r,cpd19486
+3octdece1coa_m,3-Hydroxyoctadecenoyl Coenzyme A
+octdececoa_m,Octadecenoyl Coenzyme A
+2octdectecoa_m,"2,6,9,12-Octadecatetraenoyl Coenzyme A"
+2octdectecoa_x,"2,6,9,12-Octadecatetraenoyl Coenzyme A"
+3octdectecoa_m,"3,6,9,12-Octadecatetraenoyl Coenzyme A"
+3octdectecoa_x,"3,6,9,12-Octadecatetraenoyl Coenzyme A"
+2octpencoa_m,"2,6,9,12,15-Octadecapentenoyl Coenzyme A"
+3octpencoa_m,"3,6,9,12,15-Octadecapentenoyl Coenzyme A"
+3hodcoa_m,(S)-3-Hydroxyoctadecanoyl Coenzyme A
+ei11ecoa_x,11-Eicosenoyl Coenzyme A
+eitetcoa_m,"5,8,11,14-Eicosatetraenoyl Coenzyme A"
+eitetcoa_x,"5,8,11,14-Eicosatetraenoyl Coenzyme A"
+eipencoa_x,"2,5,8,11,14-Eicosapentaenoyl Coenzyme A"
+5eipencoa_m,"5,8,11,14,17-Eicosapentenoyl Coenzyme A"
+docohexcoa_m,"2,4,7,10,13,16-Docosahexenoyl Coenzyme A"
+docohexcoa_x,"2,4,7,10,13,16-Docosahexenoyl Coenzyme A"
+3docopencoa_m,"3,7,10,13,16-Docosapentenoyl Coenzyme A"
+3docopencoa_x,"3,7,10,13,16-Docosapentenoyl Coenzyme A"
+2docohexecoa_m,"2,7,10,13,16,19-Docosahexenoyl Coenzyme A"
+docohepcoa_m,"2,4,7,10,13,16,19-Docosaheptenoyl Coenzyme A"
+docosahexcoa_m,"3,7,10,13,16,19-Docosahexenoyl Coenzyme A"
+omhdocosac_r,W-Hydroxydocosanoicacid
+succoa_c,cpd00078
+pentcoa_m,Pentanoyl Coenzyme A
+glutcoa_c,cpd00413
+3ivcoa_m,cpd03570
+3ivcrn_c,3-Hydroxy-Isovaleryl Carnitine
+3ivcoa_c,cpd03570
+hx2coa_x,cpd03125
+hexe3coa_m,3-Hexenoyl Coenzyme A
+hexe3coa_x,3-Hexenoyl Coenzyme A
+succoa_x,cpd00078
+hepcoa_m,Heptanoyl Coenzyme A
+omhdecacid_r,W-hydroxydecanoicacid
+hexdiac_c,Hexadecanediocacid
+omhdocosac_c,W-Hydroxydocosanoicacid
+omhdecacid_c,W-hydroxydecanoicacid
+sebacid_c,cpd05192
+tdec4ecoa_m,Trans4Decenoyl Coenzyme A
+ctdecdcoa_m,Cis2Trans4Decadienoyl Coenzyme A
+tddedi2coa_m,"Trans2,6Dodecadienoyl Coenzyme A"
+ocdececrn_c,11-octadecenoyl carnitine
+ocdececrn_m,11-octadecenoyl carnitine
+octdececoa_c,Octadecenoyl Coenzyme A
+subeac_x,cpd05193
+sebacid_x,cpd05192
+subeac_c,cpd05193
+c8dc_x,Suberyl carnitine; octanedioyl carnitine
+ttdcrn_e,CHEBI:73061
+4hpro_LT_e,cpd00851
+alaala_c,cpd00731
+alaala_e,cpd00731
+tdechola_e,cpd03244
+carn_e,cpd00310
+glygly_c,cpd01391
+glygly_e,cpd01391
+glyphe_e,cpd15605
+glyphe_c,cpd15605
+glypro_e,cpd22832
+glypro_c,cpd22832
+glysar_c,cpd26332
+glysar_e,cpd26332
+dchac_e,cpd02733
+5HPET_r,C05356
+leugly_e,CHEBI:133658
+leugly_c,CHEBI:133658
+leuleu_c,cpd08189
+leuleu_e,cpd08189
+pect_e,cpd05262
+progly_e,cpd15551
+progly_c,cpd15551
+sbt_D_e,cpd00588
+thm_e,cpd00305
+1a25dhvitd3_c,cpd01156
+1a25dhvitd3_n,cpd01156
+4abut_n,cpd00281
+oh1_c,cpd15275
+oh1_e,cpd15275
+hyptaur_e,cpd00406
+cysam_e,cpd01160
+q10_e,cpd08232
+dhap_m,cpd00095
+dpcoa_e,cpd00655
+pan4p_e,cpd00834
+5dpmev_c,cpd00841
+slfcys_e,C05824
+fmn_e,cpd00050
+q10h2_e,cpd28300
+fe3_c,cpd10516
+6pgl_c,cpd00911
+glu5sa_c,cpd00858
+mal_L_x,cpd00130
+5pmev_c,cpd00812
+1pyr5c_c,cpd02431
+pheme_e,cpd00028
+slfcys_c,C05824
+34hpp_e,cpd00868
+3mob_e,C00141
+3mop_e,cpd19026
+4mop_e,C00233
+5mta_e,cpd00147
+5oxpro_e,C01879
+ahcys_e,cpd00019
+aicar_e,cpd02851
+anth_e,cpd00093
+cbasp_e,cpd00343
+mal_L_e,cpd00130
+idour_e,cpd03888
+5hoxindoa_e,cpd03346
+glyald_e,cpd01458
+pep_e,cpd00061
+gudac_e,cpd00451
+Lkynr_e,cpd00275
+cala_e,C02642
+kynate_e,cpd01182
+3hanthrn_e,cpd00483
+hLkynr_e,cpd02065
+quln_e,cpd02333
+2pg_e,cpd00482
+cholp_e,C00588
+cyst_L_e,cpd19019
+cyst_L_c,cpd19019
+dcmp_e,cpd00206
+dmgly_e,cpd00756
+ethamp_e,cpd00285
+fum_e,cpd00106
+g3pc_e,C00670
+icit_e,cpd00260
+L2aadp_e,cpd29948
+xan_e,cpd00309
+xmp_e,cpd00497
+xtsn_e,cpd01217
+3pg_e,cpd00169
+udpglcur_e,C00167
+glyc3p_e,cpd00080
+nicrnt_e,cpd00873
+orot5p_e,cpd00810
+hcys_L_e,cpd00135
+retinal_e,cpd00304
+argsuc_e,C03406
+acrn_e,cpd01682
+pcrn_e,cpd01934
+lneldccrn_e,CHEBI:72715
+odecrn_e,HMDB05065
+stcrn_e,CHEBI:73074
+pmtcrn_e,cpd01915
+hdcecrn_e,Hdcecrn
+pcreat_e,cpd01550
+HC00342_e,cpd00331
+bgly_e,C01586
+15kprostgf2_c,cpd03549
+adpoh_c,cpd01576
+phlac_c,cpd03331
+and19one_c,cpd03137
+21hprgnlone_c,cpd03266
+3mhis_c,cpd00848
+hmcr_c,cpd01606
+phacgly_c,cpd03325
+pcholmyr_hs_e,C04230
+pcholole_hs_e,C03916
+peole_hs_e,1-Oleoylglycerophosphoethanolamine (Delta 9)
+pcholpalme_hs_e,1-Palmitoleoylglycerophosphocholine (Delta 9)
+pcholpalm_hs_e,cpd02533
+pepalm_hs_e,1-Palmitoylglycerophosphoethanolamine
+pail_hs_e,cpd11822
+pailpalm_hs_e,CHEBI:72833
+peste_hs_e,1-Stearoylglycerophosphoethanolamine
+pailste_hs_e,CHEBI:74243
+pchol2linl_hs_e,HMDB61700
+pe2linl_hs_e,2-Linoleoylglycerophosphoethanolamine
+pchol2ole_hs_e,HMDB61701
+pchol2palm_hs_e,HMDB61702
+pchol2ste_hs_e,2-Stearoylglycerophosphocholine
+xolest183_hs_e,"1-Gamma-Linolenoyl-Cholesterol, Cholesterol-Ester (18:3, Delta 6, 9, 12)"
+xolest181_hs_e,"1-Vaccenoyl-Cholesterol, Cholesterol-Ester (18:1, Delta 11)"
+xolest205_hs_e,"1-Timnodnoyl-Cholesterol, Cholesterol-Ester (20:5, Delta 5,8,11,14,17)"
+xolest204_hs_e,"Cholesteryl Arachidonate, Cholesterol-Ester (20:4, Delta 5,8,11,14)"
+xolest226_hs_e,"Cholesteryl Docosahexanoate, Cholesterol-Ester (22:6, Delta 4,7,10,13,16,19)"
+pcholn15_hs_e,"1-Pentadecanoylglycerophosphocholine, Sn1-Lpc (15:0)"
+pcholn183_hs_e,"1-Octadeca-Trienoylglycerophosphocholine, Sn1-Lpc (18:3, Delta 9, 12, 15)"
+pcholn1836_hs_e,"1-Octadeca-Trienoylglycerophosphocholine, Sn1-Lpc (18:3, Delta 6, 9, 12)"
+pcholn19_hs_e,"1-Nonadecanoylglycerophosphocholine, Sn1-Lpc (19:0)"
+pcholn201_hs_e,"1-Eicosenoylglycerophosphocholine (Delta 11) ,Sn1-Lpc (20:1)"
+pcholn205_hs_e,"1-Eicosapentenoylglycerophosphocholine (Delta 5, 8, 11, 14, 17), Sn1-Lpc (20:5)"
+pcholn224_hs_e,"1-Docosatetraenoylglycerophosphocholine (Delta 7, 10, 13, 16), Sn1-Lpc (22:4)"
+pcholn225_hs_e,"1-Docosapentenoylglycerophosphocholine (Delta 7, 10, 13, 16, 19), Sn1-Lpc (22:5)-W3"
+pcholn2254_hs_e,"1-Docosapentenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16), Sn1-Lpc (22:5)-W6"
+pcholn226_hs_e,"1-Docosahexenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16, 19), Sn1-Lpc (22:6)"
+pear_hs_e,CHEBI:64395
+pe203_hs_e,"1-Eicosatrienoylglycerophosphoethanolamine (Delta 11, 14, 17), Lpe (20:3)"
+pe224_hs_e,"1-Docosatetraenoyglycerophosphoethanolamine (22:4, Delta 7, 10, 13, 16)"
+pedh203_hs_e,"1-Dihomo-Linolenoylglycerophosphoethanolamine (20:3, Delta 8, 11, 14)"
+pe12_hs_e,1-Didecanoylglycerophosphoethanolamine (C12:0 Pe)
+pe14_hs_e,1-Myristoylglycerophosphoethanolamine (C14:0 Pe)
+pe161_hs_e,"1-Hexadecenoylglycerophosphoethanolamine (C16:1 Pe, Delta 9)"
+pe13_hs_e,1-Tridecanoylglycerophosphoethanolamine (C13:0 Pe)
+pe15_hs_e,1-Pentadecanoylglycerophosphoethanolamine (C15:0 Pe)
+pe17_hs_e,1-Heptadecanoylglycerophosphoethanolamine (C17:0 Pe)
+pcholn203_hs_e,"1-Dihomo-Linolenoylglycerophosphocholine (20:3, Delta 8, 11, 14), Lysopc A C20:3"
+pailar_hs_e,CHEBI:133065
+pcholn261_hs_e,Lysopc A C26:1 (Delta 5)
+pcholn281_hs_e,Lysopc A C28:1 (Delta 5)
+pcholn28_hs_e,Lysopc A C28:0
+pcholdoc_hs_e,1-Docosahexaenoylglycerophosphocholine
+pcholeic_hs_e,"1-Eicosadienoylglycerophosphocholine (Delta 11,14)"
+pcholet_hs_e,"1-Eicosatrienoylglycerophosphocholine (Delta 11, 14, 17)"
+pchollinl_hs_e,"1-Linoleoylglycerophosphocholine (Delta 9,12)"
+pelinl_hs_e,"1-Linoleoylglycerophosphoethanolamine (Delta 9,12)"
+sphmyln18114_hs_c,"Sm (D18:1/14:0), Sphingomyelin"
+sphmyln18121_hs_c,"Sm (D18:1/21:0), Sphingomyelin"
+sphmyln181221_hs_c,"Sm (D18:1/22:1), Sphingomyelin"
+sphmyln18122_hs_c,"Sm (D18:1/22:0), Sphingomyelin"
+sphmyln18123_hs_c,"Sm (D18:1/23:0), Sphingomyelin"
+sphmyln180241_hs_c,"Sm (D18:0/24:1), Sphingomyelin"
+sphmyln1824_hs_c,"Sm (D18:0/24:0), Sphingomyelin"
+sphmyln1825_hs_c,"Sm (D18:0/25:0), Sphingomyelin"
+sphmyln18115_hs_c,"Sm (D18:1/15:0), Sphingomyelin"
+sphmyln181161_hs_c,"Sm (D18:1/16:1), Sphingomyelin"
+sphmyln18116_hs_c,"Sm (D18:1/16:0), Sphingomyelin"
+sphmyln18117_hs_c,"Sm (D18:1/17:0), Sphingomyelin"
+sphmyln18118_hs_c,"Sm (D18:1/18:0), Sphingomyelin"
+sphmyln181181_hs_c,"Sm (D18:1/18:1), Sphingomyelin"
+sphmyln181201_hs_c,"Sm (D18:1/20:1), Sphingomyelin"
+sphmyln18120_hs_c,"Sm (D18:1/20:0), Sphingomyelin"
+xolest183_hs_l,"1-Gamma-Linolenoyl-Cholesterol, Cholesterol-Ester (18:3, Delta 6, 9, 12)"
+xolest182_hs_l,"1-Linoleoyl-Cholesterol, Cholesterol-Ester (18:2, Delta 9, 12)"
+tmndnc_l,C06428
+xolest205_hs_l,"1-Timnodnoyl-Cholesterol, Cholesterol-Ester (20:5, Delta 5,8,11,14,17)"
+crvnc_l,C06429
+xolest226_hs_l,"Cholesteryl Docosahexanoate, Cholesterol-Ester (22:6, Delta 4,7,10,13,16,19)"
+maglinl_hs_e,CHEBI:75565
+magole_hs_e,CHEBI:75342
+magpalm_hs_e,cpd25322
+magste_hs_e,1-Stearoylglycerol
+magarachi_hs_e,cpd09674
+pcholmyr_hs_c,C04230
+pcholole_hs_c,C03916
+peole_hs_c,1-Oleoylglycerophosphoethanolamine (Delta 9)
+pcholpalme_hs_c,1-Palmitoleoylglycerophosphocholine (Delta 9)
+pcholpalm_hs_c,cpd02533
+pepalm_hs_c,1-Palmitoylglycerophosphoethanolamine
+pailpalm_hs_c,CHEBI:72833
+pchol2linl_hs_c,HMDB61700
+pe2linl_hs_c,2-Linoleoylglycerophosphoethanolamine
+pchol2ole_hs_c,HMDB61701
+pchol2palm_hs_c,HMDB61702
+pchol2ste_hs_c,2-Stearoylglycerophosphocholine
+pcholn15_hs_c,"1-Pentadecanoylglycerophosphocholine, Sn1-Lpc (15:0)"
+pcholn183_hs_c,"1-Octadeca-Trienoylglycerophosphocholine, Sn1-Lpc (18:3, Delta 9, 12, 15)"
+pcholn1836_hs_c,"1-Octadeca-Trienoylglycerophosphocholine, Sn1-Lpc (18:3, Delta 6, 9, 12)"
+pcholn19_hs_c,"1-Nonadecanoylglycerophosphocholine, Sn1-Lpc (19:0)"
+pcholn201_hs_c,"1-Eicosenoylglycerophosphocholine (Delta 11) ,Sn1-Lpc (20:1)"
+pcholn205_hs_c,"1-Eicosapentenoylglycerophosphocholine (Delta 5, 8, 11, 14, 17), Sn1-Lpc (20:5)"
+pcholn224_hs_c,"1-Docosatetraenoylglycerophosphocholine (Delta 7, 10, 13, 16), Sn1-Lpc (22:4)"
+pcholn225_hs_c,"1-Docosapentenoylglycerophosphocholine (Delta 7, 10, 13, 16, 19), Sn1-Lpc (22:5)-W3"
+pcholn2254_hs_c,"1-Docosapentenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16), Sn1-Lpc (22:5)-W6"
+pcholn226_hs_c,"1-Docosahexenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16, 19), Sn1-Lpc (22:6)"
+pear_hs_c,CHEBI:64395
+pe203_hs_c,"1-Eicosatrienoylglycerophosphoethanolamine (Delta 11, 14, 17), Lpe (20:3)"
+pe224_hs_c,"1-Docosatetraenoyglycerophosphoethanolamine (22:4, Delta 7, 10, 13, 16)"
+pedh203_hs_c,"1-Dihomo-Linolenoylglycerophosphoethanolamine (20:3, Delta 8, 11, 14)"
+pe12_hs_c,1-Didecanoylglycerophosphoethanolamine (C12:0 Pe)
+pe14_hs_c,1-Myristoylglycerophosphoethanolamine (C14:0 Pe)
+pe161_hs_c,"1-Hexadecenoylglycerophosphoethanolamine (C16:1 Pe, Delta 9)"
+pe13_hs_c,1-Tridecanoylglycerophosphoethanolamine (C13:0 Pe)
+pe15_hs_c,1-Pentadecanoylglycerophosphoethanolamine (C15:0 Pe)
+pe17_hs_c,1-Heptadecanoylglycerophosphoethanolamine (C17:0 Pe)
+pcholn203_hs_c,"1-Dihomo-Linolenoylglycerophosphocholine (20:3, Delta 8, 11, 14), Lysopc A C20:3"
+pailar_hs_c,CHEBI:133065
+pcholn261_hs_c,Lysopc A C26:1 (Delta 5)
+pcholn281_hs_c,Lysopc A C28:1 (Delta 5)
+pcholn28_hs_c,Lysopc A C28:0
+pcholdoc_hs_c,1-Docosahexaenoylglycerophosphocholine
+pcholeic_hs_c,"1-Eicosadienoylglycerophosphocholine (Delta 11,14)"
+pcholet_hs_c,"1-Eicosatrienoylglycerophosphocholine (Delta 11, 14, 17)"
+pchollinl_hs_c,"1-Linoleoylglycerophosphocholine (Delta 9,12)"
+pelinl_hs_c,"1-Linoleoylglycerophosphoethanolamine (Delta 9,12)"
+eidi1114ac_c,C16525
+hxa_c,cpd01113
+tetdeca511ac_c,"Cia-5,8, Tetradecadienoic Acid"
+glyc2p_c,cpd01908
+aclys_c,CHEBI:22193
+3mtp_c,3-Methyl-Thio-Propionate
+3mtp_e,3-Methyl-Thio-Propionate
+elaidcrn_e,CHEBI:86038
+lnlccrn_e,CHEBI:73072
+phlac_e,cpd03331
+15HPET_e,cpd03555
+15kprostgf2_e,cpd03549
+21hprgnlone_e,cpd03266
+2oxoadp_e,cpd00269
+34hpl_c,C03672
+34hpl_e,C03672
+3hmp_c,cpd19043
+3hmp_e,cpd19043
+3hpppn_c,cpd08304
+3hpp_e,C01013
+3mhis_e,cpd00848
+3moxtyr_e,cpd03316
+3uib_e,C05100
+4aabutn_e,cpd01889
+4tmeabutn_e,cpd00870
+56dthm_e,cpd00673
+56dura_e,cpd00337
+5aop_e,cpd00338
+5HPET_e,C05356
+7dhchsterol_e,cpd00857
+abt_D_e,cpd01307
+abt_D_c,cpd01307
+acglu_c,C00624
+acglu_e,C00624
+acgly_m,Acetyl-Glycine
+acgly_c,Acetyl-Glycine
+acgly_e,Acetyl-Glycine
+aclys_e,CHEBI:22193
+aclys_m,CHEBI:22193
+acorn_e,cpd00342
+acthr_L_m,Acetyl-Threonine
+acthr_L_c,Acetyl-Threonine
+acthr_L_e,Acetyl-Threonine
+adpac_e,cpd03642
+adpoh_e,cpd01576
+alltn_e,cpd01092
+amet_e,cpd00017
+and19one_e,cpd03137
+pa_hs_e,cpd11422
+aracheth_e,CHEBI:418207
+biliverd_e,cpd00389
+C02356_e,cpd01573
+C02712_e,cpd01756
+C04717_e,C04717
+C04805_e,cpd02918
+C05957_e,cpd03546
+C06314_e,cpd03755
+C06315_e,cpd03756
+C11695_e,cpd08505
+C14768_e,C14768
+C14769_e,C14769
+C14770_e,C14770
+C14771_e,C14771
+C14825_e,C14825
+C14826_e,C14826
+CE0955_c,C05961
+CE0955_e,C05961
+CE1243_e,"(12S)-12-hydroxyheptadeca-5,8,10-trienoic acid (12S-HHT)"
+CE1273_e,HMDB02208
+CE1297_e,CHEBI:89982
+CE1556_e,N-acetyl-L-asparagine
+CE2028_e,C20827
+CE2176_e,HMDB01434
+CE2445_e,CHEBI:63981
+CE2510_e,C16526
+CE2537_e,CHEBI:17897
+eidi1114ac_e,C16525
+CE5304_e,CHEBI:63999
+CE6031_e,C04555
+CE6247_e,"5,12,20-TriHETE"
+CE7082_e,"15(S)-(15R)-15-Hydroxyeicosa-5Z,8Z,11Z,13E,17Z-Pentaenoate"
+CE7083_e,CHEBI:133302
+CE7172_e,CHEBI:88459
+cortsn_c,cpd00566
+cortsn_e,cpd00566
+didecaeth_e,"C12:0-Ethanolamide, Didecanoyl Ethanolamide"
+diholineth_e,cpd09648
+docohxeth_e,CHEBI:1006090
+docteteth_e,"Docosatetraenoyl Ethanolamide (22:4, Delta 7, 10, 13, 16)"
+dodecanac_e,cpd01740
+forglu_e,C00439
+HC00319_e,cpd00308
+HC00900_e,cpd01468
+hepdeceth_e,Heptadecanoyl Thanolamide (C17:0)
+hexdeceeth_e,"Hexadecenoyl Ethanolamide, C16:1-Ethanolamide (Delta 9)"
+hexdiac_e,Hexadecanediocacid
+hgentis_e,cpd00426
+hmcr_e,cpd01606
+hxcoa_e,cpd03124
+leuktrB4wcooh_e,cpd03539
+leuktrB4woh_e,cpd02949
+lineth_e,cpd26616
+Lpipecol_e,cpd00323
+lthstrl_e,cpd00877
+mev_R_e,cpd00332
+mi1p_D_e,cpd00867
+Nacasp_e,cpd00767
+nwharg_e,cpd03527
+oleth_e,C20792
+pcollg5hlys_e,cpd00889
+pendecaeth_e,Pentadecanoyl Thanolamide (C15:0)
+saccrp_L_e,cpd00351
+sebacid_e,cpd05192
+sphmyln180241_hs_e,"Sm (D18:0/24:1), Sphingomyelin"
+sphmyln18114_hs_e,"Sm (D18:1/14:0), Sphingomyelin"
+sphmyln18115_hs_e,"Sm (D18:1/15:0), Sphingomyelin"
+sphmyln18116_hs_e,"Sm (D18:1/16:0), Sphingomyelin"
+sphmyln181161_hs_e,"Sm (D18:1/16:1), Sphingomyelin"
+sphmyln18117_hs_e,"Sm (D18:1/17:0), Sphingomyelin"
+sphmyln18118_hs_e,"Sm (D18:1/18:0), Sphingomyelin"
+sphmyln181181_hs_e,"Sm (D18:1/18:1), Sphingomyelin"
+sphmyln18120_hs_e,"Sm (D18:1/20:0), Sphingomyelin"
+sphmyln181201_hs_e,"Sm (D18:1/20:1), Sphingomyelin"
+sphmyln18121_hs_e,"Sm (D18:1/21:0), Sphingomyelin"
+sphmyln18122_hs_e,"Sm (D18:1/22:0), Sphingomyelin"
+sphmyln181221_hs_e,"Sm (D18:1/22:1), Sphingomyelin"
+sphmyln18123_hs_e,"Sm (D18:1/23:0), Sphingomyelin"
+sphmyln1824_hs_e,"Sm (D18:0/24:0), Sphingomyelin"
+sphmyln1825_hs_e,"Sm (D18:0/25:0), Sphingomyelin"
+steeth_e,CHEBI:386359
+subeac_e,cpd05193
+tetdeca511ac_e,"Cia-5,8, Tetradecadienoic Acid"
+tetdecaeth_e,"C14:0-Ethanolamide, Tetradecanoyl Ethanolamide"
+thrnt_e,cpd01138
+tmlys_e,cpd02374
+trideceth_e,Tridecanoyl Thanolamide (C13:0)
+urcan_e,cpd00581
+xolest182_hs_e,"1-Linoleoyl-Cholesterol, Cholesterol-Ester (18:2, Delta 9, 12)"
+galt_e,cpd01171
+glyc_R_e,cpd00223
+glyc2p_e,cpd01908
+glyclt_e,cpd00139
+3hpppn_e,cpd08304
+hxa_m,cpd01113
+hxa_x,cpd01113
+ind3ac_e,cpd00703
+Lcyst_e,cpd00395
+Lpipecol_c,cpd00323
+oaa_e,cpd00032
+pac_e,cpd00430
+pser_L_c,cpd00738
+pser_L_e,cpd00738
+saccrp_L_c,cpd00351
+ttdcea_e,9E-Tetradecenoic Acid (N-C14:1)
+acile_L_m,Acetyl Isoleucine (Chemspider Id: 9964364)
+acile_L_c,Acetyl Isoleucine (Chemspider Id: 9964364)
+acile_L_e,Acetyl Isoleucine (Chemspider Id: 9964364)
+acleu_L_m,cpd01754
+acleu_L_c,cpd01754
+acleu_L_e,cpd01754
+achom_L_m,cpd00790
+achom_L_c,cpd00790
+achom_L_e,cpd00790
+phacgly_e,cpd03325
+estriol_e,cpd03061
+ddca_e,cpd01741
+hom_L_m,cpd00227
+urscholcoa_c,Ursodeoxycholyl Coenzyme A
+7klitchol_c,CHEBI:78605
+bz_m,cpd00153
+bzcoa_m,Benzoyl Coenzyme A
+bgly_m,C01586
+phaccoa_m,cpd00452
+pcresol_c,cpd01042
+pcs_c,CHEBI:133670
+pcresol_e,cpd01042
+pcs_e,CHEBI:133670
+normete_L_e,cpd03318
+C05300_e,cpd03145
+dhbpt_e,cpd00231
+thbpt_e,cpd00233
+alaargcys_e,Alanyl-Arginyl-Cysteine
+alaarggly_e,Alanyl-Arginyl-Glycine
+alaasnleu_e,Alanyl-Asparaginyl-Leucine
+alaglylys_e,Alanyl-Glycyl-Lysine
+alahisala_e,Alanyl-Histidyl-Alanine
+alalysthr_e,Alanyl-Lysine-Threonine
+argalaala_e,Arginyl-Alanyl-Alanine
+argalaphe_e,Arginyl-Alanine-Phenylalanine
+argalathr_e,Arginyl-Alanyl-Threonine
+argarg_e,HMDB28703
+argarglys_e,Arginyl-Arginyl-Lysine
+argargmet_e,Arginyl-Arginyl-Metheonine
+argcysgly_e,Arginyl-Cystinyl-Glycine
+argcysser_e,Arginyl-Cystinyl-Serine
+arggluglu_e,Arginyl-Glutamyl-Glutamate
+argglupro_e,Arginyl-Glutamyl-Proline
+argglygly_e,Arginyl-Glycyl-Glycine
+arghisthr_e,Arginyl-Histidyl-Threonine
+argleuphe_e,Arginyl-Leucyl-Phenylalanine
+arglysasp_e,Arginyl-Lysyl-Aspartate
+argphearg_e,Arginyl-Phenylalanine-Arginine
+argpromet_e,Arginyl-Prolyl-Methionine
+argprothr_e,Arginyl-Prolyl-Threonine
+argserser_e,Arginyl-Seryl-Serine
+argtyrval_e,Argtyrval
+argvalcys_e,Arginyl-Valyl-Cysteine
+argvaltrp_e,Arginyl-Valyl-Tryptophan
+asnasnarg_e,Asparaginyl-Asparaginyl-Arginine
+asncyscys_e,Asparaginyl-Cysteinyl-Cysteine
+asnmetpro_e,Asparaginyl-Methionyl-Proline
+asnpheasp_e,Asparaginyl-Phenylalanyl-Aspartate
+asnphecys_e,Asparaginyl-Phenylalanyl-Cysteine
+asntyrgly_e,Asparaginyl-Tyrosyl-Glycine
+asntyrphe_e,Asparaginyl-Tyrosyl-Phenylalanine
+asntyrthr_e,Asparaginyl-Tyrosyl-Threonine
+aspalaarg_e,Asparaginyl-Alanyl-Arginine
+aspasnglu_e,Aspartyl-Asparaginyl-Glutamate
+aspglu_e,HMDB28752
+aspglupro_e,Aspartyl-Glutamyl-Proline
+aspglutrp_e,Aspartyl-Glutamyl-Tryptophan
+asphiscys_e,Aspartyl-Histidyl-Cysteine
+asphispro_e,Aspartyl-Histidyl-Proline
+asplysglu_e,Aspartyl-Lysyl-Glutamate
+asplyshis_e,Aspartyl-Lysyl-Histidine
+aspmetasp_e,Aspartyl-Methionyl-Aspartate
+aspprolys_e,Aspartyl-Prolyl-Lysine
+aspvalasn_e,Aspartyl-Valyl-Asparagine
+cysasnmet_e,Cystyl-Asparaginyl-Methionine
+cysaspphe_e,Cystyl-Aspartyl-Phenylalanine
+cyscys_e,Cystyl-Cysteine
+cysglnmet_e,Cystyl-Glutaminyl-Methionine
+cysgluhis_e,Cystyl-Glutamyl-Histidine
+cysglutrp_e,Cystyl-Glutamyl-Tryptophan
+cysleuthr_e,Cystyl-Leucyl-Threonine
+cyssermet_e,Cystyl-Seryl-Methionine
+cystyrasn_e,Cystyl-Tyrosyl-Asparagine
+glnasngln_e,Glutaminyl-Asparaginyl-Glutamine
+glnhishis_e,Glutaminyl-Histidyl-Histidine
+glnhislys_e,Glutaminyl-Histidyl-Lysine
+glnlyslys_e,Glutaminyl-Lysyl-Lysine
+glnlystrp_e,Glutaminyl-Lysyl-Tryptophan
+glnproglu_e,Glutaminyl-Prolyl-Glutamate
+glntrpglu_e,Glutaminyl-Tryptophanyl-Glutamate
+glntyrleu_e,Glutaminyl-Tyrosyl-Leucine
+gluargleu_e,Glutaminyl-Arginyl-Leucine
+gluasnleu_e,Glutaminyl-Asparaginyl-Leucine
+gluglu_e,cpd01021
+gluilelys_e,Glutamyl-Isoleucyl-Lysine
+gluleu_e,HMDB28823
+glumet_e,HMDB28825
+glumethis_e,Glutamyl-Methioninyl-Histidine
+gluthr_e,HMDB28829
+gluthrlys_e,Glutamyl-Threonyl-Lysine
+glutrpala_e,Glutamyl-Tryptophanyl-Alanine
+glyhisasn_e,Glycyl-Histidyl-Asparagine
+glyhislys_e,CHEBI:75430
+glylyscys_e,Glycyl-Lysyl-Cysteine
+glylysphe_e,Glycyl-Lysyl-Phenylalanine
+glytyrlys_e,Glycyl-Tyrosyl-Lysine
+glyvalhis_e,Glycyl-Valyl-Histidine
+hisargcys_e,Histidyl-Arginyl-Cysteine
+hisargser_e,Histidyl-Arginyl-Serine
+hisasp_e,Histidyl-Aspartate
+hiscyscys_e,Histidyl-Cystyl-Cysteine
+hisglnala_e,Histidyl-Glutaminyl-Alanine
+hisglu_e,Histidyl-Glutamate
+hisglugln_e,Histidyl-Glutamyl-Glutamine
+hisglylys_e,Histidyl-Lysyl-Lysine
+hishislys_e,Histidyl-Histidyl-Lysine
+hislysala_e,Histidyl-Lysyl-Alanine
+hislysglu_e,Histidyl-Lysyl-Glutamate
+hislysile_e,Histidyl-Lysyl-Isoleucine
+hislysthr_e,Histidyl-Lysyl-Threonine
+hislysval_e,Histidyl-Lysyl-Valine
+hismet_e,Histidyl-Methionine
+hismetgln_e,Histidyl-Methionyl-Glutamine
+hisphearg_e,Histidyl-Phenylalanyl-Arginine
+hisprolys_e,Histidyl-Prolyl-Lysine
+histrphis_e,Histidyl-Tryptophanyl-Histidine
+ileargile_e,Isoleucyl-Arginyl-Isoleucine
+ileasnhis_e,Isoleucyl-Asparaginyl-Histidine
+ileasp_e,Isolecyl-Aspartate
+ileglnglu_e,Isolecyl-Glutaminyl-Glutamate
+ileglyarg_e,Isolecyl-Glycyl-Arginine
+ileprolys_e,Isolecyl-Prolyl-Lysine
+ileserarg_e,Isolecyl-Seryl-Arginine
+iletrptyr_e,Isolecyl-Tryptophanyl-Tyrosine
+leualaarg_e,Leucyl-Alanyl-Arginine
+leuasnasp_e,Leucyl-Asparaginyl-Aspartate
+leuasplys_e,Leucyl-Aspartyl-Lysine
+leuleutrp_e,Leucyl-Leucyl-Tryptophan
+leupro_e,CHEBI:356659
+leuproarg_e,Leucyl-Prolyl-Arginine
+leusertrp_e,Leucyl-Seryl-Tryptophan
+leutrp_e,HMDB28940
+leutrparg_e,Leucyl-Tryptophanyl-Arginine
+leutyrtyr_e,Leucyl-Tyrosyl-Tyrosine
+leuval_e,HMDB28942
+lysargleu_e,Lysyl-Arginyl-Leucine
+lyscyshis_e,Lysyl-Cysteinyl-Histidine
+lysglnphe_e,Lysyl-Glutaminyl-Phenylalanine
+lysgluglu_e,Lysyl-Glutamyl-Glutamate
+lyslyslys_e,Lysyl-Lysyl-Lysine
+lyspheile_e,Lysyl-Phenylalanyl-Isoleucine
+lystrparg_e,Lysyl-Tryptophanyl-Arginine
+lystyrile_e,Lysyl-Tyrosyl-Isoleucine
+lysvalphe_e,Lysyl-Valyl-Phenylalanine
+lysvaltrp_e,Lysyl-Valyl-Tryptophan
+metargleu_e,Methionyl-Arginyl-Leucine
+metasntyr_e,Methionyl-Asparaginyl-Tyrosine
+metglntyr_e,Methionyl-Glutaminyl-Tyrosine
+metglyarg_e,Methionyl-Glycyl-Arginine
+methislys_e,Methionyl-Histidyl-Lysine
+metmetile_e,Methionyl-Methionyl-Isoleucine
+metphearg_e,Methionyl-Phenylalanyl-Arginine
+mettrpphe_e,Methionyl-Tryptophanyl-Phenylalanine
+pheasnmet_e,Phenylalanyl-Asparaginyl-Methionine
+pheasp_e,HMDB28991
+pheglnphe_e,Phenylalanyl-Glutaminyl-Phenylalanine
+pheleu_e,CHEBI:91150
+pheleuasp_e,Phenylalanyl-Leucyl-Aspartate
+pheleuhis_e,Phenylalanyl-Leucyl-Histidine
+phelysala_e,Phenylalanyl-Lysyl-Alanine
+phelyspro_e,Phenylalanyl-Lysyl-Proline
+phephe_e,Phenylalanyl-Phenylalanine
+phepheasn_e,Phenylalanyl-Phenylalaninyl-Asparagine
+phephethr_e,Phenylalanyl-Phenylalaninyl-Threonine
+pheproarg_e,Phenylalanyl-Prolyl-Arginine
+phesertrp_e,Phenylalanyl-Seryl-Tryptophan
+phethrlys_e,Phenylalanyl-Threonyl-Lysine
+phetrpleu_e,Phenylalanyl-Tryptophanyl-Leucine
+phetyr_e,HMDB29007
+phetyrgln_e,Phenylalanyl-Tyrosinyl-Glutamine
+phetyrlys_e,Phenylalanyl-Tyrosinyl-Lysine
+proargasp_e,Prolyl-Arginyl-Aspartate
+proargcys_e,Prolyl-Arginyl-Cysteine
+proasncys_e,Prolyl-Asparaginyl-Cysteine
+procys_e,HMDB29014
+proglnpro_e,Prolyl-Glutaminyl-Proline
+proglulys_e,Prolyl-Glutamatsyl-Lysine
+prohis_e,HMDB29019
+prohistyr_e,Prolyl-Histidyl-Tyrosine
+proleuarg_e,Prolyl-Leucyl-Arginine
+prolyspro_e,Prolyl-Lysyl-Proline
+prophe_e,Prolyl-Phenylalanine
+proproarg_e,Prolyl-Prolyl-Arginine
+propropro_e,Prolyl-Prolyl-Proline
+protrplys_e,Prolyl-Tryptophanyl-Lysine
+protrpthr_e,Prolyl-Tryptophanyl-Threonine
+provalgln_e,Prolyl-Valyl-Glutamine
+serargala_e,Seryl-Arginyl-Alanine
+serargtrp_e,Seryl-Arginyl-Tryptophan
+sercysarg_e,Seryl-Cysteinyl-Arginine
+serglyglu_e,Seryl-Glycyl-Glutamate
+serlyshis_e,Seryl-Lysyl-Histidine
+serphelys_e,Seryl-Phenylalanyl-Lysine
+sertrphis_e,Seryl-Tryptophanyl-Histidine
+thrargtyr_e,Threonyl-Arginyl-Tyrosine
+thrasntyr_e,Threonyl-Asparaginyl-Tyrosine
+thrglnglu_e,Threonyl-Glutaminyl-Glutamate
+thrglntyr_e,Threonyl-Glutaminyl-Tyrosine
+thrhishis_e,Threonyl-Histidinyl-Histidine
+thrilearg_e,Threonyl-Isoleucyl-Arginine
+thrmetarg_e,Threonyl-Methionyl-Arginine
+thrphearg_e,Threonyl-Phenylalanyl-Arginine
+thrserarg_e,Threonyl-Seryl-Arginine
+thrthrarg_e,Threonyl-Threonyl-Arginine
+thrtyrmet_e,Threonyl-Tyrosyl-Methionine
+trpalapro_e,Tryptophanyl-Alanyl-Proline
+trpargala_e,Tryptophanyl-Arginyl-Alanine
+trpaspasp_e,Tryptophanyl-Aspartyl-Aspartate
+trpglngln_e,Tryptophanyl-Glutaminyl-Glutamine
+trpglugly_e,Tryptophanyl-Glutamyl-Glycine
+trpgluleu_e,Tryptophanyl-Glutamyl-Leucine
+trpglupro_e,Tryptophanyl-Glutamyl-Proline
+trpglutyr_e,Tryptophanyl-Glutamyl-Tyrosine
+trpglyleu_e,Tryptophanyl-Glycyl-Leucine
+trpglyphe_e,Tryptophanyl-Glycyl-Phenylalanine
+trpglyval_e,Tryptophanyl-Glycyl-Valine
+trphismet_e,Tryptophanyl-Histidyl-Methionine
+trpilelys_e,Tryptophanyl-Isoleucyl-Lysine
+trpiletrp_e,Tryptophanyl-Isoleucyl-Tryptophan
+trpleuval_e,Tryptophanyl-Leucyl-Valine
+trplys_e,Tryptophanyl-Lysine
+trpmetarg_e,Tryptophanyl-Methionyl-Arginine
+trpmetval_e,Tryptophanyl-Methionyl-Valine
+trpphe_e,Tryptophanyl-Phenylalanine
+trpprogly_e,Tryptophanyl-Prolyl-Glycine
+trpproleu_e,Tryptophanyl-Prolyl-Leucine
+trpproval_e,Tryptophanyl-Prolyl-Valine
+trpsertyr_e,Tryptophanyl-Seryl-Tyrosine
+trpthrglu_e,Tryptophanyl-Threonyl-Glutamate
+trpthrile_e,Tryptophanyl-Threonyl-Isoleucine
+trpthrtyr_e,Tryptophanyl-Threonyl-Tyrosine
+trptyrgln_e,Tryptophanyl-Tyrosyl-Glutamine
+trptyrtyr_e,Tryptophanyl-Tyrosyl-Tyrosine
+trpvalasp_e,Tryptophanyl-Valyl-Aspartate
+tyrala_e,CHEBI:74879
+tyralaphe_e,Tyrosyl-Alaninyl-Phenylalanine
+tyrargglu_e,Tyrosyl-Arginyl-Glutamate
+tyrargser_e,Tyrosyl-Arginyl-Serine
+tyrasparg_e,Tyrosyl-Aspartyl-Arginine
+tyrcysgly_e,Tyrosyl-Cysteinyl-Glycine
+tyrcysthr_e,Tyrosyl-Cysteinyl-Threonine
+tyrglu_e,CHEBI:74883
+tyrleuarg_e,Tyrosyl-Leucyl-Arginine
+tyrphetyr_e,Tyrosyl-Phenylalanyl-Tyrosine
+tyrthr_e,HMDB29115
+tyrtrpphe_e,Tyrosyl-Tryptophanyl-Phenylalanine
+tyrtyr_e,CHEBI:60987
+tyrvalmet_e,Tyrosyl-Valyl-Methionine
+valarggly_e,Valyl-Arginyl-Glycine
+valhisasn_e,Valyl-Histidyl-Asparagine
+valleuphe_e,Valyl-Leucyl-Phenylalanine
+vallystyr_e,Valyl-Lysyl-Tyrosine
+valphearg_e,Valyl-Phenylalanyl-Arginine
+valprotrp_e,Valyl-Prolyl-Tryptophan
+valserarg_e,Valyl-Seryl-Arginine
+valtrpphe_e,Valyl-Tryptophanyl-Phenylalanine
+valtrpval_e,Valyl-Tryptophanyl-Valine
+valval_e,HMDB29140
+trpglyasp_e,Tryptophanyl-Glycyl-Aspartate
+alaargcys_c,Alanyl-Arginyl-Cysteine
+alaarggly_c,Alanyl-Arginyl-Glycine
+alaasnleu_c,Alanyl-Asparaginyl-Leucine
+alaglylys_c,Alanyl-Glycyl-Lysine
+alahisala_c,Alanyl-Histidyl-Alanine
+alalysthr_c,Alanyl-Lysine-Threonine
+argalaala_c,Arginyl-Alanyl-Alanine
+argalaphe_c,Arginyl-Alanine-Phenylalanine
+argalathr_c,Arginyl-Alanyl-Threonine
+argarg_c,HMDB28703
+argarglys_c,Arginyl-Arginyl-Lysine
+argargmet_c,Arginyl-Arginyl-Metheonine
+argcysgly_c,Arginyl-Cystinyl-Glycine
+argcysser_c,Arginyl-Cystinyl-Serine
+arggluglu_c,Arginyl-Glutamyl-Glutamate
+argglupro_c,Arginyl-Glutamyl-Proline
+argglygly_c,Arginyl-Glycyl-Glycine
+arghisthr_c,Arginyl-Histidyl-Threonine
+argleuphe_c,Arginyl-Leucyl-Phenylalanine
+arglysasp_c,Arginyl-Lysyl-Aspartate
+argphearg_c,Arginyl-Phenylalanine-Arginine
+argpromet_c,Arginyl-Prolyl-Methionine
+argprothr_c,Arginyl-Prolyl-Threonine
+argserser_c,Arginyl-Seryl-Serine
+argtyrval_c,Argtyrval
+argvalcys_c,Arginyl-Valyl-Cysteine
+argvaltrp_c,Arginyl-Valyl-Tryptophan
+asnasnarg_c,Asparaginyl-Asparaginyl-Arginine
+asncyscys_c,Asparaginyl-Cysteinyl-Cysteine
+asnmetpro_c,Asparaginyl-Methionyl-Proline
+asnpheasp_c,Asparaginyl-Phenylalanyl-Aspartate
+asnphecys_c,Asparaginyl-Phenylalanyl-Cysteine
+asntyrgly_c,Asparaginyl-Tyrosyl-Glycine
+asntyrphe_c,Asparaginyl-Tyrosyl-Phenylalanine
+asntyrthr_c,Asparaginyl-Tyrosyl-Threonine
+aspalaarg_c,Asparaginyl-Alanyl-Arginine
+aspasnglu_c,Aspartyl-Asparaginyl-Glutamate
+aspglu_c,HMDB28752
+aspglupro_c,Aspartyl-Glutamyl-Proline
+aspglutrp_c,Aspartyl-Glutamyl-Tryptophan
+asphiscys_c,Aspartyl-Histidyl-Cysteine
+asphispro_c,Aspartyl-Histidyl-Proline
+asplysglu_c,Aspartyl-Lysyl-Glutamate
+asplyshis_c,Aspartyl-Lysyl-Histidine
+aspmetasp_c,Aspartyl-Methionyl-Aspartate
+aspprolys_c,Aspartyl-Prolyl-Lysine
+aspvalasn_c,Aspartyl-Valyl-Asparagine
+cysasnmet_c,Cystyl-Asparaginyl-Methionine
+cysaspphe_c,Cystyl-Aspartyl-Phenylalanine
+cyscys_c,Cystyl-Cysteine
+cysglnmet_c,Cystyl-Glutaminyl-Methionine
+cysgluhis_c,Cystyl-Glutamyl-Histidine
+cysglutrp_c,Cystyl-Glutamyl-Tryptophan
+cysleuthr_c,Cystyl-Leucyl-Threonine
+cyssermet_c,Cystyl-Seryl-Methionine
+cystyrasn_c,Cystyl-Tyrosyl-Asparagine
+glnasngln_c,Glutaminyl-Asparaginyl-Glutamine
+glnhishis_c,Glutaminyl-Histidyl-Histidine
+glnhislys_c,Glutaminyl-Histidyl-Lysine
+glnlyslys_c,Glutaminyl-Lysyl-Lysine
+glnlystrp_c,Glutaminyl-Lysyl-Tryptophan
+glnproglu_c,Glutaminyl-Prolyl-Glutamate
+glntrpglu_c,Glutaminyl-Tryptophanyl-Glutamate
+glntyrleu_c,Glutaminyl-Tyrosyl-Leucine
+gluargleu_c,Glutaminyl-Arginyl-Leucine
+gluasnleu_c,Glutaminyl-Asparaginyl-Leucine
+gluglu_c,cpd01021
+gluilelys_c,Glutamyl-Isoleucyl-Lysine
+gluleu_c,HMDB28823
+glumet_c,HMDB28825
+glumethis_c,Glutamyl-Methioninyl-Histidine
+gluthr_c,HMDB28829
+gluthrlys_c,Glutamyl-Threonyl-Lysine
+glutrpala_c,Glutamyl-Tryptophanyl-Alanine
+glyhisasn_c,Glycyl-Histidyl-Asparagine
+glyhislys_c,CHEBI:75430
+glylyscys_c,Glycyl-Lysyl-Cysteine
+glylysphe_c,Glycyl-Lysyl-Phenylalanine
+glytyrlys_c,Glycyl-Tyrosyl-Lysine
+glyvalhis_c,Glycyl-Valyl-Histidine
+hisargcys_c,Histidyl-Arginyl-Cysteine
+hisargser_c,Histidyl-Arginyl-Serine
+hisasp_c,Histidyl-Aspartate
+hiscyscys_c,Histidyl-Cystyl-Cysteine
+hisglnala_c,Histidyl-Glutaminyl-Alanine
+hisglu_c,Histidyl-Glutamate
+hisglugln_c,Histidyl-Glutamyl-Glutamine
+hisglylys_c,Histidyl-Lysyl-Lysine
+hishislys_c,Histidyl-Histidyl-Lysine
+hislysala_c,Histidyl-Lysyl-Alanine
+hislysglu_c,Histidyl-Lysyl-Glutamate
+hislysile_c,Histidyl-Lysyl-Isoleucine
+hislysthr_c,Histidyl-Lysyl-Threonine
+hislysval_c,Histidyl-Lysyl-Valine
+hismet_c,Histidyl-Methionine
+hismetgln_c,Histidyl-Methionyl-Glutamine
+hisphearg_c,Histidyl-Phenylalanyl-Arginine
+hisprolys_c,Histidyl-Prolyl-Lysine
+histrphis_c,Histidyl-Tryptophanyl-Histidine
+ileargile_c,Isoleucyl-Arginyl-Isoleucine
+ileasnhis_c,Isoleucyl-Asparaginyl-Histidine
+ileasp_c,Isolecyl-Aspartate
+ileglnglu_c,Isolecyl-Glutaminyl-Glutamate
+ileglyarg_c,Isolecyl-Glycyl-Arginine
+ileprolys_c,Isolecyl-Prolyl-Lysine
+ileserarg_c,Isolecyl-Seryl-Arginine
+iletrptyr_c,Isolecyl-Tryptophanyl-Tyrosine
+leualaarg_c,Leucyl-Alanyl-Arginine
+leuasnasp_c,Leucyl-Asparaginyl-Aspartate
+leuasplys_c,Leucyl-Aspartyl-Lysine
+leuleutrp_c,Leucyl-Leucyl-Tryptophan
+leupro_c,CHEBI:356659
+leuproarg_c,Leucyl-Prolyl-Arginine
+leusertrp_c,Leucyl-Seryl-Tryptophan
+leutrp_c,HMDB28940
+leutrparg_c,Leucyl-Tryptophanyl-Arginine
+leutyrtyr_c,Leucyl-Tyrosyl-Tyrosine
+leuval_c,HMDB28942
+lysargleu_c,Lysyl-Arginyl-Leucine
+lyscyshis_c,Lysyl-Cysteinyl-Histidine
+lysglnphe_c,Lysyl-Glutaminyl-Phenylalanine
+lysgluglu_c,Lysyl-Glutamyl-Glutamate
+lyslyslys_c,Lysyl-Lysyl-Lysine
+lyspheile_c,Lysyl-Phenylalanyl-Isoleucine
+lystrparg_c,Lysyl-Tryptophanyl-Arginine
+lystyrile_c,Lysyl-Tyrosyl-Isoleucine
+lysvalphe_c,Lysyl-Valyl-Phenylalanine
+lysvaltrp_c,Lysyl-Valyl-Tryptophan
+metargleu_c,Methionyl-Arginyl-Leucine
+metasntyr_c,Methionyl-Asparaginyl-Tyrosine
+metglntyr_c,Methionyl-Glutaminyl-Tyrosine
+metglyarg_c,Methionyl-Glycyl-Arginine
+methislys_c,Methionyl-Histidyl-Lysine
+metmetile_c,Methionyl-Methionyl-Isoleucine
+metphearg_c,Methionyl-Phenylalanyl-Arginine
+mettrpphe_c,Methionyl-Tryptophanyl-Phenylalanine
+pheasnmet_c,Phenylalanyl-Asparaginyl-Methionine
+pheasp_c,HMDB28991
+pheglnphe_c,Phenylalanyl-Glutaminyl-Phenylalanine
+pheleu_c,CHEBI:91150
+pheleuasp_c,Phenylalanyl-Leucyl-Aspartate
+pheleuhis_c,Phenylalanyl-Leucyl-Histidine
+phelysala_c,Phenylalanyl-Lysyl-Alanine
+phelyspro_c,Phenylalanyl-Lysyl-Proline
+phephe_c,Phenylalanyl-Phenylalanine
+phepheasn_c,Phenylalanyl-Phenylalaninyl-Asparagine
+phephethr_c,Phenylalanyl-Phenylalaninyl-Threonine
+pheproarg_c,Phenylalanyl-Prolyl-Arginine
+phesertrp_c,Phenylalanyl-Seryl-Tryptophan
+phethrlys_c,Phenylalanyl-Threonyl-Lysine
+phetrpleu_c,Phenylalanyl-Tryptophanyl-Leucine
+phetyr_c,HMDB29007
+phetyrgln_c,Phenylalanyl-Tyrosinyl-Glutamine
+phetyrlys_c,Phenylalanyl-Tyrosinyl-Lysine
+proargasp_c,Prolyl-Arginyl-Aspartate
+proargcys_c,Prolyl-Arginyl-Cysteine
+proasncys_c,Prolyl-Asparaginyl-Cysteine
+procys_c,HMDB29014
+proglnpro_c,Prolyl-Glutaminyl-Proline
+proglulys_c,Prolyl-Glutamatsyl-Lysine
+prohis_c,HMDB29019
+prohistyr_c,Prolyl-Histidyl-Tyrosine
+proleuarg_c,Prolyl-Leucyl-Arginine
+prolyspro_c,Prolyl-Lysyl-Proline
+prophe_c,Prolyl-Phenylalanine
+proproarg_c,Prolyl-Prolyl-Arginine
+propropro_c,Prolyl-Prolyl-Proline
+protrplys_c,Prolyl-Tryptophanyl-Lysine
+protrpthr_c,Prolyl-Tryptophanyl-Threonine
+provalgln_c,Prolyl-Valyl-Glutamine
+serargala_c,Seryl-Arginyl-Alanine
+serargtrp_c,Seryl-Arginyl-Tryptophan
+sercysarg_c,Seryl-Cysteinyl-Arginine
+serglyglu_c,Seryl-Glycyl-Glutamate
+serlyshis_c,Seryl-Lysyl-Histidine
+serphelys_c,Seryl-Phenylalanyl-Lysine
+sertrphis_c,Seryl-Tryptophanyl-Histidine
+thrargtyr_c,Threonyl-Arginyl-Tyrosine
+thrasntyr_c,Threonyl-Asparaginyl-Tyrosine
+thrglnglu_c,Threonyl-Glutaminyl-Glutamate
+thrglntyr_c,Threonyl-Glutaminyl-Tyrosine
+thrhishis_c,Threonyl-Histidinyl-Histidine
+thrilearg_c,Threonyl-Isoleucyl-Arginine
+thrmetarg_c,Threonyl-Methionyl-Arginine
+thrphearg_c,Threonyl-Phenylalanyl-Arginine
+thrserarg_c,Threonyl-Seryl-Arginine
+thrthrarg_c,Threonyl-Threonyl-Arginine
+thrtyrmet_c,Threonyl-Tyrosyl-Methionine
+trpalapro_c,Tryptophanyl-Alanyl-Proline
+trpargala_c,Tryptophanyl-Arginyl-Alanine
+trpaspasp_c,Tryptophanyl-Aspartyl-Aspartate
+trpglngln_c,Tryptophanyl-Glutaminyl-Glutamine
+trpglugly_c,Tryptophanyl-Glutamyl-Glycine
+trpgluleu_c,Tryptophanyl-Glutamyl-Leucine
+trpglupro_c,Tryptophanyl-Glutamyl-Proline
+trpglutyr_c,Tryptophanyl-Glutamyl-Tyrosine
+trpglyleu_c,Tryptophanyl-Glycyl-Leucine
+trpglyphe_c,Tryptophanyl-Glycyl-Phenylalanine
+trpglyval_c,Tryptophanyl-Glycyl-Valine
+trphismet_c,Tryptophanyl-Histidyl-Methionine
+trpilelys_c,Tryptophanyl-Isoleucyl-Lysine
+trpiletrp_c,Tryptophanyl-Isoleucyl-Tryptophan
+trpleuval_c,Tryptophanyl-Leucyl-Valine
+trplys_c,Tryptophanyl-Lysine
+trpmetarg_c,Tryptophanyl-Methionyl-Arginine
+trpmetval_c,Tryptophanyl-Methionyl-Valine
+trpphe_c,Tryptophanyl-Phenylalanine
+trpprogly_c,Tryptophanyl-Prolyl-Glycine
+trpproleu_c,Tryptophanyl-Prolyl-Leucine
+trpproval_c,Tryptophanyl-Prolyl-Valine
+trpsertyr_c,Tryptophanyl-Seryl-Tyrosine
+trpthrglu_c,Tryptophanyl-Threonyl-Glutamate
+trpthrile_c,Tryptophanyl-Threonyl-Isoleucine
+trpthrtyr_c,Tryptophanyl-Threonyl-Tyrosine
+trptyrgln_c,Tryptophanyl-Tyrosyl-Glutamine
+trptyrtyr_c,Tryptophanyl-Tyrosyl-Tyrosine
+trpvalasp_c,Tryptophanyl-Valyl-Aspartate
+tyrala_c,CHEBI:74879
+tyralaphe_c,Tyrosyl-Alaninyl-Phenylalanine
+tyrargglu_c,Tyrosyl-Arginyl-Glutamate
+tyrargser_c,Tyrosyl-Arginyl-Serine
+tyrasparg_c,Tyrosyl-Aspartyl-Arginine
+tyrcysgly_c,Tyrosyl-Cysteinyl-Glycine
+tyrcysthr_c,Tyrosyl-Cysteinyl-Threonine
+tyrglu_c,CHEBI:74883
+tyrleuarg_c,Tyrosyl-Leucyl-Arginine
+tyrphetyr_c,Tyrosyl-Phenylalanyl-Tyrosine
+tyrthr_c,HMDB29115
+tyrtrpphe_c,Tyrosyl-Tryptophanyl-Phenylalanine
+tyrtyr_c,CHEBI:60987
+tyrvalmet_c,Tyrosyl-Valyl-Methionine
+valarggly_c,Valyl-Arginyl-Glycine
+valhisasn_c,Valyl-Histidyl-Asparagine
+valleuphe_c,Valyl-Leucyl-Phenylalanine
+vallystyr_c,Valyl-Lysyl-Tyrosine
+valphearg_c,Valyl-Phenylalanyl-Arginine
+valprotrp_c,Valyl-Prolyl-Tryptophan
+valserarg_c,Valyl-Seryl-Arginine
+valtrpphe_c,Valyl-Tryptophanyl-Phenylalanine
+valtrpval_c,Valyl-Tryptophanyl-Valine
+valval_c,HMDB29140
+trpglyasp_c,Tryptophanyl-Glycyl-Aspartate
+glyleu_c,cpd01459
+homoval_e,cpd03312
+xolest183_hs_c,"1-Gamma-Linolenoyl-Cholesterol, Cholesterol-Ester (18:3, Delta 6, 9, 12)"
+xolest182_hs_c,"1-Linoleoyl-Cholesterol, Cholesterol-Ester (18:2, Delta 9, 12)"
+xolest205_hs_c,"1-Timnodnoyl-Cholesterol, Cholesterol-Ester (20:5, Delta 5,8,11,14,17)"
+xolest226_hs_c,"Cholesteryl Docosahexanoate, Cholesterol-Ester (22:6, Delta 4,7,10,13,16,19)"
+sphmyln_hs_e,cpd00431
+hxa_e,cpd01113
+Lhcystin_c,cpd01251
+Lhcystin_e,cpd01251
+pglyc_hs_m,cpd11652
+pgp_hs_m,CHEBI:14805
+acnam_e,cpd00232
+dhmtp_c,cpd11255
+etha_e,cpd00162
+ppp9_c,cpd01476
+acgal_e,cpd11809
+core4_e,cpd02992
+galam_e,cpd03813
+galam_c,cpd03813
+mqn10_c,menaquinone-10
+mqn10_e,menaquinone-10
+mqn11_c,menaquinone-11
+mqn11_e,menaquinone-11
+mqn7_c,cpd11606
+mqn7_e,cpd11606
+mqn9_c,CHEBI:44147
+mqn9_e,CHEBI:44147
+lpam_e,cpd00213
+lpam_c,cpd00213
+CE2934_e,CHEBI:68455
+mqn8_c,cpd15500
+dhcholestanate_e,HMDB00359
+thcholstoic_e,C04722
+xol7ah3_e,cpd03227
+xol7aone_e,cpd03238
+xoldiolone_e,cpd03239
+7klitchol_e,CHEBI:78605
+2obut_e,cpd00094
+glutar_e,cpd00379
+glcn_e,cpd00222
+grdp_c,cpd00283
+glyleu_e,cpd01459
+methf_c,cpd00347
+ppbng_c,cpd00689
+hmbil_c,cpd00755
+4ppan_c,cpd02201
+phom_c,cpd00809
+HC01434_c,cpd03187
+HC01668_c,cpd03560
+gua_e,cpd00207
+fprica_c,cpd02884
+glcr_e,cpd00609
+hxan_e,cpd00226
+xyl_D_e,cpd00154
+gal1p_c,C03384
+im4ac_c,C02835
+4izp_c,cpd02311
+pydxn_e,cpd00263
+pydx_e,cpd00215
+pydam_e,cpd00419
+4hbz_e,cpd00136
+34dhpha_e,C01161
+etoh_e,cpd00363
+acald_e,cpd00071
+mqn8_e,cpd15500
+phpyr_e,C00166
+tym_e,cpd00374
+2hyoxplac_e,C05852
+lanost_e,cpd01188
+3mox4hoxm_e,cpd03314
+glx_e,cpd00040
+CE4970_c,CHEBI:240943
+CE4970_e,CHEBI:240943
+CE2026_c,3-methylcrotonoylglycine
+CE2026_e,3-methylcrotonoylglycine
+CE4968_c,CHEBI:133611
+CE4968_e,CHEBI:133611
+actyr_m,N-Acetyl-Tyrosine
+actyr_c,N-Acetyl-Tyrosine
+actyr_e,N-Acetyl-Tyrosine
+sucacetat_c,CHEBI:87999
+sucaceto_c,CHEBI:45625
+sucaceto_e,CHEBI:45625
+vanilpyr_c,cpd23098
+vanillac_c,Vanil-Lactate
+CE2176_m,HMDB01434
+nacvanala_m,CHEBI:88403
+nacvanala_c,CHEBI:88403
+nacvanala_e,CHEBI:88403
+vanillac_e,Vanil-Lactate
+2h3mv_c,CHEBI:133082
+2h3mv_e,CHEBI:133082
+2hiv_c,2-Hydroxy-Isovalerate
+2hiv_e,2-Hydroxy-Isovalerate
+2m3hbu_m,2-Methyl-3-Hydroxy-Butyrate
+2m3hbu_c,2-Methyl-3-Hydroxy-Butyrate
+2m3hbu_e,2-Methyl-3-Hydroxy-Butyrate
+2m3ovcoa_m,2-Methyl-3-Oxo-Valeryl Coenzyme A
+2m3ovac_m,2-Methyl-3-Oxo-Valerate
+2m3ovac_c,2-Methyl-3-Oxo-Valerate
+2m3hvac_c,2-Methyl-3-Hydroxy-Valerate
+2m3hvac_e,2-Methyl-3-Hydroxy-Valerate
+3h3mglt_c,cpd02358
+3h3mglt_e,cpd02358
+3mglutac_m,3-Methyl-Glutaconate
+3mglutac_c,3-Methyl-Glutaconate
+3mglutac_e,3-Methyl-Glutaconate
+3mglutr_c,3-Methyl-Glutarate
+3mglutr_e,3-Methyl-Glutarate
+ppiogly_m,Propionyl-Glycine
+ppiogly_c,Propionyl-Glycine
+ppiogly_e,Propionyl-Glycine
+mvlac_c,Mevalonate-Lactone
+mvlac_e,Mevalonate-Lactone
+tiggly_m,CHEBI:73018
+tiggly_c,CHEBI:73018
+tiggly_e,CHEBI:73018
+td2glutrcoa_m,Trans-Delta-2-Glutaryl Coenzyme A
+3hglutcoa_m,3-Hydroxy-Glutaryl Coenzyme A
+3ohglutac_m,CHEBI:39980
+3ohglutac_c,CHEBI:39980
+3ohglutac_e,CHEBI:39980
+glutacoa_m,Glutaconyl Coenzyme A
+glutcon_m,cpd01492
+glutcon_c,cpd01492
+glutcon_e,cpd01492
+3hadicoa_x,3-Hydroxy-Adipoyl Coenzyme A
+3hadpac_x,CHEBI:89205
+3hadpac_c,CHEBI:89205
+3hadpac_e,CHEBI:89205
+3ohsebcoa_x,3-Hydroxy-Sebacoyl Coenzyme A
+3ohsebac_x,CHEBI:132934
+3ohsebac_c,CHEBI:132934
+3ohsebac_e,CHEBI:132934
+3ohsubcoa_x,3-Hydoxy-Suberyl Coenzyme A
+3ohsubac_x,3-Hydoxy-Suberic Acid
+3ohsubac_c,3-Hydoxy-Suberic Acid
+3ohsubac_e,3-Hydoxy-Suberic Acid
+5ohhexa_c,CHEBI:131434
+5ohhexa_e,CHEBI:131434
+7ohocata_c,HMDB00486
+7ohocata_e,HMDB00486
+ethmalcoa_c,cpd18009
+ethmalac_c,CHEBI:132938
+ethmalac_e,CHEBI:132938
+hexgly_c,Hexanoyl-Glycine
+hexgly_e,Hexanoyl-Glycine
+methsuccoa_c,Methyl-Succinyl Coenzyme A
+methsucc_c,Methyl-Succinate
+methsucc_e,Methyl-Succinate
+subgly_c,Suberyl-Glycine
+subgly_e,Suberyl-Glycine
+4ohbut_m,cpd00728
+4ohbut_c,cpd00728
+4ohbut_e,cpd00728
+peste_hs_c,1-Stearoylglycerophosphoethanolamine
+2hydog_c,2-Hydroxy-Glutarate
+2hydog_e,2-Hydroxy-Glutarate
+glutar_c,cpd00379
+thexdd_m,CHEBI:86147
+thexdd_c,CHEBI:86147
+thexdd_e,CHEBI:86147
+hexdtr_m,CHEBI:22340
+hexdtr_c,CHEBI:22340
+hexdtr_e,CHEBI:22340
+hpdececoa_m,Trans-Delta-2-Heptadecanoyl Coenzyme A
+hpdece_m,Trans-Delta-2-Heptadecanoic Acid
+hpdece_c,Trans-Delta-2-Heptadecanoic Acid
+hpdece_e,Trans-Delta-2-Heptadecanoic Acid
+eic21114tr_c,"Trans,Cis,Cis-2,11,14-Eicosatrienoic Acid"
+eic21114tr_e,"Trans,Cis,Cis-2,11,14-Eicosatrienoic Acid"
+5eipenc_m,"5,8,11,14,17-Eicosapentenoic Acid"
+5eipenc_c,"5,8,11,14,17-Eicosapentenoic Acid"
+5eipenc_e,"5,8,11,14,17-Eicosapentenoic Acid"
+T4hcinnm_e,cpd00604
+agm_c,cpd00152
+agm_e,cpd00152
+andrstndn_e,cpd00237
+eandrstrn_c,cpd03059
+eandrstrn_e,cpd03059
+ahandrostan_c,cpd02677
+ahandrostan_e,cpd02677
+andrstandn_c,cpd00511
+andrstandn_e,cpd00511
+CE2209_e,cpd02403
+C05301_e,cpd03146
+C05299_e,cpd03144
+C05302_e,cpd03147
+CE5072_e,cpd09545
+11docrtsl_e,C05488
+11docrtstrn_e,cpd02047
+prgnlone_e,cpd01342
+CE2211_e,cpd09544
+17ahprgstrn_e,cpd00866
+17ahprgnlone_e,cpd03058
+C03681_e,cpd02312
+prgnlones_e,cpd18027
+CE1352_e,CHEBI:133742
+mma_e,cpd00187
+C05769_e,cpd03417
+mhista_e,C05127
+CE2006_e,cpd22829
+n8aspmd_e,cpd00758
+CE4890_e,CHEBI:88540
+C09642_e,C09642
+ppp9_e,cpd01476
+mlthf_e,cpd00125
+trypta_e,cpd00318
+selmeth_e,cpd03163
+CE7090_e,cpd19447
+CE7085_e,CHEBI:72801
+CE7096_e,CHEBI:90813
+CE4877_e,15-deoxy-prostaglandin J2
+CE1447_c,cpd03553
+CE1447_e,cpd03553
+C05770_e,C05770
+13dampp_e,cpd00726
+hdd2crn_e,CHEBI:86031
+N1aspmd_e,cpd00470
+CE1918_e,cpd23049
+34dhoxmand_e,cpd03310
+CE6205_e,cpd23195
+1a25dhvitd3_e,cpd01156
+CE4969_c,CHEBI:133610
+CE4969_e,CHEBI:133610
+CE1310_c,cpd04181
+CE1310_e,cpd04181
+4hbz_c,cpd00136
+sucsal_c,cpd00199
+sucsal_e,cpd00199
+CE7081_c,CHEBI:90819
+CE7081_e,CHEBI:90819
+egme_c,cpd09199
+egme_e,cpd09199
+12harachd_c,CHEBI:19138
+12harachd_e,CHEBI:19138
+18harachd_c,CHEBI:90790
+18harachd_e,CHEBI:90790
+sql_c,cpd00559
+sql_e,cpd00559
+orn_D_c,cpd00404
+orn_D_e,cpd00404
+5g2oxpt_c,cpd02364
+5g2oxpt_e,cpd02364
+dhea_e,cpd00904
+estrone_e,cpd00362
+C05298_e,cpd03143
+HC02020_c,cpd08114
+HC02020_e,cpd08114
+xol24oh_c,cpd09461
+xol24oh_e,cpd09461
+xol27oh_e,cpd03781
+xol25oh_c,cpd11199
+xol25oh_e,cpd11199
+dsmsterol_e,cpd01243
+chsterols_e,cpd18026
+3ityr_L_e,cpd01654
+35diotyr_e,cpd00779
+13_cis_retn_e,cpd00577
+CE1617_e,cpd11177
+HC00460_e,cpd00479
+fna5moxam_e,cpd03353
+CE5643_e,cpd17155
+CE1401_e,CHEBI:60315
+glucys_e,C00669
+melatn_e,cpd01124
+6hoxmelatn_e,cpd03354
+C10164_e,cpd07053
+C05767_e,cpd03415
+ppbng_e,cpd00689
+12ppd_R_e,cpd00453
+ametam_e,cpd00837
+xylu_L_e,cpd00259
+CE0737_e,cpd20696
+sphings_e,cpd00267
+im4ac_e,C02835
+aact_e,cpd01298
+sphgn_e,cpd00623
+C13856_e,cpd09673
+prist_e,cpd27807
+CE2049_e,cpd10526
+CE2047_e,cpd10525
+fdp_e,cpd00290
+coke_e,cpd01014
+coke_c,cpd01014
+5a2opntn_e,cpd00815
+5a2opntn_c,cpd00815
+arg_D_c,cpd00586
+arg_D_e,cpd00586
+dopa4sf_c,cpd09523
+dopa4glcur_c,CHEBI:88776
+dopa3glcur_c,Dopamine-3-O-Glucuronide
+34dhpe_c,CHEBI:68889
+dopa4sf_e,cpd09523
+dopa4glcur_e,CHEBI:88776
+dopa3glcur_e,Dopamine-3-O-Glucuronide
+CE5026_e,HMDB62425
+5cysgly34dhphe_e,5-S-Cysteinylglycine Dopa
+CE1261_e,cpd17921
+6hddopaqn_c,6-Hydroxydopamine-Quinone
+5cysdopa_c,cpd23417
+23dh1i56dio_c,"2,3-Dihydro-1H-Indole-5,6-Dione"
+4glu56dihdind_c,"4-S-Glutathionyl-5,6-Dihydroxyindoline"
+ind56qn_c,cpd03309
+4glu56dihdind_e,"4-S-Glutathionyl-5,6-Dihydroxyindoline"
+5cysdopa_e,cpd23417
+CE5025_e,5-S-glutathionyl-dopamine
+CE2172_e,CHEBI:110006
+CE5629_e,CHEBI:193796
+dhcrm_hs_r,cpd08908
+sphings_g,cpd00267
+sphgn_g,cpd00623
+dhcrm_hs_g,cpd08908
+phcrm_hs_g,cpd08927
+phsphings_g,cpd08926
+phcrm_hs_r,cpd08927
+phsphings_r,cpd08926
+galgluside_hs_e,Galactosyl glucosyl ceramide
+gluside_hs_e,cpd00878
+gm2_hs_l,C04884
+gm1_hs_l,cpd12640
+ga2_hs_l,cpd03656
+ga1_hs_l,cpd03657
+gd2_hs_l,cpd03655
+gd1b_hs_l,cpd03661
+phcrm_hs_c,cpd08927
+gd3_hs_e,cpd03654
+gm3_hs_e,cpd12599
+ga1_hs_e,cpd03657
+gd3_hs_l,cpd03654
+thcrm_hs_l,cpd02885
+gm1_hs_e,cpd12640
+gm2_hs_e,C04884
+gm3_hs_l,cpd12599
+gm1_hs_c,cpd12640
+gd1a_hs_c,cpd02999
+gd1b_hs_c,cpd03661
+gt1b_hs_c,cpd03660
+ga1_hs_c,cpd03657
+ga2_hs_c,cpd03656
+gm2_hs_c,C04884
+gm1b_hs_e,cpd21591
+gd1a_hs_e,cpd02999
+gd1b_hs_e,cpd03661
+gt1b_hs_e,cpd03660
+gd2_hs_e,cpd03655
+gm1_hs_n,cpd12640
+gd1a_hs_n,cpd02999
+dag_hs_g,cpd11423
+pchol_hs_n,cpd11624
+sphmyln_hs_n,cpd00431
+phsphings_c,cpd08926
+phsph1p_c,Phytosphingosine-1-Phosphate
+sphings_n,cpd00267
+sphs1p_n,cpd03651
+sphgn_n,cpd00623
+sph1p_n,cpd00824
+cholp_n,C00588
+cmpacna_e,cpd00112
+gda1_hs_n,Gda1 Hs
+hhxdcal_c,cpd15197
+34dhpe_e,CHEBI:68889
+gd3_hs_m,cpd03654
+15HPET_x,cpd03555
+M00503_e,cpd01297
+M01820_e,cpd00049
+M00003_e,CHEBI:75094
+M00008_e,cpd16340
+M00010_e,cpd16337
+M00017_e,13Z-eicosenoic acid
+M00019_e,CHEBI:82617
+M00021_e,cpd16347
+M00115_e,HMDB62242
+M00117_e,CHEBI:53206
+M00260_e,"10Z,13Z,16Z,19Z-Docosatetraenoic Acid"
+M00265_e,"10Z,13Z,16Z-Docosatriynoic Acid"
+M00315_e,"12Z,15Z,18Z,21Z-Tetracosatetraenoic Acid"
+M00341_e,CHEBI:1038735
+M01197_e,CHEBI:35465
+M01207_e,CHEBI:78706
+M01235_e,CHEBI:32419
+M01238_e,cpd16350
+M01582_e,CHEBI:32428
+M02053_e,CHEBI:39248
+M02457_e,CHEBI:1306412
+M02613_e,cpd16349
+M02745_e,HMDB00499
+M03045_e,cpd24918
+M03051_e,cpd15640
+M03153_e,CHEBI:77221
+C01601_e,cpd01126
+M02108_e,cpd15608
+M03117_e,cpd15643
+M03134_e,cpd00597
+M03134_c,cpd00597
+M02694_c,cpd00660
+M02694_m,cpd00660
+M02108_c,cpd15608
+M02107_c,CHEBI:37283
+M02107_m,CHEBI:37283
+M02616_c,cpd01333
+M02616_m,cpd01333
+M03117_c,cpd15643
+M03116_c,CHEBI:77547
+M03116_m,CHEBI:77547
+M03051_c,cpd15640
+M03050_c,CHEBI:84061
+M00129_c,9E-Tetradecenoyl Coenzyme A
+M00117_c,CHEBI:53206
+M02745_c,HMDB00499
+M01141_c,5Z-Tetradecenoyl Coenzyme A
+M01197_c,CHEBI:35465
+M01191_c,7Z-Hexadecenoyl Coenzyme A
+M00003_c,CHEBI:75094
+M00004_c,10Z-Heptadecenoyl Coenzyme A
+M01238_c,cpd16350
+M01237_c,9Z-Heptadecenoyl Coenzyme A
+M00019_c,CHEBI:82617
+M00020_c,13Z-Octadecenoyl Coenzyme A
+M00115_c,HMDB62242
+M00116_c,7Z-Octadecenoyl Coenzyme A
+M02613_c,cpd16349
+M02612_c,Nonadecanoyl Coenzyme A
+M00017_c,13Z-eicosenoic acid
+M00018_c,13Z-Eicosenoyl Coenzyme A
+M01235_c,CHEBI:32419
+M01236_c,9Z-Eicosenoyl Coenzyme A
+M01207_c,CHEBI:78706
+M00123_c,"8Z,11Z-Eicosadienoyl Coenzyme A"
+M02457_c,CHEBI:1306412
+M00101_c,"5Z,8Z,11Z-Eicosatrienoyl Coenzyme A"
+M02053_c,CHEBI:39248
+M02052_c,Heneicosanoyl Coenzyme A
+M01582_c,CHEBI:32428
+M00006_c,11Z-Docosenoyl Coenzyme A
+M03045_c,cpd24918
+M03047_c,Tricosanoyl Coenzyme A
+M03153_c,CHEBI:77221
+M02112_c,17Z-Hexacosenoyl Coenzyme A
+M00010_c,cpd16337
+M00012_c,cpd14899
+M00341_c,CHEBI:1038735
+M00343_c,"13Z,16Z,19Z-Docosatrienoyl Coenzyme A"
+M00260_c,"10Z,13Z,16Z,19Z-Docosatetraenoic Acid"
+M00315_c,"12Z,15Z,18Z,21Z-Tetracosatetraenoic Acid"
+M00008_c,cpd16340
+M00021_c,cpd16347
+M00023_c,cpd16448
+M00265_c,"10Z,13Z,16Z-Docosatriynoic Acid"
+clpn_hs_m,cpd12801
+M02686_c,cpd11829
+M02758_c,cpd12514
+sphmyln_hs_r,cpd00431
+galgluside_hs_r,Galactosyl glucosyl ceramide
+galgbside_hs_c,cpd21579
+M02197_c,cpd02997
+gm1b_hs_c,cpd21591
+gm3_hs_c,cpd12599
+gd2_hs_c,cpd03655
+acglcgalgluside_hs_c,cpd02942
+galacglcgalgluside_hs_c,cpd02989
+galfucgalacglcgalgluside_hs_c,cpd12833
+acgalfucgalacglcgalgluside_hs_c,cpd21533
+acngal14acglcgalgluside_hs_c,cpd03004
+acglcgal14acglcgalgluside_hs_c,cpd03006
+galacglcgal14acglcgalgluside_hs_c,cpd21554
+acglcgalacglcgal14acglcgalgluside_hs_c,cpd21563
+5HPET_m,C05356
+CE6246_c,"5,12-DiHETE"
+arachd_n,cpd00188
+12HPET_r,cpd03554
+gthox_r,cpd00111
+HC02217_r,cpd03545
+HC02180_r,cpd03552
+HC01118_c,cpd02169
+Ssq23epx_c,cpd00776
+M00939_c,C01943
+M00937_c,cpd24501
+44mzym_c,cpd03038
+4mzym_int1_c,cpd14544
+4mzym_int2_c,cpd14552
+HC02110_c,cpd03035
+zymst_c,cpd03221
+chlstol_c,cpd03222
+M00940_c,cpd25356
+M00938_c,cpd25357
+M00942_c,cpd25358
+M00964_c,cpd25363
+M00960_c,cpd25364
+M01068_c,cpd25366
+cholcoar_c,cpd11262
+cholcoas_m,cpd17481
+cholcoaone_m,C05467
+HC01459_m,cpd03233
+M00978_c,cpd17474
+M00976_c,"4-Cholesten-7'',12'',24-Triol-3-One"
+M01081_c,CHEBI:48698
+M01077_c,CHEBI:63834
+M01080_c,CHEBI:48700
+M01077_m,CHEBI:63834
+M01080_m,CHEBI:48700
+M01076_m,CHEBI:63835
+M01079_m,CHEBI:48731
+M00746_m,CHEBI:48735
+M00753_m,CHEBI:48734
+M02977_m,CHEBI:63820
+M00742_m,"3alpha,7alpha,24(S)-trihydroxy-5beta-cholestanoate"
+M02977_c,CHEBI:63820
+M00742_c,"3alpha,7alpha,24(S)-trihydroxy-5beta-cholestanoate"
+M00615_c,25(R)Tetrahca Coenzyme A
+M00743_c,"3,7,24Thca Coenzyme A"
+M00615_x,25(R)Tetrahca Coenzyme A
+M00743_x,"3,7,24Thca Coenzyme A"
+M00979_c,cpd17478
+M00977_c,CHEBI:48833
+M01082_c,CHEBI:48834
+M01084_c,CHEBI:48778
+M01989_c,cpd03245
+M02155_c,cpd11197
+M00606_m,cpd03276
+M00579_m,cpd03275
+M00406_c,cpd03267
+M01075_c,cpd21485
+M01075_r,cpd21485
+M02760_c,cpd26604
+M02761_c,cpd26603
+M00603_c,cpd03271
+M00285_c,cpd03272
+M00429_m,cpd00827
+hestratriol_l,cpd09908
+3ohxccoa_c,cpd15207
+M00783_c,3-Hydroxyhexacosanoyl Coenzyme A
+M00049_c,(2E)-Hexacosenoyl Coenzyme A
+M00887_c,3-Oxononadecanoyl Coenzyme A
+M00790_c,3-Hydroxynonadecanoyl Coenzyme A
+M00054_c,(2E)-Nonadecenoyl Coenzyme A
+M00873_c,3-Oxoheneicosanoyl Coenzyme A
+M00778_c,3-Hydroxyheneicosanoyl Coenzyme A
+M00044_c,(2E)-Heneicosenoyl Coenzyme A
+M00907_c,3-Oxotricosanoyl Coenzyme A
+M00067_c,(2E)-Tricosenoyl Coenzyme A
+M00879_c,3-Oxo-Hexacosenoyl Coenzyme A
+M00715_c,3(S)-Hydroxy-Hexacosenoyl Coenzyme A
+M03016_c,"Trans,Cis-2,17-Hexacosadienoyl Coenzyme A"
+M00843_c,3-Oxo-13-Cis-Eicosenoyl Coenzyme A
+M00702_c,3(S)-Hydroxy-13-Cis-Eicosenoyl Coenzyme A
+M03014_c,"Trans,Cis-2,13-Eicosadienoyl Coenzyme A"
+M00852_c,3-Oxo-9-Cis-Eicosenoyl Coenzyme A
+M00707_c,3(S)-Hydroxy-9-Cis-Eicosenoyl Coenzyme A
+M03018_c,"Trans,Cis-2,9-Eicosadienoyl Coenzyme A"
+M00839_c,3-Oxo-11Cis-Docosenoyl Coenzyme A
+M00699_c,3(S)-Hydroxy-11Cis-Docosenoyl Coenzyme A
+M03011_c,"Trans,Cis-2,11-Docosadienoyl Coenzyme A"
+CE4791_c,3(S)-Hydroxy-Dihomo-Gama-Linolenoyl Coenzyme A
+M03008_c,"Trans,Cis,Cis-2,13,16-Docasatrienoyl Coenzyme A"
+M03005_c,"Trans,Cis,Cis,Cis-2,11,14,17-Eicosatetraenoyl Coenzyme A"
+M00862_c,"3-Oxo-Docosa-13,16,19-All-Cis-Trienoyl Coenzyme A"
+M00712_c,"3(S)-Hydroxy-Docosa-13,16,19-All-Cis-Trienoyl Coenzyme A"
+M03006_c,"Trans,Cis,Cis,Cis-2,13,16,19-Docosatetraenoyl Coenzyme A"
+M03050_m,CHEBI:84061
+M00129_m,9E-Tetradecenoyl Coenzyme A
+M02976_c,Tetradecenoylcarnitine(9)
+M02976_m,Tetradecenoylcarnitine(9)
+M01141_m,5Z-Tetradecenoyl Coenzyme A
+M01191_m,7Z-Hexadecenoyl Coenzyme A
+M02102_c,Heptadecenoylcarnitine(7)
+M02102_m,Heptadecenoylcarnitine(7)
+M00004_m,10Z-Heptadecenoyl Coenzyme A
+M02103_c,Heptadecenoylcarnitine(8)
+M02103_m,Heptadecenoylcarnitine(8)
+M01237_m,9Z-Heptadecenoyl Coenzyme A
+M00020_m,13Z-Octadecenoyl Coenzyme A
+vacccrn_c,Octadecenoylcarnitine(7)
+vacccrn_m,Octadecenoylcarnitine(7)
+M02638_c,Octadecenoylcarnitine(11)
+M02638_m,Octadecenoylcarnitine(11)
+M00116_m,7Z-Octadecenoyl Coenzyme A
+M02611_c,Nonadecanoylcarnitine
+M02611_m,Nonadecanoylcarnitine
+M02612_m,Nonadecanoyl Coenzyme A
+M01776_c,Eicosenoylcarnitine(7)
+M01776_m,Eicosenoylcarnitine(7)
+M00018_m,13Z-Eicosenoyl Coenzyme A
+M01777_c,Eicosenoylcarnitine(9)
+M01777_m,Eicosenoylcarnitine(9)
+CE5151_m,11Z-Eicosenoyl Coenzyme A
+M01775_c,Eicosenoylcarnitine(11)
+M01775_m,Eicosenoylcarnitine(11)
+M01236_m,9Z-Eicosenoyl Coenzyme A
+M00122_c,"8Z,11Z-Eicosadienoylcarnitine"
+M00122_m,"8Z,11Z-Eicosadienoylcarnitine"
+M00123_m,"8Z,11Z-Eicosadienoyl Coenzyme A"
+M00100_c,"5Z,8Z,11Z-Eicosatrienoylcarnitine"
+M00100_m,"5Z,8Z,11Z-Eicosatrienoylcarnitine"
+M00101_m,"5Z,8Z,11Z-Eicosatrienoyl Coenzyme A"
+M02051_c,Heneicosanoylcarnitine
+M02051_m,Heneicosanoylcarnitine
+M02052_m,Heneicosanoyl Coenzyme A
+M01724_c,CHEBI:73105
+M01724_m,CHEBI:73105
+M01727_c,Docosenoylcarnitine
+M01727_m,Docosenoylcarnitine
+CE5155_m,cpd16345
+M01726_c,Docosenoylcarnitine(11)
+M01726_m,Docosenoylcarnitine(11)
+M00006_m,11Z-Docosenoyl Coenzyme A
+M00011_c,"11Z,14Z,17Z-Eicosatrienoylcarnitine"
+M00011_m,"11Z,14Z,17Z-Eicosatrienoylcarnitine"
+M00012_m,cpd14899
+M00342_c,"13Z,16Z,19Z-Docosatrienoylcarnitine"
+M00342_m,"13Z,16Z,19Z-Docosatrienoylcarnitine"
+M00343_m,"13Z,16Z,19Z-Docosatrienoyl Coenzyme A"
+M00261_c,"10Z,13Z,16Z,19Z-Docosatetraenoylcarnitine"
+M00261_m,"10Z,13Z,16Z,19Z-Docosatetraenoylcarnitine"
+CE4854_m,"10Z,13Z,16Z,19Z-Docosatetraenoyl Coenzyme A"
+M01770_c,"11Z,14Z-Eicosadienoylcarnitine"
+M01770_m,"11Z,14Z-Eicosadienoylcarnitine"
+CE4843_m,cpd14900
+M00022_c,"13Z,16Z-Docosadienoylcarnitine"
+M00022_m,"13Z,16Z-Docosadienoylcarnitine"
+M00023_m,cpd16448
+M00263_c,"10Z,13Z,16Z-Docosatrienoylcarnitine"
+M00263_m,"10Z,13Z,16Z-Docosatrienoylcarnitine"
+CE4847_m,"10Z,13Z,16Z-Docosatrienoyl Coenzyme A"
+ddcacoa_r,cpd01260
+M03050_r,CHEBI:84061
+tdcoa_r,cpd01695
+M00129_r,9E-Tetradecenoyl Coenzyme A
+M01141_r,5Z-Tetradecenoyl Coenzyme A
+ptdcacoa_r,HMDB60165
+M01191_r,7Z-Hexadecenoyl Coenzyme A
+hpdcacoa_r,cpd11611
+M00004_r,10Z-Heptadecenoyl Coenzyme A
+M01237_r,9Z-Heptadecenoyl Coenzyme A
+stcrn_r,CHEBI:73074
+odecrn_r,HMDB05065
+M00020_r,13Z-Octadecenoyl Coenzyme A
+lneldccoa_r,Lneldccoa
+M02612_r,Nonadecanoyl Coenzyme A
+arachcoa_r,cpd01393
+M01236_r,9Z-Eicosenoyl Coenzyme A
+M00018_r,13Z-Eicosenoyl Coenzyme A
+M00123_r,"8Z,11Z-Eicosadienoyl Coenzyme A"
+M00101_r,"5Z,8Z,11Z-Eicosatrienoyl Coenzyme A"
+M02052_r,Heneicosanoyl Coenzyme A
+M01724_r,CHEBI:73105
+docoscoa_r,cpd16343
+M00006_r,11Z-Docosenoyl Coenzyme A
+strdnccrn_r,HMDB06463
+tmndnccrn_r,Tmndnccrn
+c226coa_r,cpd14890
+M00012_r,cpd14899
+M00343_r,"13Z,16Z,19Z-Docosatrienoyl Coenzyme A"
+lnlncgcrn_r,HMDB06318
+dlnlcgcrn_r,Dlnlcgcrn
+dcsptn1coa_r,cpd14894
+M00023_r,cpd16448
+M03047_r,Tricosanoyl Coenzyme A
+ttccoa_r,cpd15297
+hexccoa_r,Hexacosanoyl CoA n C260CoA
+M02112_r,17Z-Hexacosenoyl Coenzyme A
+tetpent3coa_r,cpd14888
+tettet6coa_r,C16171
+ddca_r,cpd01741
+M03051_r,cpd15640
+ttdca_r,cpd03847
+M02745_r,HMDB00499
+ttdcea_r,9E-Tetradecenoic Acid (N-C14:1)
+M00117_r,CHEBI:53206
+ptdca_r,cpd16351
+M01197_r,CHEBI:35465
+hpdca_r,cpd24916
+M00003_r,CHEBI:75094
+M01238_r,cpd16350
+elaid_r,cpd01179
+M00019_r,CHEBI:82617
+vacc_r,cpd05279
+lneldc_r,Lneldc
+M02613_r,cpd16349
+arach_r,cpd03848
+CE2510_r,C16526
+M00017_r,13Z-eicosenoic acid
+M01235_r,CHEBI:32419
+M01207_r,CHEBI:78706
+M02457_r,CHEBI:1306412
+M02053_r,CHEBI:39248
+doco13ac_r,cpd05231
+M01582_r,CHEBI:32428
+M03045_r,cpd24918
+lgnc_r,cpd05235
+nrvnc_r,cpd05238
+hexc_r,cpd15240
+M03153_r,CHEBI:77221
+eicostet_r,HMDB02177
+clpnd_r,C16513
+tetpent3_r,CHEBI:77201
+crvnc_r,C06429
+M00010_r,cpd16337
+M00341_r,CHEBI:1038735
+adrn_r,cpd16342
+tettet6_r,CHEBI:77227
+dcsptn1_r,CHEBI:65136
+M00008_r,cpd16340
+M00021_r,cpd16347
+M03047_x,Tricosanoyl Coenzyme A
+CE4855_x,"12Z,15Z,18Z,21Z-Tetracosatetraenoyl Coenzyme A"
+M02112_x,17Z-Hexacosenoyl Coenzyme A
+M00049_x,(2E)-Hexacosenoyl Coenzyme A
+M00783_x,3-Hydroxyhexacosanoyl Coenzyme A
+CE2245_x,(2E)-Tetracosenoyl Coenzyme A
+CE2249_x,3-Hydroxytetracosanoyl Coenzyme A
+CE2253_x,3-Oxotetracosanoyl Coenzyme A
+CE2242_x,(2E)-Docosenoyl Coenzyme A
+CE2246_x,3-Hydroxydocosanoyl Coenzyme A
+CE2250_x,3-Oxodocosanoyl Coenzyme A
+CE2243_x,(2E)-Eicosenoyl Coenzyme A
+CE2247_x,3-Hydroxyeicosanoyl Coenzyme A
+CE2251_x,3-Oxoeicosanoyl Coenzyme A
+od2coa_x,cpd14937
+CE2248_x,3-Hydroxyoctadecanoyl Coenzyme A
+HC01415_x,cpd03130
+HC01405_x,cpd03120
+HC01406_x,cpd03121
+HC01407_x,cpd03122
+HC01408_x,cpd03123
+CE2242_m,(2E)-Docosenoyl Coenzyme A
+CE2246_m,3-Hydroxydocosanoyl Coenzyme A
+CE2250_m,3-Oxodocosanoyl Coenzyme A
+CE2243_m,(2E)-Eicosenoyl Coenzyme A
+CE2247_m,3-Hydroxyeicosanoyl Coenzyme A
+CE2251_m,3-Oxoeicosanoyl Coenzyme A
+CE2248_m,3-Hydroxyoctadecanoyl Coenzyme A
+3ohodcoa_m,cpd14935
+M00044_m,(2E)-Heneicosenoyl Coenzyme A
+M00778_m,3-Hydroxyheneicosanoyl Coenzyme A
+M00873_m,3-Oxoheneicosanoyl Coenzyme A
+M00054_m,(2E)-Nonadecenoyl Coenzyme A
+M00790_m,3-Hydroxynonadecanoyl Coenzyme A
+M00887_m,3-Oxononadecanoyl Coenzyme A
+M00046_m,(2E)-Heptadecenoyl Coenzyme A
+M00780_m,3-Hydroxyheptadecanoyl Coenzyme A
+M00875_m,3-Oxoheptadecanoyl Coenzyme A
+M00061_m,(2E)-Pentadecenoyl Coenzyme A
+M00795_m,3-Hydroxypentadecanoyl Coenzyme A
+M00897_m,3-Oxopentadecanoyl Coenzyme A
+M00069_m,(2E)-Tridecenoyl Coenzyme A
+M00804_m,3-Hydroxytridecanoyl Coenzyme A
+M00909_m,3-Oxotridecanoyl Coenzyme A
+M00071_m,(2E)-Undecenoyl Coenzyme A
+M00806_m,3-Hydroxyundecanoyl Coenzyme A
+M00911_m,3-Oxoundecanoyl Coenzyme A
+M00056_m,(2E)-Nonenoyl Coenzyme A
+M00792_m,3-Hydroxynonanoyl Coenzyme A
+M00889_m,3-Oxononanoyl Coenzyme A
+M00048_m,(2E)-Heptenoyl Coenzyme A
+M00782_m,3-Hydroxyheptanoyl Coenzyme A
+M00877_m,3-Oxoheptanoyl Coenzyme A
+M00063_m,(2E)-Pentenoyl Coenzyme A
+M00797_m,3-Hydroxypentanoyl Coenzyme A
+M00899_m,3-Oxopentanoyl Coenzyme A
+CE5154_m,"Trans,Cis-2,13-Docosadienoyl Coenzyme A"
+CE5153_m,3(S)-Hydroxy-13Cis-Docosenoyl Coenzyme A
+CE5152_m,3-Oxo-13Cis-Docosenoyl Coenzyme A
+CE5150_m,"Trans,Cis-2,11-Eicosadienoyl Coenzyme A"
+CE5148_m,3(S)-Hydroxy-11-Cis-Eicosenoyl Coenzyme A
+CE5144_m,3-Oxo-11-Cis-Eicosenoyl Coenzyme A
+M03019_m,"Trans,Cis-Hexadeca-2,7-Dienoyl Coenzyme A"
+M00172_m,(S)-3-Hydroxy-7-Hexadecenoyl Coenzyme A
+M00849_m,3-Oxo-7-Hexadecenoyl Coenzyme A
+M03022_m,"Trans,Cis-Myristo-2,5-Dienoyl Coenzyme A"
+M01573_m,Cis-(3S)-Hydroxytetradec-5-Enoyl Coenzyme A
+M00885_m,3-Oxomyrist-5-Enoyl Coenzyme A
+M03014_m,"Trans,Cis-2,13-Eicosadienoyl Coenzyme A"
+M00702_m,3(S)-Hydroxy-13-Cis-Eicosenoyl Coenzyme A
+M00843_m,3-Oxo-13-Cis-Eicosenoyl Coenzyme A
+M03024_m,"Trans,Cis-Octadeca-2,11-Dienoyl Coenzyme A"
+M00170_m,(S)-3-Hydroxy-11-Cis-Octadecenoyl Coenzyme A
+M00841_m,3-Oxo-11-Cis-Octadecenoyl Coenzyme A
+M03016_x,"Trans,Cis-2,17-Hexacosadienoyl Coenzyme A"
+M00715_x,3(S)-Hydroxy-Hexacosenoyl Coenzyme A
+M00879_x,3-Oxo-Hexacosenoyl Coenzyme A
+CE5158_x,"Trans,Cis-2,15-Tetracosadienoyl Coenzyme A"
+CE5157_x,3(S)-Hydroxy-Cis-15-Tetracosaenoyl Coenzyme A
+CE5156_x,3-Oxo-Cis-15-Tetracosaenoyl Coenzyme A
+CE5155_x,cpd16345
+CE5154_x,"Trans,Cis-2,13-Docosadienoyl Coenzyme A"
+CE5153_x,3(S)-Hydroxy-13Cis-Docosenoyl Coenzyme A
+CE5152_x,3-Oxo-13Cis-Docosenoyl Coenzyme A
+CE5151_x,11Z-Eicosenoyl Coenzyme A
+CE5150_x,"Trans,Cis-2,11-Eicosadienoyl Coenzyme A"
+CE5148_x,3(S)-Hydroxy-11-Cis-Eicosenoyl Coenzyme A
+CE5144_x,3-Oxo-11-Cis-Eicosenoyl Coenzyme A
+HC10856_x,"Trans,Cis-Octadeca-2,9-Dienoyl Coenzyme A"
+HC10857_x,(S)-3-Hydroxyoleyleoyl Coenzyme A
+HC10858_x,3-Oxooleoyl Coenzyme A
+M01191_x,7Z-Hexadecenoyl Coenzyme A
+M03019_x,"Trans,Cis-Hexadeca-2,7-Dienoyl Coenzyme A"
+M00172_x,(S)-3-Hydroxy-7-Hexadecenoyl Coenzyme A
+M00849_x,3-Oxo-7-Hexadecenoyl Coenzyme A
+M01141_x,5Z-Tetradecenoyl Coenzyme A
+M03022_x,"Trans,Cis-Myristo-2,5-Dienoyl Coenzyme A"
+M01573_x,Cis-(3S)-Hydroxytetradec-5-Enoyl Coenzyme A
+M00885_x,3-Oxomyrist-5-Enoyl Coenzyme A
+CE5114_m,"Trans-2-Cis,Cis,Cis-8,11,14-Eicosatetraenoyl Coenzyme A"
+CE4791_m,3(S)-Hydroxy-Dihomo-Gama-Linolenoyl Coenzyme A
+CE4793_m,3-Oxo-Dihomo-Gama-Linolenoyl Coenzyme A
+CE2437_m,"2E,6Z,9Z,12Z-Octadecatetraenoyl Coenzyme A"
+CE2438_m,"3(S)-Hydroxy-6Z,9Z,12Z-Octadecatrienoyl Coenzyme A"
+CE2439_m,"3-Oxo-6Z,9Z,12Z-Octadecatrienoyl Coenzyme A"
+CE2440_m,"4Z,7Z,10Z-Hexadecatrienoyl Coenzyme A"
+CE2441_m,"2E,4Z,7Z,10Z-Hexadecatetraenoyl Coenzyme A"
+ac_x,cpd00029
+M01454_r,CHEBI:84329
+M01456_r,HMDB06734
+M01458_r,HMDB05193
+M01461_r,HMDB06737
+M01462_r,HMDB10372
+M01465_r,HMDB06728
+M01466_r,CHEBI:74102
+M01468_r,CHEBI:84969
+M01475_r,CHEBI:73910
+M01487_r,HMDB10367
+M01490_r,CHEBI:84346
+M01491_r,CHEBI:84352
+M01492_r,HMDB06740
+M01495_r,HMDB60059
+M01501_r,CHEBI:84304
+M01502_r,HMDB06738
+M01506_r,HMDB60057
+amp_n,C00020
+HC01609_c,cpd03414
+nadh_e,cpd00004
+ocdca_r,cpd01080
+dhlam_c,cpd00449
+pail5p_hs_g,cpd13385
+coucoa_c,cpd00192
+4hbzcoa_c,cpd01892
+M00658_m,cpd25884
+M01165_m,cpd25886
+M00770_m,cpd25888
+peplys_c,cpd12043
+M00213_c,cpd12736
+Ndmelys_c,cpd12737
+Ntmelys_c,cpd12738
+Ser_Gly_Ala_X_Gly_c,cpd12044
+doldp_L_c,cpd11713
+Ser_Gly_Ala_X_Gly_g,cpd12044
+M00673_c,cpd01647
+M01389_c,cpd00863
+ditp_e,cpd00977
+HC01361_c,cpd02961
+M01966_c,cpd00499
+itacon_c,cpd00380
+itacon_e,cpd00380
+adpman_e,cpd03700
+rbl_D_e,cpd00258
+M01966_e,cpd00499
+M02155_e,cpd11197
+M01989_e,cpd03245
+M02837_e,cpd01691
+M02035_c,cpd19240
+M02035_e,cpd19240
+M02467_c,cpd04411
+M02467_e,cpd04411
+hretn_e,cpd16475
+kdn_e,HMDB00425
+dolichol_L_e,cpd11662
+M03167_c,C03366
+M03168_m,cpd03564
+M02155_r,cpd11197
+csa_r,cpd00199
+csa_c,cpd00199
+csa_e,cpd00199
+gly_r,cpd00033
+paps_r,C00053
+pap_r,C00054
+1a25dhvitd2_c,CHEBI:86320
+1a25dhvitd2_e,CHEBI:86320
+h_i,cpd00067

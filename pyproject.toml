@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stoika"
+version = "0.1.0a2"
+description = "STRATA: separate metabolic model, optimization problem and solver layers for FBA and TFA."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11,<3.12"
+authors = [
+    { name = "Denis Joly" },
+    { name = "Vassily Hatzimanikatis" },
+]
+keywords = ["metabolism", "flux balance analysis", "thermodynamics-based flux analysis", "genome-scale models"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=2.2.5,<3",
+    "pandas>=2.2.3,<3",
+    "pint",
+    "psutil>=7,<8",
+    "pydantic>=2,<3",
+    "scipy>=1.15.3,<2",
+]
+
+[project.optional-dependencies]
+all = ["cobra>=0.29.1,<0.30", "component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7", "gurobipy>=9.5,<13", "h5py>=3,<4", "lxml", "matplotlib>=3.7.2,<4", "optlang>=1.8,<2", "pillow"]
+cplex = ["cplex~=22.1.2.0"]
+equilibrator = ["component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7"]
+gurobi = ["gurobipy>=9.5,<13"]
+mat = ["h5py>=3,<4"]
+plot = ["lxml", "matplotlib>=3.7.2,<4", "pillow"]
+sbml = ["cobra>=0.29.1,<0.30", "optlang>=1.8,<2"]
+scripts = ["cobra>=0.29.1,<0.30", "gurobipy>=9.5,<13", "lxml", "matplotlib>=3.7.2,<4", "optlang>=1.8,<2", "pillow", "pytfa>=0.9.4"]
+test = ["cobra>=0.29.1,<0.30", "component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7", "h5py>=3,<4", "networkx>=3.5", "pytest>=8.3.5,<9"]
+
+[project.urls]
+Repository = "https://github.com/EPFL-LCSB/stoika"
+
+[project.scripts]
+stoika-annotate-model = "stoika.cli.annotate_model:cli_main"
+stoika-build-thermodb-from-equilibrator = "stoika.cli.build_thermodb_from_equilibrator:cli_main"
+stoika-convert-thermodb = "stoika.cli.convert_thermodb:cli_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["stoika", "stoika.*"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+python_files = "test_*.py"
+filterwarnings = ["ignore::DeprecationWarning"]
+markers = ["slow: marks tests as slow (deselect with '-m \"not slow\"')"]

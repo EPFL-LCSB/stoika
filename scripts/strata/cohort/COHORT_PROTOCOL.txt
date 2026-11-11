@@ -1,0 +1,57 @@
+STRATA v10: fresh paired comparison of retained and combined framework strategies
+
+Freeze before any new solver construction. Preserve every historical source and result.
+
+Models and questions: exactly the original query-budget campaign's100 source-qualified
+AGORA2 models, three conditions and identity-selected30 objective slots. Budgets1,3,10,30
+include growth first; subsequent selected secretion objectives impose90%of that member's
+accepted growth optimum minus the previously declared1e-7 allowance. Preserve unavailable,
+nonpositive-growth skips, zero optima, capacity-limited optima and exact-state memoization.
+No reaction is added to force a phenotype. Combined models are mathematical unions with
+only one member active by bounds; they are not ecological communities.
+
+Arms: STRATA retained per member, STRATA one combined model, COBRApy retained per member,
+COBRApy one combined model. All four arms run in each new block and budget. No old trial is
+inserted into the new comparison. Native-file controls are not rerun in this campaign.
+
+Schedule: three paired blocks, four independently launched budget jobs per arm,48full jobs.
+Four-member smoke jobs cover the same16arm/budget cells in one separately labeled block.
+Member order is seeded and identical across arms/budgets within a block. Three distinct
+condition permutations are fixed prospectively. Budget order is seeded per block. Arm
+order rotates across budget positions and blocks, balancing all four arm positions within
+each block across the four budgets; each particular budget remains only partially balanced
+across three blocks. Technical repeats are not biological replicates.
+
+Execution: exactly one worker at a time, all supported native Gurobi settings read back,
+Threads=1 and the unchanged frozen solver profile. Common scientific inputs, numerical
+worker source and every production Python source hash are verified before each worker.
+Set numerical-library thread limits to1 in each child environment. No new backend claim.
+An explicit root review gate must bind the frozen protocol hash before native execution.
+
+Timing: primary first use is a single enclosing worker subprocess launch-to-exit timer,
+including imports, frozen-input verification, setup, native construction, condition and
+objective changes, optimization, full flux checks, witness gzip serialization/close,
+cleanup and final JSON writing. Internal component timers retain their existing boundaries.
+Do not relabel grouped construction/reading/formulation timers as separate elementary
+operations. Later-condition measurements are subsets of first use, not additional times.
+Memory is each fresh worker's execution-local /proc VmHWM; no additive memory decomposition.
+
+Checking: reuse the immutable query-budget worker with explicit new runtime configuration.
+Store a complete source-reaction-order flux witness for every executed accepted solution;
+exact-state memoized answers reference an earlier witness. Independently replay every saved
+witness against source mass balances/bounds, objective and growth floor. Compare complete
+status/reason/scalar grids across ALL FOUR arms, across budget prefixes and across blocks.
+In particular STRATA-combined must not be skipped as in the older three-comparator analyzer.
+
+Stop on failed input/native/profile/solution or parity checks. Keep failed outputs and logs.
+No automatic retries or outcome filtering. Resume only missing jobs after a recorded
+technical interruption, preserving incomplete-attempt artifacts and previously completed
+jobs; nonzero worker failures require review and are not silently rerun. Do not alter the
+frozen policy or source code to continue a partially completed campaign.
+
+Output: all48jobs and all endpoint counts retained, actual min/median/max of three blocks.
+Figures show software with neutral labels/markers/hatching; color encodes measured workflow
+operations only. Use q3from this SAME campaign for first-use/later-condition component
+and memory panels. Historical screen/confirmation results remain separate evidence.
+No comparative human-effort, unique biological capability, new biological validation,
+numerical robustness score, significance, or guaranteed performance claim is established.

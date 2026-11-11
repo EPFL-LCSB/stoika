@@ -1,0 +1,1949 @@
+{
+  "schema_version": 1,
+  "campaign": "cohort_scale_v1",
+  "created_utc": "2026-09-30T14:55:08.578856+00:00",
+  "state": "selection_frozen_before_new_model_solves",
+  "numerical_optimizations_performed": 0,
+  "source_collection": "historical AGORA2 2.01 MAT archives",
+  "baseline_registry": "configs/strata/cohort_original_v1/cohort_registry.json",
+  "baseline_registry_sha256": "365d35e665d7b9cb15f1d4a817a5b880125b60df7995fd0382127716a5925c76",
+  "catalogue_inputs": [
+    {
+      "path": "data/strata/cohort_original_v1/archive_metadata/A_C/entries.json",
+      "sha256": "40c481f4f74ed370996d0ec2e9470258d60db335ee1f66553796f42a67d32e14"
+    },
+    {
+      "path": "data/strata/cohort_original_v1/archive_metadata/D_F/entries.json",
+      "sha256": "fd1b0a37ab2d721c3a26d32ad955c9e8f9648eccb66368eae8e4a0ee85c15d23"
+    },
+    {
+      "path": "data/strata/cohort_original_v1/archive_metadata/G_P/entries.json",
+      "sha256": "19db0d424013e789849177284ae3acf060c9c8cb05522877cd73df27b192d48b"
+    },
+    {
+      "path": "data/strata/cohort_original_v1/archive_metadata/R_Y/entries.json",
+      "sha256": "aa18b784609f1cf9e7a94dcd0d69838f19f6f15c47be2c59c61cc5f1062532e0"
+    }
+  ],
+  "catalogue_models": 7302,
+  "selection_algorithm": "Keep original25. Add25 deterministic SHA256-ranked archive names by round-robin over original filename-prefix groups. Add50 first-ranked members of50 distinct remaining filename-prefix groups. No outcome or timing filtering; retain acquisition failures without replacement.",
+  "selection_seed": "STRATA-scale-2026-09-30:",
+  "prefix_caveat": "Filename prefix is a selection stratum, not verified taxonomy or a measured structural-similarity guarantee. Actual stoichiometric overlap is measured after acquisition.",
+  "subsets": {
+    "baseline25": [
+      "Abiotrophia_defectiva_ATCC_49176",
+      "Acidaminococcus_fermentans_DSM_20731",
+      "Akkermansia_muciniphila_ATCC_BAA_835",
+      "Alistipes_finegoldii_DSM_17242",
+      "Anaerostipes_caccae_DSM_14662",
+      "Bacteroides_acidifaciens_1e8A",
+      "Bifidobacterium_adolescentis_ATCC_15703",
+      "Blautia_coccoides_YL58",
+      "Clostridium_acetobutylicum_ATCC_824",
+      "Collinsella_aerofaciens_ATCC_25986",
+      "Coprococcus_catus_ERR2221258",
+      "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578",
+      "Eggerthella_lenta_1160AFAA",
+      "Enterococcus_asini_ATCC_700915",
+      "Escherichia_albertii_EC06_170",
+      "Eubacterium_biforme_DSM_3989",
+      "Faecalibacterium_cf_ERR1022328",
+      "Fusobacterium_gonidiaformans_3_1_5R",
+      "Lactobacillus_acidipiscis_ACA_DC_1533",
+      "Methanobrevibacter_ruminantium_M1",
+      "Parabacteroides_chinchillae_DSM_29073",
+      "Prevotella_albensis_DSM_11370",
+      "Roseburia_faecis_ERR1022321",
+      "Ruminococcus_albus_7",
+      "Veillonella_atypica_ACS_049_V_Sch6"
+    ],
+    "related50": [
+      "Abiotrophia_defectiva_ATCC_49176",
+      "Acidaminococcus_fermentans_DSM_20731",
+      "Akkermansia_muciniphila_ATCC_BAA_835",
+      "Alistipes_finegoldii_DSM_17242",
+      "Anaerostipes_caccae_DSM_14662",
+      "Bacteroides_acidifaciens_1e8A",
+      "Bifidobacterium_adolescentis_ATCC_15703",
+      "Blautia_coccoides_YL58",
+      "Clostridium_acetobutylicum_ATCC_824",
+      "Collinsella_aerofaciens_ATCC_25986",
+      "Coprococcus_catus_ERR2221258",
+      "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578",
+      "Eggerthella_lenta_1160AFAA",
+      "Enterococcus_asini_ATCC_700915",
+      "Escherichia_albertii_EC06_170",
+      "Eubacterium_biforme_DSM_3989",
+      "Faecalibacterium_cf_ERR1022328",
+      "Fusobacterium_gonidiaformans_3_1_5R",
+      "Lactobacillus_acidipiscis_ACA_DC_1533",
+      "Methanobrevibacter_ruminantium_M1",
+      "Parabacteroides_chinchillae_DSM_29073",
+      "Prevotella_albensis_DSM_11370",
+      "Roseburia_faecis_ERR1022321",
+      "Ruminococcus_albus_7",
+      "Veillonella_atypica_ACS_049_V_Sch6",
+      "Parabacteroides_distasonis_ATCC_8503",
+      "Blautia_nov_ERR2230099",
+      "Acidaminococcus_intestini_RyC_MR95",
+      "Fusobacterium_necrophorum_subsp_funduliforme_ATCC_51357",
+      "Desulfovibrio_sp_3_1_syn3",
+      "Coprococcus_nov_ERR1203948",
+      "Akkermansia_sp_KLE1798",
+      "Eggerthella_sinensis_DSM_16107",
+      "Faecalibacterium_prausnitzii_ERR1022279",
+      "Eubacterium_yurii_subsp_margaretiae_ATCC_43715",
+      "Ruminococcus_flavefaciens_ATCC_19208",
+      "Veillonella_atypica_KON",
+      "Collinsella_massiliensis_An5",
+      "Alistipes_ihumii_AP11",
+      "Anaerostipes_hadrus_ERR1022288",
+      "Clostridium_clostridioforme_90A1",
+      "Escherichia_coli_P0302308_4",
+      "Bacteroides_uniformis_ERR2230141",
+      "Methanobrevibacter_smithii_ATCC_35061",
+      "Roseburia_intestinalis_XB6B4",
+      "Lactobacillus_ruminis_ERR2221165",
+      "Bifidobacterium_adolescentis_ERR1022366",
+      "Prevotella_melaninogenica_ATCC_25845",
+      "Enterococcus_faecium_VAN_219",
+      "Parabacteroides_goldsteinii_DSM_19448_WAL_12034"
+    ],
+    "broad50": [
+      "Abiotrophia_defectiva_ATCC_49176",
+      "Acidaminococcus_fermentans_DSM_20731",
+      "Akkermansia_muciniphila_ATCC_BAA_835",
+      "Alistipes_finegoldii_DSM_17242",
+      "Anaerostipes_caccae_DSM_14662",
+      "Bacteroides_acidifaciens_1e8A",
+      "Bifidobacterium_adolescentis_ATCC_15703",
+      "Blautia_coccoides_YL58",
+      "Clostridium_acetobutylicum_ATCC_824",
+      "Collinsella_aerofaciens_ATCC_25986",
+      "Coprococcus_catus_ERR2221258",
+      "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578",
+      "Eggerthella_lenta_1160AFAA",
+      "Enterococcus_asini_ATCC_700915",
+      "Escherichia_albertii_EC06_170",
+      "Eubacterium_biforme_DSM_3989",
+      "Faecalibacterium_cf_ERR1022328",
+      "Fusobacterium_gonidiaformans_3_1_5R",
+      "Lactobacillus_acidipiscis_ACA_DC_1533",
+      "Methanobrevibacter_ruminantium_M1",
+      "Parabacteroides_chinchillae_DSM_29073",
+      "Prevotella_albensis_DSM_11370",
+      "Roseburia_faecis_ERR1022321",
+      "Ruminococcus_albus_7",
+      "Veillonella_atypica_ACS_049_V_Sch6",
+      "Muricomes_intestini_DSM_29489",
+      "Nocardioides_massiliensis_GD13",
+      "Xanthomonas_massiliensis_CSUR_P2129",
+      "Alkalibaculum_bacchi_DSM_22112_Ga0244545_101",
+      "Fusicatenibacter_saccharivorans_ERR1022307",
+      "Proteus_vulgaris_FDAARGOS_366",
+      "Moraxella_bovoculi_22581",
+      "Arcanobacterium_haemolyticum_DSM_20595",
+      "Gracilibacillus_timonensis_CSUR_P2481",
+      "Pantoea_agglomerans_299R",
+      "Anaerotignum_lactatifermentans_DSM_14214",
+      "Intestinibacter_bartlettii_ERR1022395",
+      "Acetobacterium_wieringae_DSM_1911",
+      "Acaricomes_phytoseiuli_DSM_14247",
+      "Desmospora_sp_8437",
+      "Ureibacillus_thermosphaericus_str_Thermo_BF",
+      "Alloprevotella_tannerae_ATCC_51259",
+      "Cellulosilyticum_lentocellum_DSM_5427",
+      "Propionibacterium_granulosum_DSM_20700",
+      "Faecalitalea_cylindroides_ATCC_27803",
+      "Gottschalkia_acidurici_9a",
+      "Filifactor_alocis_ATCC_35896",
+      "Meiothermus_silvanus_DSM_9946",
+      "Proteiniphilum_acetatigenes_DSM_18083",
+      "Spiroplasma_culicicola_AES_1"
+    ],
+    "full100": [
+      "Abiotrophia_defectiva_ATCC_49176",
+      "Acidaminococcus_fermentans_DSM_20731",
+      "Akkermansia_muciniphila_ATCC_BAA_835",
+      "Alistipes_finegoldii_DSM_17242",
+      "Anaerostipes_caccae_DSM_14662",
+      "Bacteroides_acidifaciens_1e8A",
+      "Bifidobacterium_adolescentis_ATCC_15703",
+      "Blautia_coccoides_YL58",
+      "Clostridium_acetobutylicum_ATCC_824",
+      "Collinsella_aerofaciens_ATCC_25986",
+      "Coprococcus_catus_ERR2221258",
+      "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578",
+      "Eggerthella_lenta_1160AFAA",
+      "Enterococcus_asini_ATCC_700915",
+      "Escherichia_albertii_EC06_170",
+      "Eubacterium_biforme_DSM_3989",
+      "Faecalibacterium_cf_ERR1022328",
+      "Fusobacterium_gonidiaformans_3_1_5R",
+      "Lactobacillus_acidipiscis_ACA_DC_1533",
+      "Methanobrevibacter_ruminantium_M1",
+      "Parabacteroides_chinchillae_DSM_29073",
+      "Prevotella_albensis_DSM_11370",
+      "Roseburia_faecis_ERR1022321",
+      "Ruminococcus_albus_7",
+      "Veillonella_atypica_ACS_049_V_Sch6",
+      "Parabacteroides_distasonis_ATCC_8503",
+      "Blautia_nov_ERR2230099",
+      "Acidaminococcus_intestini_RyC_MR95",
+      "Fusobacterium_necrophorum_subsp_funduliforme_ATCC_51357",
+      "Desulfovibrio_sp_3_1_syn3",
+      "Coprococcus_nov_ERR1203948",
+      "Akkermansia_sp_KLE1798",
+      "Eggerthella_sinensis_DSM_16107",
+      "Faecalibacterium_prausnitzii_ERR1022279",
+      "Eubacterium_yurii_subsp_margaretiae_ATCC_43715",
+      "Ruminococcus_flavefaciens_ATCC_19208",
+      "Veillonella_atypica_KON",
+      "Collinsella_massiliensis_An5",
+      "Alistipes_ihumii_AP11",
+      "Anaerostipes_hadrus_ERR1022288",
+      "Clostridium_clostridioforme_90A1",
+      "Escherichia_coli_P0302308_4",
+      "Bacteroides_uniformis_ERR2230141",
+      "Methanobrevibacter_smithii_ATCC_35061",
+      "Roseburia_intestinalis_XB6B4",
+      "Lactobacillus_ruminis_ERR2221165",
+      "Bifidobacterium_adolescentis_ERR1022366",
+      "Prevotella_melaninogenica_ATCC_25845",
+      "Enterococcus_faecium_VAN_219",
+      "Parabacteroides_goldsteinii_DSM_19448_WAL_12034",
+      "Muricomes_intestini_DSM_29489",
+      "Nocardioides_massiliensis_GD13",
+      "Xanthomonas_massiliensis_CSUR_P2129",
+      "Alkalibaculum_bacchi_DSM_22112_Ga0244545_101",
+      "Fusicatenibacter_saccharivorans_ERR1022307",
+      "Proteus_vulgaris_FDAARGOS_366",
+      "Moraxella_bovoculi_22581",
+      "Arcanobacterium_haemolyticum_DSM_20595",
+      "Gracilibacillus_timonensis_CSUR_P2481",
+      "Pantoea_agglomerans_299R",
+      "Anaerotignum_lactatifermentans_DSM_14214",
+      "Intestinibacter_bartlettii_ERR1022395",
+      "Acetobacterium_wieringae_DSM_1911",
+      "Acaricomes_phytoseiuli_DSM_14247",
+      "Desmospora_sp_8437",
+      "Ureibacillus_thermosphaericus_str_Thermo_BF",
+      "Alloprevotella_tannerae_ATCC_51259",
+      "Cellulosilyticum_lentocellum_DSM_5427",
+      "Propionibacterium_granulosum_DSM_20700",
+      "Faecalitalea_cylindroides_ATCC_27803",
+      "Gottschalkia_acidurici_9a",
+      "Filifactor_alocis_ATCC_35896",
+      "Meiothermus_silvanus_DSM_9946",
+      "Proteiniphilum_acetatigenes_DSM_18083",
+      "Spiroplasma_culicicola_AES_1",
+      "Aggregatibacter_segnis_ATCC_33393",
+      "Amazonia_massiliensis_MS4",
+      "Paraburkholderia_sediminicola_LMG_24238",
+      "Afipia_birgiae_34632",
+      "Laribacter_hongkongensis_HLHK9",
+      "Pseudoxanthomonas_mexicana_CCH9_G4",
+      "Massilibacterium_senegalense_DSM_100455",
+      "Nesterenkonia_massiliensis_NP1",
+      "Campylobacter_coli_1909",
+      "Acaryochloris_marina_MBIC11017",
+      "Reyranella_soli_NBRC_108950",
+      "Veillonellaceae_nov_ERR2221308",
+      "Erysipelotrichaceae_nov_ERR2221230",
+      "Granulicatella_elegans_ATCC_700633",
+      "Capnocytophaga_granulosa_ATCC_51502",
+      "Ruminococcaceae_nov_ERR1022311",
+      "Lachnospira_multipara_D15d",
+      "Flavobacterium_cheniae_DSM_22462",
+      "Fenollaria_timonensis_GD5",
+      "Paenisporosarcina_sp_HGH0030",
+      "Bittarella_massiliensis_GD6",
+      "Rikenellaceae_nov_ERR2221110",
+      "Enterobacter_cloacae_ERR2221194",
+      "Rikenella_microfusus_DSM_15922",
+      "Scardovia_wiggsiae_F0424"
+    ]
+  },
+  "new_model_ids": [
+    "Parabacteroides_distasonis_ATCC_8503",
+    "Blautia_nov_ERR2230099",
+    "Acidaminococcus_intestini_RyC_MR95",
+    "Fusobacterium_necrophorum_subsp_funduliforme_ATCC_51357",
+    "Desulfovibrio_sp_3_1_syn3",
+    "Coprococcus_nov_ERR1203948",
+    "Akkermansia_sp_KLE1798",
+    "Eggerthella_sinensis_DSM_16107",
+    "Faecalibacterium_prausnitzii_ERR1022279",
+    "Eubacterium_yurii_subsp_margaretiae_ATCC_43715",
+    "Ruminococcus_flavefaciens_ATCC_19208",
+    "Veillonella_atypica_KON",
+    "Collinsella_massiliensis_An5",
+    "Alistipes_ihumii_AP11",
+    "Anaerostipes_hadrus_ERR1022288",
+    "Clostridium_clostridioforme_90A1",
+    "Escherichia_coli_P0302308_4",
+    "Bacteroides_uniformis_ERR2230141",
+    "Methanobrevibacter_smithii_ATCC_35061",
+    "Roseburia_intestinalis_XB6B4",
+    "Lactobacillus_ruminis_ERR2221165",
+    "Bifidobacterium_adolescentis_ERR1022366",
+    "Prevotella_melaninogenica_ATCC_25845",
+    "Enterococcus_faecium_VAN_219",
+    "Parabacteroides_goldsteinii_DSM_19448_WAL_12034",
+    "Muricomes_intestini_DSM_29489",
+    "Nocardioides_massiliensis_GD13",
+    "Xanthomonas_massiliensis_CSUR_P2129",
+    "Alkalibaculum_bacchi_DSM_22112_Ga0244545_101",
+    "Fusicatenibacter_saccharivorans_ERR1022307",
+    "Proteus_vulgaris_FDAARGOS_366",
+    "Moraxella_bovoculi_22581",
+    "Arcanobacterium_haemolyticum_DSM_20595",
+    "Gracilibacillus_timonensis_CSUR_P2481",
+    "Pantoea_agglomerans_299R",
+    "Anaerotignum_lactatifermentans_DSM_14214",
+    "Intestinibacter_bartlettii_ERR1022395",
+    "Acetobacterium_wieringae_DSM_1911",
+    "Acaricomes_phytoseiuli_DSM_14247",
+    "Desmospora_sp_8437",
+    "Ureibacillus_thermosphaericus_str_Thermo_BF",
+    "Alloprevotella_tannerae_ATCC_51259",
+    "Cellulosilyticum_lentocellum_DSM_5427",
+    "Propionibacterium_granulosum_DSM_20700",
+    "Faecalitalea_cylindroides_ATCC_27803",
+    "Gottschalkia_acidurici_9a",
+    "Filifactor_alocis_ATCC_35896",
+    "Meiothermus_silvanus_DSM_9946",
+    "Proteiniphilum_acetatigenes_DSM_18083",
+    "Spiroplasma_culicicola_AES_1",
+    "Aggregatibacter_segnis_ATCC_33393",
+    "Amazonia_massiliensis_MS4",
+    "Paraburkholderia_sediminicola_LMG_24238",
+    "Afipia_birgiae_34632",
+    "Laribacter_hongkongensis_HLHK9",
+    "Pseudoxanthomonas_mexicana_CCH9_G4",
+    "Massilibacterium_senegalense_DSM_100455",
+    "Nesterenkonia_massiliensis_NP1",
+    "Campylobacter_coli_1909",
+    "Acaryochloris_marina_MBIC11017",
+    "Reyranella_soli_NBRC_108950",
+    "Veillonellaceae_nov_ERR2221308",
+    "Erysipelotrichaceae_nov_ERR2221230",
+    "Granulicatella_elegans_ATCC_700633",
+    "Capnocytophaga_granulosa_ATCC_51502",
+    "Ruminococcaceae_nov_ERR1022311",
+    "Lachnospira_multipara_D15d",
+    "Flavobacterium_cheniae_DSM_22462",
+    "Fenollaria_timonensis_GD5",
+    "Paenisporosarcina_sp_HGH0030",
+    "Bittarella_massiliensis_GD6",
+    "Rikenellaceae_nov_ERR2221110",
+    "Enterobacter_cloacae_ERR2221194",
+    "Rikenella_microfusus_DSM_15922",
+    "Scardovia_wiggsiae_F0424"
+  ],
+  "models": [
+    {
+      "model_id": "Abiotrophia_defectiva_ATCC_49176",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Abiotrophia_defectiva_ATCC_49176.mat",
+        "compression_method": 8,
+        "crc32": 3880751392,
+        "compressed_bytes": 216248,
+        "uncompressed_bytes": 218284,
+        "local_header_offset": 0,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Acidaminococcus_fermentans_DSM_20731",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Acidaminococcus_fermentans_DSM_20731.mat",
+        "compression_method": 8,
+        "crc32": 727230960,
+        "compressed_bytes": 254657,
+        "uncompressed_bytes": 256853,
+        "local_header_offset": 4931092,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Akkermansia_muciniphila_ATCC_BAA_835",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Akkermansia_muciniphila_ATCC_BAA_835.mat",
+        "compression_method": 8,
+        "crc32": 4143490859,
+        "compressed_bytes": 244622,
+        "uncompressed_bytes": 246806,
+        "local_header_offset": 102186201,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Alistipes_finegoldii_DSM_17242",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Alistipes_finegoldii_DSM_17242.mat",
+        "compression_method": 8,
+        "crc32": 2035916653,
+        "compressed_bytes": 252764,
+        "uncompressed_bytes": 255010,
+        "local_header_offset": 105169206,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Anaerostipes_caccae_DSM_14662",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Anaerostipes_caccae_DSM_14662.mat",
+        "compression_method": 8,
+        "crc32": 2488393061,
+        "compressed_bytes": 252373,
+        "uncompressed_bytes": 254851,
+        "local_header_offset": 118344764,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Bacteroides_acidifaciens_1e8A",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Bacteroides_acidifaciens_1e8A.mat",
+        "compression_method": 8,
+        "crc32": 4201240443,
+        "compressed_bytes": 230757,
+        "uncompressed_bytes": 232687,
+        "local_header_offset": 231125210,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Bifidobacterium_adolescentis_ATCC_15703",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Bifidobacterium_adolescentis_ATCC_15703.mat",
+        "compression_method": 8,
+        "crc32": 361526672,
+        "compressed_bytes": 220069,
+        "uncompressed_bytes": 222054,
+        "local_header_offset": 302885252,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Blautia_coccoides_YL58",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Blautia_coccoides_YL58.mat",
+        "compression_method": 8,
+        "crc32": 3347165975,
+        "compressed_bytes": 237373,
+        "uncompressed_bytes": 239632,
+        "local_header_offset": 333506003,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Clostridium_acetobutylicum_ATCC_824",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Clostridium_acetobutylicum_ATCC_824.mat",
+        "compression_method": 8,
+        "crc32": 2124840187,
+        "compressed_bytes": 282370,
+        "uncompressed_bytes": 285020,
+        "local_header_offset": 444855282,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Collinsella_aerofaciens_ATCC_25986",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Collinsella_aerofaciens_ATCC_25986.mat",
+        "compression_method": 8,
+        "crc32": 2399346214,
+        "compressed_bytes": 190003,
+        "uncompressed_bytes": 191754,
+        "local_header_offset": 493160993,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Coprococcus_catus_ERR2221258",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Coprococcus_catus_ERR2221258.mat",
+        "compression_method": 8,
+        "crc32": 3950112220,
+        "compressed_bytes": 233832,
+        "uncompressed_bytes": 235962,
+        "local_header_offset": 502369346,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Desulfovibrio_desulfuricans_subsp_aestuarii_DSM_17919_ATCC_29578.mat",
+        "compression_method": 8,
+        "crc32": 1169401302,
+        "compressed_bytes": 251525,
+        "uncompressed_bytes": 253768,
+        "local_header_offset": 4283576,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Eggerthella_lenta_1160AFAA",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Eggerthella_lenta_1160AFAA.mat",
+        "compression_method": 8,
+        "crc32": 3619882965,
+        "compressed_bytes": 283143,
+        "uncompressed_bytes": 286048,
+        "local_header_offset": 18648040,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Enterococcus_asini_ATCC_700915",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Enterococcus_asini_ATCC_700915.mat",
+        "compression_method": 8,
+        "crc32": 1408781090,
+        "compressed_bytes": 245567,
+        "uncompressed_bytes": 247991,
+        "local_header_offset": 42696205,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Escherichia_albertii_EC06_170",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Escherichia_albertii_EC06_170.mat",
+        "compression_method": 8,
+        "crc32": 3381584582,
+        "compressed_bytes": 310328,
+        "uncompressed_bytes": 313820,
+        "local_header_offset": 184780585,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Eubacterium_biforme_DSM_3989",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Eubacterium_biforme_DSM_3989.mat",
+        "compression_method": 8,
+        "crc32": 1406418601,
+        "compressed_bytes": 185819,
+        "uncompressed_bytes": 187482,
+        "local_header_offset": 755002343,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Faecalibacterium_cf_ERR1022328",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Faecalibacterium_cf_ERR1022328.mat",
+        "compression_method": 8,
+        "crc32": 2698119600,
+        "compressed_bytes": 208997,
+        "uncompressed_bytes": 210891,
+        "local_header_offset": 766503330,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Fusobacterium_gonidiaformans_3_1_5R",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Fusobacterium_gonidiaformans_3_1_5R.mat",
+        "compression_method": 8,
+        "crc32": 2296431178,
+        "compressed_bytes": 226385,
+        "uncompressed_bytes": 228442,
+        "local_header_offset": 775734429,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Lactobacillus_acidipiscis_ACA_DC_1533",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Lactobacillus_acidipiscis_ACA_DC_1533.mat",
+        "compression_method": 8,
+        "crc32": 2410478868,
+        "compressed_bytes": 191235,
+        "uncompressed_bytes": 192923,
+        "local_header_offset": 186651877,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Methanobrevibacter_ruminantium_M1",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Methanobrevibacter_ruminantium_M1.mat",
+        "compression_method": 8,
+        "crc32": 4202676903,
+        "compressed_bytes": 180630,
+        "uncompressed_bytes": 181888,
+        "local_header_offset": 285228864,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Parabacteroides_chinchillae_DSM_29073",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Parabacteroides_chinchillae_DSM_29073.mat",
+        "compression_method": 8,
+        "crc32": 1894627,
+        "compressed_bytes": 228989,
+        "uncompressed_bytes": 230990,
+        "local_header_offset": 355298211,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Prevotella_albensis_DSM_11370",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Prevotella_albensis_DSM_11370.mat",
+        "compression_method": 8,
+        "crc32": 133636217,
+        "compressed_bytes": 233766,
+        "uncompressed_bytes": 235736,
+        "local_header_offset": 386154938,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Roseburia_faecis_ERR1022321",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Roseburia_faecis_ERR1022321.mat",
+        "compression_method": 8,
+        "crc32": 631114220,
+        "compressed_bytes": 225936,
+        "uncompressed_bytes": 227996,
+        "local_header_offset": 12876310,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Ruminococcus_albus_7",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Ruminococcus_albus_7.mat",
+        "compression_method": 8,
+        "crc32": 2588484050,
+        "compressed_bytes": 357701,
+        "uncompressed_bytes": 363018,
+        "local_header_offset": 27772225,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Veillonella_atypica_ACS_049_V_Sch6",
+      "selection_group": "baseline",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Veillonella_atypica_ACS_049_V_Sch6.mat",
+        "compression_method": 8,
+        "crc32": 1462875430,
+        "compressed_bytes": 257535,
+        "uncompressed_bytes": 259751,
+        "local_header_offset": 607189625,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Parabacteroides_distasonis_ATCC_8503",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Parabacteroides_distasonis_ATCC_8503.mat",
+        "compression_method": 8,
+        "crc32": 2785025185,
+        "compressed_bytes": 388281,
+        "uncompressed_bytes": 394657,
+        "local_header_offset": 355527271,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Blautia_nov_ERR2230099",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Blautia_nov_ERR2230099.mat",
+        "compression_method": 8,
+        "crc32": 715586201,
+        "compressed_bytes": 234837,
+        "uncompressed_bytes": 236935,
+        "local_header_offset": 344935212,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Acidaminococcus_intestini_RyC_MR95",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Acidaminococcus_intestini_RyC_MR95.mat",
+        "compression_method": 8,
+        "crc32": 57131804,
+        "compressed_bytes": 238535,
+        "uncompressed_bytes": 240628,
+        "local_header_offset": 5185819,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Fusobacterium_necrophorum_subsp_funduliforme_ATCC_51357",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Fusobacterium_necrophorum_subsp_funduliforme_ATCC_51357.mat",
+        "compression_method": 8,
+        "crc32": 983534699,
+        "compressed_bytes": 244649,
+        "uncompressed_bytes": 246797,
+        "local_header_offset": 777342151,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Desulfovibrio_sp_3_1_syn3",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Desulfovibrio_sp_3_1_syn3.mat",
+        "compression_method": 8,
+        "crc32": 210620617,
+        "compressed_bytes": 242584,
+        "uncompressed_bytes": 244903,
+        "local_header_offset": 5847642,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Coprococcus_nov_ERR1203948",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Coprococcus_nov_ERR1203948.mat",
+        "compression_method": 8,
+        "crc32": 1299799494,
+        "compressed_bytes": 225644,
+        "uncompressed_bytes": 227754,
+        "local_header_offset": 506465219,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Akkermansia_sp_KLE1798",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Akkermansia_sp_KLE1798.mat",
+        "compression_method": 8,
+        "crc32": 982310994,
+        "compressed_bytes": 224807,
+        "uncompressed_bytes": 226749,
+        "local_header_offset": 102896791,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Eggerthella_sinensis_DSM_16107",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Eggerthella_sinensis_DSM_16107.mat",
+        "compression_method": 8,
+        "crc32": 128319857,
+        "compressed_bytes": 213267,
+        "uncompressed_bytes": 215275,
+        "local_header_offset": 25824995,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Faecalibacterium_prausnitzii_ERR1022279",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Faecalibacterium_prausnitzii_ERR1022279.mat",
+        "compression_method": 8,
+        "crc32": 2765901320,
+        "compressed_bytes": 224193,
+        "uncompressed_bytes": 226299,
+        "local_header_offset": 767377052,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Eubacterium_yurii_subsp_margaretiae_ATCC_43715",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Eubacterium_yurii_subsp_margaretiae_ATCC_43715.mat",
+        "compression_method": 8,
+        "crc32": 4263722550,
+        "compressed_bytes": 198209,
+        "uncompressed_bytes": 199827,
+        "local_header_offset": 763904705,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Ruminococcus_flavefaciens_ATCC_19208",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Ruminococcus_flavefaciens_ATCC_19208.mat",
+        "compression_method": 8,
+        "crc32": 2540192473,
+        "compressed_bytes": 245959,
+        "uncompressed_bytes": 248165,
+        "local_header_offset": 31206498,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Veillonella_atypica_KON",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Veillonella_atypica_KON.mat",
+        "compression_method": 8,
+        "crc32": 3121802401,
+        "compressed_bytes": 327035,
+        "uncompressed_bytes": 330085,
+        "local_header_offset": 607798548,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Collinsella_massiliensis_An5",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Collinsella_massiliensis_An5.mat",
+        "compression_method": 8,
+        "crc32": 84429377,
+        "compressed_bytes": 185419,
+        "uncompressed_bytes": 186976,
+        "local_header_offset": 497076271,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Alistipes_ihumii_AP11",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Alistipes_ihumii_AP11.mat",
+        "compression_method": 8,
+        "crc32": 4104696492,
+        "compressed_bytes": 223318,
+        "uncompressed_bytes": 225362,
+        "local_header_offset": 105422034,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Anaerostipes_hadrus_ERR1022288",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Anaerostipes_hadrus_ERR1022288.mat",
+        "compression_method": 8,
+        "crc32": 3217456663,
+        "compressed_bytes": 220230,
+        "uncompressed_bytes": 222404,
+        "local_header_offset": 119804609,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Clostridium_clostridioforme_90A1",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Clostridium_clostridioforme_90A1.mat",
+        "compression_method": 8,
+        "crc32": 366606930,
+        "compressed_bytes": 500227,
+        "uncompressed_bytes": 507915,
+        "local_header_offset": 462392530,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Escherichia_coli_P0302308_4",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Escherichia_coli_P0302308_4.mat",
+        "compression_method": 8,
+        "crc32": 1864848217,
+        "compressed_bytes": 484833,
+        "uncompressed_bytes": 494016,
+        "local_header_offset": 678238892,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Bacteroides_uniformis_ERR2230141",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Bacteroides_uniformis_ERR2230141.mat",
+        "compression_method": 8,
+        "crc32": 3038908545,
+        "compressed_bytes": 264530,
+        "uncompressed_bytes": 267124,
+        "local_header_offset": 287530622,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Methanobrevibacter_smithii_ATCC_35061",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Methanobrevibacter_smithii_ATCC_35061.mat",
+        "compression_method": 8,
+        "crc32": 3271150475,
+        "compressed_bytes": 170361,
+        "uncompressed_bytes": 171591,
+        "local_header_offset": 285409561,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Roseburia_intestinalis_XB6B4",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Roseburia_intestinalis_XB6B4.mat",
+        "compression_method": 8,
+        "crc32": 1635594035,
+        "compressed_bytes": 360492,
+        "uncompressed_bytes": 365972,
+        "local_header_offset": 15488499,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Lactobacillus_ruminis_ERR2221165",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Lactobacillus_ruminis_ERR2221165.mat",
+        "compression_method": 8,
+        "crc32": 666021467,
+        "compressed_bytes": 208210,
+        "uncompressed_bytes": 210316,
+        "local_header_offset": 242707887,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Bifidobacterium_adolescentis_ERR1022366",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Bifidobacterium_adolescentis_ERR1022366.mat",
+        "compression_method": 8,
+        "crc32": 3691542360,
+        "compressed_bytes": 213638,
+        "uncompressed_bytes": 215418,
+        "local_header_offset": 303963438,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Prevotella_melaninogenica_ATCC_25845",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Prevotella_melaninogenica_ATCC_25845.mat",
+        "compression_method": 8,
+        "crc32": 2436762930,
+        "compressed_bytes": 236085,
+        "uncompressed_bytes": 238264,
+        "local_header_offset": 395240752,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Enterococcus_faecium_VAN_219",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Enterococcus_faecium_VAN_219.mat",
+        "compression_method": 8,
+        "crc32": 4060184381,
+        "compressed_bytes": 215826,
+        "uncompressed_bytes": 217850,
+        "local_header_offset": 166777568,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Parabacteroides_goldsteinii_DSM_19448_WAL_12034",
+      "selection_group": "same_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Parabacteroides_goldsteinii_DSM_19448_WAL_12034.mat",
+        "compression_method": 8,
+        "crc32": 1269683786,
+        "compressed_bytes": 251704,
+        "uncompressed_bytes": 254061,
+        "local_header_offset": 360252437,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Muricomes_intestini_DSM_29489",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Muricomes_intestini_DSM_29489.mat",
+        "compression_method": 8,
+        "crc32": 283447973,
+        "compressed_bytes": 234270,
+        "uncompressed_bytes": 236413,
+        "local_header_offset": 301039724,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Nocardioides_massiliensis_GD13",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Nocardioides_massiliensis_GD13.mat",
+        "compression_method": 8,
+        "crc32": 2555214886,
+        "compressed_bytes": 258598,
+        "uncompressed_bytes": 261115,
+        "local_header_offset": 325808008,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Xanthomonas_massiliensis_CSUR_P2129",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Xanthomonas_massiliensis_CSUR_P2129.mat",
+        "compression_method": 8,
+        "crc32": 231407788,
+        "compressed_bytes": 270059,
+        "uncompressed_bytes": 272294,
+        "local_header_offset": 625393561,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Alkalibaculum_bacchi_DSM_22112_Ga0244545_101",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Alkalibaculum_bacchi_DSM_22112_Ga0244545_101.mat",
+        "compression_method": 8,
+        "crc32": 567965665,
+        "compressed_bytes": 215238,
+        "uncompressed_bytes": 217212,
+        "local_header_offset": 111397159,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Fusicatenibacter_saccharivorans_ERR1022307",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Fusicatenibacter_saccharivorans_ERR1022307.mat",
+        "compression_method": 8,
+        "crc32": 45479634,
+        "compressed_bytes": 219746,
+        "uncompressed_bytes": 221827,
+        "local_header_offset": 775074429,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Proteus_vulgaris_FDAARGOS_366",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Proteus_vulgaris_FDAARGOS_366.mat",
+        "compression_method": 8,
+        "crc32": 3194441225,
+        "compressed_bytes": 285251,
+        "uncompressed_bytes": 288177,
+        "local_header_offset": 411820004,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Moraxella_bovoculi_22581",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Moraxella_bovoculi_22581.mat",
+        "compression_method": 8,
+        "crc32": 2953651547,
+        "compressed_bytes": 232760,
+        "uncompressed_bytes": 234911,
+        "local_header_offset": 294604259,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Arcanobacterium_haemolyticum_DSM_20595",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Arcanobacterium_haemolyticum_DSM_20595.mat",
+        "compression_method": 8,
+        "crc32": 4122673422,
+        "compressed_bytes": 203360,
+        "uncompressed_bytes": 205163,
+        "local_header_offset": 124498179,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Gracilibacillus_timonensis_CSUR_P2481",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Gracilibacillus_timonensis_CSUR_P2481.mat",
+        "compression_method": 8,
+        "crc32": 1628682454,
+        "compressed_bytes": 253942,
+        "uncompressed_bytes": 256326,
+        "local_header_offset": 6484677,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Pantoea_agglomerans_299R",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Pantoea_agglomerans_299R.mat",
+        "compression_method": 8,
+        "crc32": 2146016689,
+        "compressed_bytes": 310802,
+        "uncompressed_bytes": 314223,
+        "local_header_offset": 352838387,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Anaerotignum_lactatifermentans_DSM_14214",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Anaerotignum_lactatifermentans_DSM_14214.mat",
+        "compression_method": 8,
+        "crc32": 1004984854,
+        "compressed_bytes": 197956,
+        "uncompressed_bytes": 199539,
+        "local_header_offset": 122129184,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Intestinibacter_bartlettii_ERR1022395",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Intestinibacter_bartlettii_ERR1022395.mat",
+        "compression_method": 8,
+        "crc32": 3187448755,
+        "compressed_bytes": 219211,
+        "uncompressed_bytes": 221236,
+        "local_header_offset": 91752750,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Acetobacterium_wieringae_DSM_1911",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Acetobacterium_wieringae_DSM_1911.mat",
+        "compression_method": 8,
+        "crc32": 1398758620,
+        "compressed_bytes": 233100,
+        "uncompressed_bytes": 235292,
+        "local_header_offset": 1548004,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Acaricomes_phytoseiuli_DSM_14247",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Acaricomes_phytoseiuli_DSM_14247.mat",
+        "compression_method": 8,
+        "crc32": 4207841404,
+        "compressed_bytes": 223325,
+        "uncompressed_bytes": 225224,
+        "local_header_offset": 216314,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Desmospora_sp_8437",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Desmospora_sp_8437.mat",
+        "compression_method": 8,
+        "crc32": 3968097920,
+        "compressed_bytes": 262112,
+        "uncompressed_bytes": 264656,
+        "local_header_offset": 2741015,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Ureibacillus_thermosphaericus_str_Thermo_BF",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Ureibacillus_thermosphaericus_str_Thermo_BF.mat",
+        "compression_method": 8,
+        "crc32": 1152628607,
+        "compressed_bytes": 275893,
+        "uncompressed_bytes": 278428,
+        "local_header_offset": 603926525,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Alloprevotella_tannerae_ATCC_51259",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Alloprevotella_tannerae_ATCC_51259.mat",
+        "compression_method": 8,
+        "crc32": 3505367292,
+        "compressed_bytes": 207674,
+        "uncompressed_bytes": 209429,
+        "local_header_offset": 112401119,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Cellulosilyticum_lentocellum_DSM_5427",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Cellulosilyticum_lentocellum_DSM_5427.mat",
+        "compression_method": 8,
+        "crc32": 675340186,
+        "compressed_bytes": 248115,
+        "uncompressed_bytes": 250382,
+        "local_header_offset": 419682350,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Propionibacterium_granulosum_DSM_20700",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Propionibacterium_granulosum_DSM_20700.mat",
+        "compression_method": 8,
+        "crc32": 1705029331,
+        "compressed_bytes": 227585,
+        "uncompressed_bytes": 229649,
+        "local_header_offset": 404506532,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Faecalitalea_cylindroides_ATCC_27803",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Faecalitalea_cylindroides_ATCC_27803.mat",
+        "compression_method": 8,
+        "crc32": 1456458328,
+        "compressed_bytes": 182094,
+        "uncompressed_bytes": 183524,
+        "local_header_offset": 769295359,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Gottschalkia_acidurici_9a",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Gottschalkia_acidurici_9a.mat",
+        "compression_method": 8,
+        "crc32": 936279225,
+        "compressed_bytes": 202889,
+        "uncompressed_bytes": 204715,
+        "local_header_offset": 5821044,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Filifactor_alocis_ATCC_35896",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Filifactor_alocis_ATCC_35896.mat",
+        "compression_method": 8,
+        "crc32": 683863011,
+        "compressed_bytes": 192379,
+        "uncompressed_bytes": 194216,
+        "local_header_offset": 769654545,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Meiothermus_silvanus_DSM_9946",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Meiothermus_silvanus_DSM_9946.mat",
+        "compression_method": 8,
+        "crc32": 809904674,
+        "compressed_bytes": 251754,
+        "uncompressed_bytes": 253910,
+        "local_header_offset": 283562301,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Proteiniphilum_acetatigenes_DSM_18083",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Proteiniphilum_acetatigenes_DSM_18083.mat",
+        "compression_method": 8,
+        "crc32": 3212132863,
+        "compressed_bytes": 245714,
+        "uncompressed_bytes": 247736,
+        "local_header_offset": 406819399,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Spiroplasma_culicicola_AES_1",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Spiroplasma_culicicola_AES_1.mat",
+        "compression_method": 8,
+        "crc32": 3690135323,
+        "compressed_bytes": 130109,
+        "uncompressed_bytes": 131225,
+        "local_header_offset": 216701642,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Aggregatibacter_segnis_ATCC_33393",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Aggregatibacter_segnis_ATCC_33393.mat",
+        "compression_method": 8,
+        "crc32": 4053771275,
+        "compressed_bytes": 236336,
+        "uncompressed_bytes": 238606,
+        "local_header_offset": 100619082,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Amazonia_massiliensis_MS4",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Amazonia_massiliensis_MS4.mat",
+        "compression_method": 8,
+        "crc32": 3110714418,
+        "compressed_bytes": 244261,
+        "uncompressed_bytes": 246717,
+        "local_header_offset": 113133141,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Paraburkholderia_sediminicola_LMG_24238",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Paraburkholderia_sediminicola_LMG_24238.mat",
+        "compression_method": 8,
+        "crc32": 3647652885,
+        "compressed_bytes": 328066,
+        "uncompressed_bytes": 331642,
+        "local_header_offset": 365417091,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Afipia_birgiae_34632",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Afipia_birgiae_34632.mat",
+        "compression_method": 8,
+        "crc32": 3041666780,
+        "compressed_bytes": 316095,
+        "uncompressed_bytes": 319277,
+        "local_header_offset": 98843078,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Laribacter_hongkongensis_HLHK9",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Laribacter_hongkongensis_HLHK9.mat",
+        "compression_method": 8,
+        "crc32": 4109612393,
+        "compressed_bytes": 267028,
+        "uncompressed_bytes": 269589,
+        "local_header_offset": 254785810,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Pseudoxanthomonas_mexicana_CCH9_G4",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Pseudoxanthomonas_mexicana_CCH9_G4.mat",
+        "compression_method": 8,
+        "crc32": 1805031223,
+        "compressed_bytes": 253543,
+        "uncompressed_bytes": 255511,
+        "local_header_offset": 460359813,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Massilibacterium_senegalense_DSM_100455",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Massilibacterium_senegalense_DSM_100455.mat",
+        "compression_method": 8,
+        "crc32": 364012622,
+        "compressed_bytes": 245888,
+        "uncompressed_bytes": 248010,
+        "local_header_offset": 280707529,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Nesterenkonia_massiliensis_NP1",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Nesterenkonia_massiliensis_NP1.mat",
+        "compression_method": 8,
+        "crc32": 1240626549,
+        "compressed_bytes": 226869,
+        "uncompressed_bytes": 228841,
+        "local_header_offset": 325030887,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Campylobacter_coli_1909",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Campylobacter_coli_1909.mat",
+        "compression_method": 8,
+        "crc32": 2657075807,
+        "compressed_bytes": 316001,
+        "uncompressed_bytes": 318848,
+        "local_header_offset": 375734343,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Acaryochloris_marina_MBIC11017",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Acaryochloris_marina_MBIC11017.mat",
+        "compression_method": 8,
+        "crc32": 3890879344,
+        "compressed_bytes": 268414,
+        "uncompressed_bytes": 270812,
+        "local_header_offset": 439705,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Reyranella_soli_NBRC_108950",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Reyranella_soli_NBRC_108950.mat",
+        "compression_method": 8,
+        "crc32": 1336426847,
+        "compressed_bytes": 322872,
+        "uncompressed_bytes": 326402,
+        "local_header_offset": 5525568,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Veillonellaceae_nov_ERR2221308",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Veillonellaceae_nov_ERR2221308.mat",
+        "compression_method": 8,
+        "crc32": 1190193040,
+        "compressed_bytes": 229669,
+        "uncompressed_bytes": 231581,
+        "local_header_offset": 611848187,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Erysipelotrichaceae_nov_ERR2221230",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Erysipelotrichaceae_nov_ERR2221230.mat",
+        "compression_method": 8,
+        "crc32": 102412234,
+        "compressed_bytes": 224823,
+        "uncompressed_bytes": 227033,
+        "local_header_offset": 183940440,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Granulicatella_elegans_ATCC_700633",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Granulicatella_elegans_ATCC_700633.mat",
+        "compression_method": 8,
+        "crc32": 729669964,
+        "compressed_bytes": 199960,
+        "uncompressed_bytes": 201561,
+        "local_header_offset": 7164062,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Capnocytophaga_granulosa_ATCC_51502",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Capnocytophaga_granulosa_ATCC_51502.mat",
+        "compression_method": 8,
+        "crc32": 1580694489,
+        "compressed_bytes": 234753,
+        "uncompressed_bytes": 236711,
+        "local_header_offset": 412698576,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Ruminococcaceae_nov_ERR1022311",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Ruminococcaceae_nov_ERR1022311.mat",
+        "compression_method": 8,
+        "crc32": 1212304467,
+        "compressed_bytes": 198515,
+        "uncompressed_bytes": 200329,
+        "local_header_offset": 23478928,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Lachnospira_multipara_D15d",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Lachnospira_multipara_D15d.mat",
+        "compression_method": 8,
+        "crc32": 3920581880,
+        "compressed_bytes": 198991,
+        "uncompressed_bytes": 200818,
+        "local_header_offset": 166682161,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Flavobacterium_cheniae_DSM_22462",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Flavobacterium_cheniae_DSM_22462.mat",
+        "compression_method": 8,
+        "crc32": 1456485198,
+        "compressed_bytes": 212435,
+        "uncompressed_bytes": 214130,
+        "local_header_offset": 771213969,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Fenollaria_timonensis_GD5",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Fenollaria_timonensis_GD5.mat",
+        "compression_method": 8,
+        "crc32": 1499666781,
+        "compressed_bytes": 176963,
+        "uncompressed_bytes": 178523,
+        "local_header_offset": 769477523,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Paenisporosarcina_sp_HGH0030",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "G_P",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_G_P.zip.zip",
+        "archive_bytes": 460994623,
+        "entry_name": "Paenisporosarcina_sp_HGH0030.mat",
+        "compression_method": 8,
+        "crc32": 3520704674,
+        "compressed_bytes": 254151,
+        "uncompressed_bytes": 256522,
+        "local_header_offset": 351399987,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Bittarella_massiliensis_GD6",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "A_C",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_A_C.zip.zip",
+        "archive_bytes": 558889572,
+        "entry_name": "Bittarella_massiliensis_GD6.mat",
+        "compression_method": 8,
+        "crc32": 3924010459,
+        "compressed_bytes": 187408,
+        "uncompressed_bytes": 189199,
+        "local_header_offset": 333052143,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Rikenellaceae_nov_ERR2221110",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Rikenellaceae_nov_ERR2221110.mat",
+        "compression_method": 8,
+        "crc32": 3135219720,
+        "compressed_bytes": 191426,
+        "uncompressed_bytes": 193137,
+        "local_header_offset": 11064377,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Enterobacter_cloacae_ERR2221194",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "D_F",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_D_F.zip.zip",
+        "archive_bytes": 784970477,
+        "entry_name": "Enterobacter_cloacae_ERR2221194.mat",
+        "compression_method": 8,
+        "crc32": 2483558694,
+        "compressed_bytes": 322852,
+        "uncompressed_bytes": 326402,
+        "local_header_offset": 33866937,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Rikenella_microfusus_DSM_15922",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Rikenella_microfusus_DSM_15922.mat",
+        "compression_method": 8,
+        "crc32": 2123748834,
+        "compressed_bytes": 217167,
+        "uncompressed_bytes": 219052,
+        "local_header_offset": 10655481,
+        "general_purpose_flags": 0
+      }
+    },
+    {
+      "model_id": "Scardovia_wiggsiae_F0424",
+      "selection_group": "new_prefix",
+      "archive_entry": {
+        "archive_group": "R_Y",
+        "archive_url": "https://vmh.life/api/reconstructionFiles?download=AGORA2%2Fversion2.01%2Fmat_files%2Fzipped%2FAGORA2_annotatedMat_R_Y.zip",
+        "archive_bytes": 638128925,
+        "entry_name": "Scardovia_wiggsiae_F0424.mat",
+        "compression_method": 8,
+        "crc32": 579125883,
+        "compressed_bytes": 161451,
+        "uncompressed_bytes": 162873,
+        "local_header_offset": 189773678,
+        "general_purpose_flags": 0
+      }
+    }
+  ],
+  "scaling_gate": "No timing campaign until cohort_source_sensitivity_v1 and cohort_amortization_v1 qualification reviewed. 250-model extension remains conditional and unselected.",
+  "acquisition_script_sha256": "1fedec4c9e2161fe03afd826c148b3df56934b4e79f9925203dc29b462f22422",
+  "shared_acquisition_script_sha256": "8cd150e95ebbb515db8369f753b68164aada83a21b203942ad00e2d70be01cd0"
+}
