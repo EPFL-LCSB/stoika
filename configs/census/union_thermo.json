@@ -1,0 +1,23 @@
+{
+  "phase_id": "census_union_thermo_20260930",
+  "call_cap": 1500,
+  "wall_cap_sec": 3600,
+  "seed": 0,
+  "presolve": 0,
+  "threads": 1,
+  "thread_rationale": "Intentional common single-thread qualification, matching the numerical audit policy.",
+  "activity_epsilon": 0.00001,
+  "feasibility_tolerance": 1e-9,
+  "growth_floor": 0.05,
+  "flux_cap": 100,
+  "organic_cofactor_uptake_cap": 0.0001,
+  "thermodynamic_formulation": "native indicators; repository Gibbs rows and shared uncertainty preserved; zero Gibbs energy is allowed",
+  "medium": "Frozen ecoli_m9_glucose inorganic entries, with glucose uptake 10 or acetate uptake 30. Biotin, cobalamin and thiamine, where present, each have uptake <=1e-4. Other organic uptake closed. Oxygen available. All native flux bounds clamped to +/-100 before medium and task.",
+  "core": {"carbons": ["glucose"], "slacks": [0, 1, 3], "methods": ["membership", "expansion", "max_coverage", "hybrid"], "minimum_sec": 45, "query_sec": 8, "method_sec": 30, "method_calls": 96},
+  "genome": {"contexts": [["glucose", "R1"], ["acetate", "R1"], ["glucose", "R2"]], "slacks": [0, 1], "methods": ["expansion", "max_coverage"], "minimum_sec": 120, "query_sec": 15, "method_sec": 60, "method_calls": 128},
+  "boundary": {"carbons": ["glucose"], "minimum_sec": 60},
+  "cycle_diagnostic_call_cap": 200,
+  "cycle_diagnostic_query_sec": 5,
+  "comparison": "Each arm uses its own proved minimum for relative-m outputs. Additional FBA queries align the absolute ceiling to k*_TFA+m when the minima differ. Only aligned ceilings support a thermodynamic subset comparison.",
+  "scope": "Core thermodynamic transfer plus full iML1515 model with declared subsystem counted pools. Whole-internal-universe conditioning is a separate bounded attempt; no genome-wide union is implied by a subsystem result."
+}

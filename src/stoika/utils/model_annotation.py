@@ -177,7 +177,7 @@ def populate_bigg_annotations_from_ids(
 # ``cobra.io.model_to_dict`` emits only the attributes in its own schema, so
 # every stoika-specific block is silently discarded. The SBML round-trip
 # used by the ``.xml`` branch has its own record of destroying a model
-# (iJN1462, see an unpublished measurement script).
+# (iJN1462, see scripts/census/_curate_ijn1462.py).
 #
 # So the JSON route parses with the stdlib ``json`` module, mutates ONLY
 # ``metabolite["annotation"]``, and re-serialises. All seven honeybee-gut GEMs

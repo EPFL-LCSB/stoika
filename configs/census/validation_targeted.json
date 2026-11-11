@@ -1,0 +1,14 @@
+{
+  "phase_id": "census_validation_targeted_20261005",
+  "call_cap": 180,
+  "wall_cap_sec": 10800,
+  "solver_sec": 45,
+  "checker_sec": 240,
+  "witness_solver_sec": 30,
+  "core_membership_reactions": ["FRD7", "FUM", "SUCDi", "PFK"],
+  "core_membership_ceiling": 37,
+  "atp_minimum_checks": {"atp_expanded": [9], "atp_full": [9, 7]},
+  "lysine_minimum_checks": {"lysine_candidate": [38], "lysine_full": [38]},
+  "conditioning_epsilons": [0.0000001, 0.000001],
+  "scope": "A separately frozen follow-up after bounded validation, not an overwrite or a matched encoding-speed claim. Use a tested equivalent Boolean cardinality counter and indexed independent SMT audit. Reconstruct selected model-policy witnesses and audit them against unconditioned full rows; conditioned negative decisions never exclude the unconditioned family. Transfer prior qualified absences only through an explicitly checked family projection at equal ceilings and a no-smaller activity floor."
+}

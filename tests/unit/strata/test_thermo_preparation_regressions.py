@@ -29,9 +29,9 @@ ROOT = Path(__file__).resolve().parents[3]
 CORE = ROOT / "models/e_coli/e_coli_core/model.json"
 CORE_THERMO = ROOT / "models/e_coli/e_coli_core/thermo.json"
 ECOLI_COMPART = ROOT / "models/e_coli/e_coli_core/compartments.json"
-ISO = ROOT / "models/shewanella/iSO783.xml"
-ISO_THERMO = ROOT / "data/equilibrator_thermo/iSO783.json"
-SHEW_COMPART = ROOT / "data/compartment_data/shewanella.json"
+ISO = ROOT / "models/shewanella/iSO783/model.xml"
+ISO_THERMO = ROOT / "models/shewanella/iSO783/thermo.json"
+SHEW_COMPART = ROOT / "models/shewanella/iSO783/compartments.json"
 
 
 def _prepare(model_path, thermo, compart, *, override=False):

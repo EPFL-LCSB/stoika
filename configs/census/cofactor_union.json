@@ -1,0 +1,18 @@
+{
+  "phase_id": "census_cofactor_union_20261004",
+  "call_cap": 120,
+  "wall_cap_sec": 3600,
+  "threads": 1,
+  "minimum_sec": 90,
+  "seed_lp_sec": 15,
+  "query_sec": 30,
+  "confirmation_sec": 30,
+  "max_expansion_queries": 12,
+  "contexts": ["native", "glcd_unavailable"],
+  "slacks": [0, 1],
+  "source_task": "results/census/participation_linear/tasks_iML1515_glucose_atp_fba.json",
+  "cofactor_variant": {"reaction": "GLCDpp", "bounds": [0, 0]},
+  "minimum_policy": "SCIP audited incumbent and numerical lower bound. If optimal, independently query Gurobi Method=0 at one fewer reaction. Promote the equal minimum bracket only after the independent infeasibility decision. Otherwise keep lower zero and a valid incumbent upper bound.",
+  "union_policy": "SCIP direct unseen-participant expansion with the full frozen model. Accept only fully audited primals. Promote a negative only after matching Gurobi Method=0 infeasibility. On timeout retain every unseen counted reaction in the outer bound. No support enumeration or pruning.",
+  "biological_scope": "Literature-motivated reaction availability sensitivity in nongrowing iML1515 glucose ATP production, not a gene knockout or new experimental discovery. The native GLCDpp route is not presumed physiologically available without PQQ."
+}

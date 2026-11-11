@@ -1,0 +1,76 @@
+{
+  "files": {
+    "appendix_s1_methods": {
+      "bytes_on_disk": 3226016,
+      "extracted_from": "supplementaryFiles.zip",
+      "note": "Appendix S1: supplementary methods / medium definitions.",
+      "payload_check": "ok",
+      "role": "support",
+      "sha256": "bdb9eaacac1ac4094c857f5b3c00bd33b82c998af35b2e466aa06496803378bf",
+      "state": "acquired",
+      "url": "zip:europepmc_supp_zip#EMI-22-255-s001.docx"
+    },
+    "appendix_s3_model": {
+      "bytes_on_disk": 7467695,
+      "extracted_from": "supplementaryFiles.zip",
+      "note": "Appendix S3 = iJN1462 SBML. The publisher's own supporting-information inventory names this file emi14843-sup-0003-SupinfoS3.xml; PMC/Europe PMC rename it to EMI-22-255-s003.xml. Same author-deposited payload.",
+      "payload_check": "ok",
+      "role": "model",
+      "sha256": "0c8113ee6412c21df1afbd0682d1e89e73a515b558a2cab29ee8213bb5afb5f0",
+      "state": "acquired",
+      "url": "zip:europepmc_supp_zip#EMI-22-255-s003.xml"
+    },
+    "europepmc_supp_zip": {
+      "bytes_on_disk": 11163364,
+      "cached": true,
+      "note": "Europe PMC REST supplementary-files bundle for PMC7078882. Used because onlinelibrary.wiley.com/action/downloadSupplement returns HTTP 403 (Cloudflare) and pmc.ncbi.nlm.nih.gov/articles/instance/7078882/bin/ returns a proof-of-work interstitial rather than the payload.",
+      "payload_check": "ok",
+      "role": "container",
+      "sha256": "f06be7429862a25fc86e40d7b3674fe827b4d612c3ee9a8cbbf351bbac6ef3e6",
+      "state": "acquired",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7078882/supplementaryFiles"
+    },
+    "table_s1": {
+      "bytes_on_disk": 1083697,
+      "extracted_from": "supplementaryFiles.zip",
+      "note": "Table S1 (emi14843-sup-0004-TableS1.xlsx).",
+      "payload_check": "ok",
+      "role": "support",
+      "sha256": "2b8b303cea3f7f985deb494257d04ae0d4b9bb3e6d2550577f5b5aa6efafb616",
+      "state": "acquired",
+      "url": "zip:europepmc_supp_zip#EMI-22-255-s004.xlsx"
+    },
+    "table_s2_nutrients": {
+      "bytes_on_disk": 133905,
+      "extracted_from": "supplementaryFiles.zip",
+      "note": "Table S2 (emi14843-sup-0005-TableS2.xlsx): nutrients and carbon-flux validation.",
+      "payload_check": "ok",
+      "role": "support",
+      "sha256": "6511cb55e6613cb18afe289c0b84d01f06db0a14ffb69854641fabdcb0f4ded2",
+      "state": "acquired",
+      "url": "zip:europepmc_supp_zip#EMI-22-255-s005.xlsx"
+    },
+    "table_s3_biomass": {
+      "bytes_on_disk": 120441,
+      "extracted_from": "supplementaryFiles.zip",
+      "note": "Table S3 (emi14843-sup-0006-TableS3.xlsx): biomass formulation.",
+      "payload_check": "ok",
+      "role": "support",
+      "sha256": "0289d3b502d062af6284a2c9088a2a1a87efc0d4160dd102aa97a589edaec71f",
+      "state": "acquired",
+      "url": "zip:europepmc_supp_zip#EMI-22-255-s006.xlsx"
+    }
+  },
+  "landing_page": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.14843",
+  "model_file": "EMI-22-255-s003.xml",
+  "model_id": "iJN1462",
+  "organism": "Pseudomonas putida",
+  "paper_doi": "10.1111/1462-2920.14843",
+  "redistribution": "Wiley supporting information, author-deposited open-access mirror (PMC7078882). Not redistributed from this repository.",
+  "retrieved_utc": "2026-09-11T14:38:13Z",
+  "strain": "KT2440",
+  "working_transforms": [
+    "strip_empty_compartment",
+    "normalise_trailing_underscore_ids"
+  ]
+}

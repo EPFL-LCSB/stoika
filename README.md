@@ -170,3 +170,20 @@ python examples/strata/medium_bounds.py      # Listing 1 of the paper
 * Examples: [examples/strata/](examples/strata/)
 * Bundled models and their licences: [models/README.md](models/README.md), [NOTICE](NOTICE)
 * How to cite: [CITATION.cff](CITATION.cff)
+
+## CENSUS
+
+CENSUS (Joly and Hatzimanikatis, in preparation) counts the alternative
+supports of a flux-analysis question (the minimum size k* and the union of
+the reactions that can take part) and says for every reaction whether its
+status is exact, bounded or unresolved. It runs on the same engine as STRATA.
+
+```bash
+python -m pip install ".[gurobi]"
+python examples/census/direct_union_e_coli_core.py
+```
+
+* Guide, figure-to-script map and reproduction notes: [docs/census/README.md](docs/census/README.md)
+* Tutorials: [tutorials/census/](tutorials/census/)
+* Examples: [examples/census/](examples/census/)
+* Data archive: [docs/census/DATA.md](docs/census/DATA.md); exact toolchain: [docs/census/TOOLCHAIN.md](docs/census/TOOLCHAIN.md)

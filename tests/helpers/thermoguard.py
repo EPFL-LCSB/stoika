@@ -36,17 +36,17 @@ ECOLI_COMPARTMENTS_JSON: Path = REPO_ROOT / "models/e_coli/e_coli_core/compartme
 # the "matched 0 of N metabolites" guard exists to catch.
 UNMATCHED_LEXICON_CSV: Path = TESTS_DIR / "data/lexicon_matching_no_metabolite.csv"
 PSEUDOMONAS_COMPARTMENTS_JSON: Path = (
-    REPO_ROOT / "data/compartment_data/pseudomonas.json"
+    REPO_ROOT / "models/pseudomonas/iJN1462/compartments.json"
 )
 # The as-published Pseudomonas GEM. Its compartments are named 'Cytosol',
 # 'Periplasm' and 'Extra_organism', so pseudomonas.json's 'c'/'p'/'e' keys match
 # none of them -- this file *is* the reproduction of defect 1.
-IJN1462_SBML: Path = REPO_ROOT / "models/pseudomonas/iJN1462.xml"
+IJN1462_SBML: Path = REPO_ROOT / "models/pseudomonas/iJN1462/model.xml"
 
 # --- generated inputs: gitignored, absent in a fresh checkout ---------------
-# Rebuild with an unpublished measurement script
+# Rebuild with ``python scripts/census/_curate_ijn1462.py --remap-compartments``
 # (~5 min). Tests that need it must skip, not fail, when it is missing.
-IJN1462_ANNOTATED_SBML: Path = REPO_ROOT / "models/pseudomonas/iJN1462_annotated.xml"
+IJN1462_ANNOTATED_SBML: Path = REPO_ROOT / "models/pseudomonas/iJN1462/model_curated.xml"
 # data/equilibrator_thermo/ is gitignored.
 CORE_THERMO_DB_JSON: Path = REPO_ROOT / "models/e_coli/e_coli_core/thermo.json"
 

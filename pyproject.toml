@@ -29,15 +29,15 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-all = ["cobra>=0.29.1,<0.30", "component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7", "gurobipy>=9.5,<13", "h5py>=3,<4", "lxml", "matplotlib>=3.7.2,<4", "optlang>=1.8,<2", "pillow"]
+all = ["cobra>=0.29.1,<0.30", "component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7", "gurobipy>=9.5,<13", "h5py>=3,<4", "lxml", "matplotlib>=3.7.2,<4", "networkx>=3.5", "optlang>=1.8,<2", "pillow", "plotly>=6.2,<7", "pyyaml>=6,<7", "scikit-learn>=1.7,<2", "seaborn>=0.13.2,<0.14", "tqdm"]
 cplex = ["cplex~=22.1.2.0"]
 equilibrator = ["component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7"]
 gurobi = ["gurobipy>=9.5,<13"]
 mat = ["h5py>=3,<4"]
-plot = ["lxml", "matplotlib>=3.7.2,<4", "pillow"]
+plot = ["lxml", "matplotlib>=3.7.2,<4", "networkx>=3.5", "pillow", "plotly>=6.2,<7", "pyyaml>=6,<7", "seaborn>=0.13.2,<0.14"]
 sbml = ["cobra>=0.29.1,<0.30", "optlang>=1.8,<2"]
-scripts = ["cobra>=0.29.1,<0.30", "gurobipy>=9.5,<13", "lxml", "matplotlib>=3.7.2,<4", "optlang>=1.8,<2", "pillow", "pytfa>=0.9.4"]
-test = ["cobra>=0.29.1,<0.30", "component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7", "h5py>=3,<4", "networkx>=3.5", "pytest>=8.3.5,<9"]
+scripts = ["cobra>=0.29.1,<0.30", "gurobipy>=9.5,<13", "lxml", "matplotlib>=3.7.2,<4", "openpyxl", "optlang>=1.8,<2", "pillow", "pytfa>=0.9.4", "pyyaml>=6,<7"]
+test = ["cobra>=0.29.1,<0.30", "component-contribution>=0.6,<0.7", "equilibrator-api>=0.6,<0.7", "equilibrator-cache>=0.6,<0.7", "gurobipy>=9.5,<13", "h5py>=3,<4", "matplotlib>=3.7.2,<4", "networkx>=3.5", "pytest>=8.3.5,<9"]
 
 [project.urls]
 Repository = "https://github.com/EPFL-LCSB/stoika"

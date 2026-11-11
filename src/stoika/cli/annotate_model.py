@@ -24,7 +24,7 @@ the CLI prove losslessness on the file it just wrote.
 Usage:
     stoika-annotate-model \\
         --model models/shewanella/iSO783_raw.xml \\
-        --output models/shewanella/iSO783.xml
+        --output models/shewanella/iSO783/model.xml
 
     stoika-annotate-model \\
         --model models/lactobacillus/Lactobacillus_apis_Hma11GF.json \\
@@ -39,8 +39,8 @@ annotation. Measured 2026-08-10; see ``stoika.utils.model_annotation``.
 Re-run the eQuilibrator builder on the output file to get coverage:
 
     stoika-build-thermodb-from-equilibrator \\
-        --model models/shewanella/iSO783.xml \\
-        --output data/equilibrator_thermo/iSO783.json \\
+        --model models/shewanella/iSO783/model.xml \\
+        --output models/shewanella/iSO783/thermo.json \\
         --ph 7.0 --ionic-strength 0.25 --pmg 3.0 --temperature 303.15 -v
 
 See ``stoika.utils.model_annotation`` for the underlying library

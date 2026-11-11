@@ -1,0 +1,33 @@
+{
+  "phase_id_prefix": "census_membership_baseline_20261008",
+  "purpose": "Per-reaction membership baseline: one exact query per possible candidate j asking whether some point of the family with at most C counted active reactions activates j. Every exclusion needs its own Z3+cvc5 UNSAT and complete Ethos check. Compared with the CENSUS residual-union procedure on the same target.",
+  "organism": "Pseudomonas putida KT2440 (iJN1462)",
+  "family_file": "results/census/maintenance_application/frozen/maintenance_fba.json.gz",
+  "ceilings": [10, 11, 16],
+  "epsilon": 1e-07,
+  "solver_sec": 30,
+  "checker_sec": 180,
+  "limits_basis": "Primary limits copied from configs/census/maintenance_application.json (solver_sec 30, checker_sec 180), the budget CENSUS had.",
+  "refinement_solver_sec": 90,
+  "refinement_checker_sec": 360,
+  "refinement_basis": "Unresolved primary queries are rerun once at configs/census/maintenance_refinement.json limits (solver_sec 90, checker_sec 360); both records are kept.",
+  "candidate_order": "sorted reaction identifier within each ceiling; ceilings in the order 10, 11, 16",
+  "accounting": {
+    "naive": "every possible candidate is queried (all records)",
+    "policy": "solver-free replay in a fixed order: a candidate already covered by the support of an earlier exact witness is skipped; reported for sorted order and over 1000 seeded random orders"
+  },
+  "call_cap_per_process": 2000,
+  "reservation_deadline_local": "2026-10-08T05:10:00+02:00",
+  "hard_stop_local": "2026-10-08T05:30:00+02:00",
+  "negative_policy": "Only matching Z3/cvc5 exact UNSAT and a complete externally checked, query-bound Ethos CPC refutation qualify an exclusion (negative_qualified). Timeouts, unknowns and unfinished checks leave reactions unresolved.",
+  "pinned_inputs": [
+    "results/census/maintenance_application/frozen/maintenance_fba.json.gz",
+    "results/census/maintenance_application/unions/maintenance_fba_C10.json.gz",
+    "results/census/maintenance_application/unions/maintenance_fba_C11.json.gz",
+    "results/census/maintenance_application/unions/maintenance_fba_C16.json.gz",
+    "results/census/maintenance_application/native_calls.jsonl",
+    "configs/census/maintenance_application.json",
+    "configs/census/maintenance_refinement.json"
+  ],
+  "threads": 1
+}

@@ -1,0 +1,689 @@
+{
+ "_doc": "Contents of the CENSUS data archive on Zenodo. 'files' maps each archive file to its SHA-256 and is filled when the archive is published; 'members' lists every file inside, with its size and SHA-256 (exactly the records the figure and table scripts read, from their read logs, plus the frozen inputs a harness stage reads); 'items' says which inputs each figure, table and re-run reads (shipped / archive / download). Read by scripts/strata/fetch_data_archive.py --chapter census.",
+ "archive_files": {
+  "census_records.tar.gz": {
+   "bytes": 24693434,
+   "description": "the measurement records every CENSUS figure and table script reads, and the frozen curation-pilot protocol (results/census/)",
+   "files": 65
+  }
+ },
+ "files": {},
+ "items": [
+  {
+   "archive": [
+    "results/census/first_figures/"
+   ],
+   "command": "python scripts/census/figures/fig1_counted_object.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 1",
+   "script": "scripts/census/figures/fig1_counted_object.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/ceiling_series/",
+    "results/census/membership_baseline/",
+    "results/census/support_count/"
+   ],
+   "command": "python scripts/census/figures/fig2_maintenance_alternatives.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 2",
+   "script": "scripts/census/figures/fig2_maintenance_alternatives.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/exact_summary/",
+    "results/census/glcd_minimum/",
+    "results/census/support_count/"
+   ],
+   "command": "python scripts/census/figures/fig3_cofactor_exact.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 3",
+   "script": "scripts/census/figures/fig3_cofactor_exact.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/exact_biology_reduced/",
+    "results/census/exact_summary/",
+    "results/census/genome_closure/",
+    "results/census/glcd_minimum/",
+    "results/census/soundness_followup/",
+    "results/census/validation_campaign/",
+    "results/census/validation_summary/"
+   ],
+   "command": "python scripts/census/figures/fig4_thermo_sensitivity.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 4",
+   "script": "scripts/census/figures/fig4_thermo_sensitivity.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/ceiling_series/",
+    "results/census/maintenance_summary/",
+    "results/census/soundness_followup/"
+   ],
+   "command": "python scripts/census/figures/fig5_edd_requirement.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 5",
+   "script": "scripts/census/figures/fig5_edd_requirement.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/curation_pilot/"
+   ],
+   "command": "python scripts/census/figures/fig6_curation_pilot.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 6",
+   "script": "scripts/census/figures/fig6_curation_pilot.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/exact_biology_reduced/",
+    "results/census/exact_summary/",
+    "results/census/genome_closure/",
+    "results/census/glcd_minimum/",
+    "results/census/soundness_followup/",
+    "results/census/validation_campaign/",
+    "results/census/validation_summary/"
+   ],
+   "command": "python scripts/census/figures/fig7_search_verification.py --data-root data/archive",
+   "download": [],
+   "item": "Fig 7",
+   "script": "scripts/census/figures/fig7_search_verification.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/first_figures/",
+    "results/census/probe_transport/",
+    "results/census/soundness_replay/"
+   ],
+   "command": "python scripts/census/figures/figA_exact_closure.py --data-root data/archive",
+   "download": [],
+   "item": "Fig A (Additional file 1)",
+   "script": "scripts/census/figures/figA_exact_closure.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/method_pilot/",
+    "results/census/probe_transport/"
+   ],
+   "command": "python scripts/census/figures/figB_pipeline_coverage.py --data-root data/archive",
+   "download": [],
+   "item": "Fig B (Additional file 1)",
+   "script": "scripts/census/figures/figB_pipeline_coverage.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/method_pilot/",
+    "results/census/probe_transport/"
+   ],
+   "command": "python scripts/census/figures/figC_cost_object.py --data-root data/archive",
+   "download": [],
+   "item": "Fig C (Additional file 1)",
+   "script": "scripts/census/figures/figC_cost_object.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/method_pilot/",
+    "results/census/probe_transport/",
+    "results/census/soundness_replay/"
+   ],
+   "command": "python scripts/census/figures/figD_mechanisms.py --data-root data/archive",
+   "download": [],
+   "item": "Fig D (Additional file 1)",
+   "script": "scripts/census/figures/figD_mechanisms.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/organisms/",
+    "results/census/scale_series/"
+   ],
+   "command": "python scripts/census/figures/figE_scale_results.py --data-root data/archive",
+   "download": [],
+   "item": "Fig E (Additional file 1)",
+   "script": "scripts/census/figures/figE_scale_results.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/organism_prediction/",
+    "results/census/slack_sweep/"
+   ],
+   "command": "python scripts/census/figures/figF_slack_organism.py --data-root data/archive",
+   "download": [],
+   "item": "Fig F (Additional file 1)",
+   "script": "scripts/census/figures/figF_slack_organism.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/organisms/"
+   ],
+   "command": "python scripts/census/figures/figG_numerical_diagnostics.py --data-root data/archive",
+   "download": [],
+   "item": "Fig G (Additional file 1)",
+   "script": "scripts/census/figures/figG_numerical_diagnostics.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/union_direct/"
+   ],
+   "command": "python scripts/census/figures/figH_direct_union.py --data-root data/archive",
+   "download": [],
+   "item": "Fig H (Additional file 1)",
+   "script": "scripts/census/figures/figH_direct_union.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/union_thermo/"
+   ],
+   "command": "python scripts/census/figures/figI_union_thermo.py --data-root data/archive",
+   "download": [],
+   "item": "Fig I (Additional file 1)",
+   "script": "scripts/census/figures/figI_union_thermo.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/participation_study/"
+   ],
+   "command": "python scripts/census/figures/figJ_numerical_robustness.py --data-root data/archive",
+   "download": [],
+   "item": "Fig J (Additional file 1)",
+   "script": "scripts/census/figures/figJ_numerical_robustness.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/participation_study/"
+   ],
+   "command": "python scripts/census/figures/figK_union_comparison.py --data-root data/archive",
+   "download": [],
+   "item": "Fig K (Additional file 1)",
+   "script": "scripts/census/figures/figK_union_comparison.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/participation_study/"
+   ],
+   "command": "python scripts/census/figures/figL_whole_network_tasks.py --data-root data/archive",
+   "download": [],
+   "item": "Fig L (Additional file 1)",
+   "script": "scripts/census/figures/figL_whole_network_tasks.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/participation_followup/"
+   ],
+   "command": "python scripts/census/figures/figM_counterexample.py --data-root data/archive",
+   "download": [],
+   "item": "Fig M (Additional file 1)",
+   "script": "scripts/census/figures/figM_counterexample.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/participation_followup/"
+   ],
+   "command": "python scripts/census/figures/figN_cofactor_routes.py --data-root data/archive",
+   "download": [],
+   "item": "Fig N (Additional file 1)",
+   "script": "scripts/census/figures/figN_cofactor_routes.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/census/maintenance_summary/"
+   ],
+   "command": "python scripts/census/figures/tableA_maintenance_unions.py --data-root data/archive",
+   "download": [],
+   "item": "Table A (Additional file 1)",
+   "script": "scripts/census/figures/tableA_maintenance_unions.py",
+   "shipped": []
+  },
+  {
+   "archive": [],
+   "download": [],
+   "item": "Method runs (Figs 1-2, A-N, Table A records)",
+   "note": "see scripts/census/method/README.md",
+   "script": null,
+   "shipped": [
+    "configs/census/",
+    "models/e_coli/iML1515/model.json",
+    "models/pseudomonas/iJN1462/model.xml"
+   ]
+  },
+  {
+   "archive": [],
+   "download": [],
+   "item": "Exact certification (Figs 3, 4, 7, M records)",
+   "note": "see scripts/census/exact/README.md",
+   "script": null,
+   "shipped": [
+    "configs/census/",
+    "docs/census/TOOLCHAIN.md"
+   ]
+  },
+  {
+   "archive": [
+    "results/census/curation_pilot/frozen_protocol.json",
+    "results/census/curation_pilot/frozen_protocol.sha256"
+   ],
+   "download": [],
+   "item": "Curation pilot (Fig 6, Tables 2, G-K records)",
+   "note": "see scripts/census/curation/README.md",
+   "script": null,
+   "shipped": [
+    "docs/census/curation_pilot_protocol.md",
+    "models/pseudomonas/iJN1462/model.xml"
+   ]
+  }
+ ],
+ "members": [
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 173585,
+   "path": "results/census/ceiling_series/summary.json",
+   "sha256": "effc8fcf69dd7b7f2ab209ef8c1de45f3761413ebc8ad39635db29396b2cecbb"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 4523,
+   "path": "results/census/organism_prediction/t17_organism_prediction_internal.json",
+   "sha256": "3a4716ac2c3afd3887b66bff3ea35e65db48d5c6d855ef92949e3276e4ab505b"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 4069,
+   "path": "results/census/organism_prediction/t17_organism_prediction_uptake.json",
+   "sha256": "aba751c0ffaeb2b1da892da06e0d151aedd7aa3d658fe15c350c3fa7f943feba"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 16221,
+   "path": "results/census/organisms/t11_organism_calibration_poolB.json",
+   "sha256": "53527734ee3fd8258f285e9d180a8eb914100a97dd41e899760b8ce55d282954"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 5891,
+   "path": "results/census/organisms/t12_growth_diagnosis_iJN1462.json",
+   "sha256": "bbefa45fbf201994a734c5b081df8951c96590c126d20b119005c3bdd47e3f66"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 5000,
+   "path": "results/census/organisms/t13_gap_probe_iML1515_fba_B.json",
+   "sha256": "5a2caece32cf2aa5819f37ed342b9bbaf90727b81e1f7da9e69bf2165f5dab76"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 2903,
+   "path": "results/census/organisms/t14_zstar_audit_iML1515_fba_B.json",
+   "sha256": "5738f1af98ade89efd55cf66b26a7448803741fbb07705411c093d6ade799bb3"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 4325,
+   "path": "results/census/method_pilot/decision_rule.json",
+   "sha256": "00aae8ee601430689fcaabe2054a91288ee3ac05f80ff9abd615402857e3ca6a"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 83662,
+   "path": "results/census/method_pilot/t3_calibration.json",
+   "sha256": "5b3106525742338921d2542906487567152c442fdb344ae87afcfd9a84c6ff20"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 106986,
+   "path": "results/census/method_pilot/t8_certified_pilot.json",
+   "sha256": "e2e51d452df14b60f8a6306e663872e3267dee5422a2929ea8a0819527cac9c6"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 63293,
+   "path": "results/census/scale_series/t15_scale_ladder.json",
+   "sha256": "9abf3a362cb6fdc0d18d8f53c938f90e1153f69af96a9fceedefe180295bb833"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 7151,
+   "path": "results/census/slack_sweep/t16_slack_sweep.json",
+   "sha256": "76538a35c426ce4e22cd6679d7c2cebbba17f537c215afb563908861ff31190d"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 236841,
+   "path": "results/census/curation_pilot/frozen_protocol.json",
+   "sha256": "ac46b87e3fb0692d79e6933d5c491a9212f15e1e2c89be8c1d2ab95291374891"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 87,
+   "path": "results/census/curation_pilot/frozen_protocol.sha256",
+   "sha256": "82647490f45a7dd987e522c5f26092c4e732a94d005f9e8d17484501f3b9d7e3"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 3371,
+   "path": "results/census/curation_pilot/heldout/eval/decision_condition4.json",
+   "sha256": "4f72d53ff3765a41df8b44ca6bbf97d4022323faae9e9298150e941048679f07"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 935949,
+   "path": "results/census/curation_pilot/heldout/eval/putida_model_blind_random/results.json",
+   "sha256": "7fa193bd754a1ec518b0fe59b171ca9f138d32310bb1d96684cca84c1e8103b0"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 22262,
+   "path": "results/census/curation_pilot/heldout/eval/summary_blind.json",
+   "sha256": "b86c4c6e6973567958e0ae97df9c78c068cea25574c1a88b051cf87909477924"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 90,
+   "path": "results/census/curation_pilot/minimum-retry/pp_proB/logs/min_refute_C21_retry_cvc5.log",
+   "sha256": "462cb69c28e2e39e36da60e7d96ed04ca7dc3bbd6af16c71d66ba6c2f44079fa"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 927338,
+   "path": "results/census/curation_pilot/summarize/summary.json",
+   "sha256": "e21605ca245ec08cc97df74735e4d8f5b6c17debb71b71b6611e304b23ee0476"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 241544,
+   "path": "results/census/exact_biology_reduced/frozen/glcd_unavailable.json.gz",
+   "sha256": "ac06c7c6c9846ef75b073da44e52682654649f6199d0485e763a208b7aea06ee"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 7648,
+   "path": "results/census/exact_summary/queries.tsv",
+   "sha256": "a6201a48b7306c4d8c2c9c4e52952f4d8c6d951512d41b606d40a25678f16911"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 56110,
+   "path": "results/census/exact_summary/summary.json",
+   "sha256": "dcf100dcc9e772af01abfca67a3ec4a128702e2083013cc7b67a3cd2a33a806e"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 191178,
+   "path": "results/census/first_figures/exact_reference/exact_controls.json",
+   "sha256": "38a10688b1e2619232b32acf5e383b4c2e202a6b082b54c0b46b8bb97fdc7202"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 12607,
+   "path": "results/census/first_figures/exact_reference/ijn1462_carbon_subset_reference.json",
+   "sha256": "b287c912e1681562c9b65a2bd593cfab4f8c6d8967defbc247eff9bc40c391e4"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 177783,
+   "path": "results/census/first_figures/exact_reference/ijn1462_subset_reference.json",
+   "sha256": "ea4d8cb7ae1e1cc7c98893b08584f6a9397f1e4aa89ee2d1613315052e75aea4"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 17363,
+   "path": "results/census/genome_closure/summary.json",
+   "sha256": "e47e2866ffb75fa173f198aede30f600dd91ea1d4388966310668186dc475bae"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 15445,
+   "path": "results/census/glcd_minimum/protocol.json",
+   "sha256": "2d53e26cba2de363d96fbb8706cec1f52de32711038dc48bcc6dfc40cfa00fb5"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 5187,
+   "path": "results/census/glcd_minimum/summary.json",
+   "sha256": "fea37319b78ecec7dfbb20f3e83d2d7450772b37ee43ee83b6dda833df213d46"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 57929,
+   "path": "results/census/membership_baseline/summary.json",
+   "sha256": "f873deb2f48453bc8a7f1e0bf7d84057a41f7b1faa319f3942b7f9726e12db97"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 237440,
+   "path": "results/census/maintenance_summary/summary.json",
+   "sha256": "416eb72af7570e8132009d0a2dbf79c5f736f3bd03e49d1a197973fc12f202f1"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 5573,
+   "path": "results/census/probe_transport/arm_cost_table.json",
+   "sha256": "558f71488d8051a0411e2b68a30391d0cc59b4c391ebf63c8a1fec5a48b0a88d"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 3201,
+   "path": "results/census/probe_transport/certified_flag_audit.json",
+   "sha256": "a002a7acedad38ffc1152653aafa9848b5e8da65e91d5e05a2cc12b29c9dffba"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 3533,
+   "path": "results/census/probe_transport/redundancy_check.json",
+   "sha256": "782b755bf938ff2d47b5a2055db7e171f2108cf0fa7369397063df8a6c3e8beb"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 25381,
+   "path": "results/census/probe_transport/strategy_candidates_v2.json",
+   "sha256": "9c45c3f694f21a4936ddedb085a38a2125150edf6cfa71f465ca47f080dfb4dc"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 5330,
+   "path": "results/census/probe_transport/supports_semantics.json",
+   "sha256": "cefeb61fef48e3f64454b9cf0dec64d6ad8fb5797f6577aadfda680c3376b83d"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 4113,
+   "path": "results/census/probe_transport/t4_eligibility_matrix.tsv",
+   "sha256": "dcde9342b4b6e2fe386045a90e331aaf329a4eeeb207c845085d669392cec113"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 583,
+   "path": "results/census/probe_transport/t4_scan_seed_panel.tsv",
+   "sha256": "223701da0360a07534bf4f04f4da56dc44245959dc3564658baa526d5685d1fa"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 5496,
+   "path": "results/census/probe_transport/terminal_states.json",
+   "sha256": "abcc964af49047d22fc29fed7c40ae201cb99dcec7ed46a608b399a930818076"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 8152,
+   "path": "results/census/probe_transport/threshold_precision.json",
+   "sha256": "f5f710833b1f1743a612272189efb0b49602b2b14ea256841157af3bfdee2cf5"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 11818679,
+   "path": "results/census/participation_study/summary.json",
+   "sha256": "a74727f2c4baad7ca1bfee42c17652f0ffeb472686c843cbe010ac73ddf551f0"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 8295,
+   "path": "results/census/participation_followup/brave_comparison.tsv",
+   "sha256": "1eee1af005d1165b9d32e516673abc355b9921caf7cfa41394255980fa63afc5"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 635870,
+   "path": "results/census/participation_followup/summary.json",
+   "sha256": "2d62a4b68a2b6761586e2eb55c14e30a3e3ec1838440872b28a2b52a3c2bd8cd"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 971,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s0_census_expansion_uncapped_B120.json.gz",
+   "sha256": "7347dd68f4cb731cde80a1ffcda91f9a1c75c3eff72cc5be7383ffcd545decb3"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 973,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s0_census_expansion_uncapped_B30.json.gz",
+   "sha256": "a410afac85af0d564af9d03bdb909c2f4e01ad6fe4c6ec1d41f1103519d463c7"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 983,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s0_census_expansion_uncapped_B60.json.gz",
+   "sha256": "3a07314cee7f5b3d35edbf1c7eaf8bfcb4f6f06793660cd8283289ff44474c20"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 932,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s0_clingo_lpx_brave_B120.json.gz",
+   "sha256": "5c149213254a2ab2af2d0eb18cd864e935ef5bc9b8679fb422401d2cd776ee76"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 935,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s0_clingo_lpx_brave_B30.json.gz",
+   "sha256": "70aeb954b94a75734f6d14da39c603b45166ca237fb2bf327d9948a2d1599995"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 945,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s0_clingo_lpx_brave_B60.json.gz",
+   "sha256": "6393eadf0851eb8809f01149e92097d2b60ce48bace1a97036c90f8102dcf443"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 940,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s1_census_expansion_uncapped_B120.json.gz",
+   "sha256": "2b1228bbcf40973cbbb700486485512b66ddf24e7d82014c8295724d6d87a6d4"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 935,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s1_census_expansion_uncapped_B30.json.gz",
+   "sha256": "d4ead6e4d928124c4f70ca6b069ebe40aec7ab4831fb2a4467a6674911b69955"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 990,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s1_census_expansion_uncapped_B60.json.gz",
+   "sha256": "ee55387fb5b46a5b49faa48846a51022f6c0629a61aa05c52fa61366f6b3841d"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 933,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s1_clingo_lpx_brave_B120.json.gz",
+   "sha256": "e84d036f9bf0de79fb4901ab34d09bc70cd046a6d8e4a74a74f7080714cdd24d"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 897,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s1_clingo_lpx_brave_B30.json.gz",
+   "sha256": "6af0e7e885e33af11d45ee9f0fcd097140318fd9c27e8e4ff0d5d3742a844dbc"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 947,
+   "path": "results/census/soundness_followup/C_brave_vs_expansion/targets/core_fba_C34_s1_clingo_lpx_brave_B60.json.gz",
+   "sha256": "75b738cfef69dec949f887cb5cc90624d0beb72fd6ff3e8ad7c428cecdcdc5be"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 174979,
+   "path": "results/census/soundness_followup/summary.json",
+   "sha256": "9ac75c2bea92637dc6ddded27e6c7aced199e47bdb2ef20860b38c5390d1e0b3"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 1449,
+   "path": "results/census/soundness_replay/case_inventory.tsv",
+   "sha256": "c8a1f94501834044ccdd40d395236e7631ea98aed7807cf222e720f11e3482aa"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 1144990,
+   "path": "results/census/soundness_replay/runs/replay_common_profile.json",
+   "sha256": "4e6473e205afd7b988d38299dc775c212c24e0eead8ca85f6c356476c4645ad3"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 2164,
+   "path": "results/census/soundness_replay/scan_probe_diagnosis_EX_2dhglcn_e_seed2.json",
+   "sha256": "50a098b1c6cf78dc7b50a8ec5478d4f580a12fcb6b95779a832f81df8e5642af"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 2164,
+   "path": "results/census/soundness_replay/scan_probe_diagnosis_EX_glc__D_e_seed1.json",
+   "sha256": "1a8a98548e54368d56d86b42addec90129fa80a10abbd390e10f4e3bb5200e1b"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 8515,
+   "path": "results/census/support_count/scheduler_state.json",
+   "sha256": "8a5ce039f4afadb738e993af6361133865057388e5c0f86ef137438f4200cf5b"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 366911,
+   "path": "results/census/support_count/summary.json",
+   "sha256": "6088c61c063e82548108d4d771ee356b568b266b71c62bfaa3f4c062deaab1b7"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 3822646,
+   "path": "results/census/union_direct/qualification_report.json",
+   "sha256": "3cbfd16ea2055db5e89f6cb6751141a6fd80a4a4c569c6732b15d84b15466c2f"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 437465,
+   "path": "results/census/union_thermo/summary.json",
+   "sha256": "7f5ac5d38ccc7a361f064c66ffbc6c6b512c22ff7d9c57c3465a219a97c5b647"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 338758,
+   "path": "results/census/validation_campaign/summary.json",
+   "sha256": "04e41ef16449fff6eb7a4bf9e5f32894f029a698de5fb6c3d2c026418d187f6c"
+  },
+  {
+   "archive_file": "census_records.tar.gz",
+   "bytes": 2234025,
+   "path": "results/census/validation_summary/summary.json",
+   "sha256": "bb7f189014455b43f12bd1efc6dc15b700dad67d2e70b9c323f7651870218451"
+  }
+ ],
+ "record": "[Zenodo DOI pending]"
+}

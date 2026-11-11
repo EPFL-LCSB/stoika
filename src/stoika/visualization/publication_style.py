@@ -8,8 +8,8 @@ by notebooks under ``scripts/`` or ``notebooks/`` land on the page already in
 camera-ready form: consistent fonts, clean spines, outward ticks, legends
 outside the plot area, and a colorblind-safe paper-friendly palette.
 
-The style targets Nature / Cell / PLOS-family conventions but is generic
-enough for any high-impact journal. See ``docs/figure_style_guide.md`` for the
+The style follows common journal figure conventions and is generic
+enough for any journal. See ``docs/figure_style_guide.md`` for the
 full specification.
 
 Usage

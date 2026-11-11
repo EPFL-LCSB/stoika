@@ -1,0 +1,199 @@
+{
+  "phase_id": "census_first_figures_2026_09_11",
+  "case_id": "iJN1462_carbon",
+  "frozen_utc": "2026-09-11T15:07:40Z",
+  "derivation_rule": ", fixed before any support outcome was observed\n-----------------------------------------------------------------\nB2  = the mineral background of case 1, plus ammonium and oxygen at their\n      shipped bounds, so nitrogen and oxygen are NOT a choice here.  The nine\n      exchanges the shipped file leaves open at -1000 (decanones, nonanone,\n      undecanone, phosphinothricin and methionine-sulfoximine derivatives) are\n      CLOSED: they appear in neither the published iM9 nor the published iLB\n      medium definition, so leaving them open would hand the model nine\n      substrates the study never declared.\nJ2  = D-glucose, plus the first eleven entries -- in ASCENDING METABOLITE-ID\n      ORDER, which is a property of the registry and not of any outcome -- of\n      Table S2 sheet 'Carbon Sources Data' that the source lists with a\n      non-zero normalised growth rate and that resolve to an exchange reaction\n      in the model.\nBound: every counted carbon exchange is opened at -6.3 mmol/gDW/h, the source's\n      own glucose uptake bound.  Table S2 gives NO uptake bound for any\n      alternative substrate, and Appendix S1 never states the bound used when a\n      candidate replaced glucose, so this is an EXPLICIT EQUAL-MOLAR SCENARIO,\n      disclosed as a modelling choice and not a measured rate.  It favours\n      substrates with more carbon per molecule; an equal-carbon variant is a\n      stated alternative that this phase does not run.\n\n    python scripts/census/run_carbon_source_case.py qualify\n    python scripts/census/run_carbon_source_case.py run",
+  "source_registry": {
+    "file": "data/census/raw/iJN1462/EMI-22-255-s005.xlsx",
+    "sheet": "Carbon Sources Data",
+    "rows_with_nonzero_normalised_growth_rate": 221,
+    "unresolved_to_an_exchange": [
+      "2ameph"
+    ],
+    "n_unresolved": 1
+  },
+  "counted_universe": [
+    "EX_glc__D_e",
+    "EX_12dgr160_e",
+    "EX_12dgr180_e",
+    "EX_13dampp_e",
+    "EX_15dap_e",
+    "EX_1ag160_e",
+    "EX_1ag180_e",
+    "EX_1ag181d9_e",
+    "EX_1ag182d9d12_e",
+    "EX_25dkglcn_e",
+    "EX_26dap__M_e",
+    "EX_2dhglcn_e"
+  ],
+  "n_counted": 12,
+  "counted_detail": [
+    {
+      "exchange_id": "EX_glc__D_e",
+      "table_met_id": "glc_D",
+      "table_name": "D-Glucose",
+      "uptake_bound": -6.3,
+      "bound_source": "the source's own shipped bound"
+    },
+    {
+      "exchange_id": "EX_12dgr160_e",
+      "table_met_id": "12dgr160",
+      "table_name": "1-2-Diacyl-sn-glycerol-dihexadecanoyl-n-C160-",
+      "n_carbons": 35,
+      "source_normalised_growth_rate": 0.2057,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_12dgr180_e",
+      "table_met_id": "12dgr180",
+      "table_name": "1-2-Diacyl-sn-glycerol-dioctadecanoyl-n-C180-",
+      "n_carbons": 39,
+      "source_normalised_growth_rate": 0.2067,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_13dampp_e",
+      "table_met_id": "13dampp",
+      "table_name": "1-3-Diaminopropane",
+      "n_carbons": 3,
+      "source_normalised_growth_rate": 0.1488,
+      "source_growth_in_vivo": "No tested",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_15dap_e",
+      "table_met_id": "15dap",
+      "table_name": "1-5-Diaminopentane",
+      "n_carbons": 5,
+      "source_normalised_growth_rate": 0.1902,
+      "source_growth_in_vivo": "No tested",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_1ag160_e",
+      "table_met_id": "1ag160",
+      "table_name": "1-Acyl-sn-glycerol-hexadecanoate-",
+      "n_carbons": 19,
+      "source_normalised_growth_rate": 0.2056,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_1ag180_e",
+      "table_met_id": "1ag180",
+      "table_name": "1-Acyl-sn-glycerol-octadecanoate-",
+      "n_carbons": 21,
+      "source_normalised_growth_rate": 0.2066,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_1ag181d9_e",
+      "table_met_id": "1ag181d9",
+      "table_name": "1-Acyl-sn-glycerol-nC181d9-",
+      "n_carbons": 21,
+      "source_normalised_growth_rate": 0.2045,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_1ag182d9d12_e",
+      "table_met_id": "1ag182d9d12",
+      "table_name": "1-Acyl-sn-glycerol-nC182d9d12-",
+      "n_carbons": 21,
+      "source_normalised_growth_rate": 0.2007,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_25dkglcn_e",
+      "table_met_id": "25dkglcn",
+      "table_name": "2,5-diketo-D-gluconate",
+      "n_carbons": 6,
+      "source_normalised_growth_rate": 0.1293,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_26dap__M_e",
+      "table_met_id": "26dap_M",
+      "table_name": "meso-2-6-Diaminoheptanedioate",
+      "n_carbons": 7,
+      "source_normalised_growth_rate": 0.1385,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    },
+    {
+      "exchange_id": "EX_2dhglcn_e",
+      "table_met_id": "2dhglcn",
+      "table_name": "2-Dehydro-D-gluconate",
+      "n_carbons": 6,
+      "source_normalised_growth_rate": 0.1447,
+      "source_growth_in_vivo": "Validated",
+      "uptake_bound": -6.3,
+      "bound_source": "EQUAL-MOLAR SCENARIO (declared)"
+    }
+  ],
+  "closed_undeclared_open_exchanges": [
+    "EX_acmtsoxin_e",
+    "EX_acpptrn_e",
+    "EX_d2one_e",
+    "EX_d3one_e",
+    "EX_d4one_e",
+    "EX_mtsoxin_e",
+    "EX_n2one_e",
+    "EX_pptrn_e",
+    "EX_und2one_e"
+  ],
+  "closed_reason": "open at -1000 in the shipped file but named in neither the published iM9 (Appendix S1 section 7) nor the published iLB (section 6) medium",
+  "element_background": [
+    "EX_nh4_e",
+    "EX_o2_e"
+  ],
+  "uptake_bound_disclosure": "Table S2 gives growth/no-growth and a normalised SIMULATED growth rate, and no uptake bound in mmol/gDW/h for any substrate; Appendix S1 never states the bound used when a candidate replaced glucose.  -6.3 is therefore a declared equal-molar scenario.",
+  "mu_ref": 5.542027168186585,
+  "growth_fraction": 0.1,
+  "requirement": {
+    "reaction": "BiomassKT2440_WT3",
+    "lower_bound": 0.5542027168186585
+  },
+  "single_substrate_growth": {
+    "EX_glc__D_e": 0.6156314897517737,
+    "EX_12dgr160_e": 2.8184453342798244,
+    "EX_12dgr180_e": 2.818445334279809,
+    "EX_13dampp_e": 0.2848087947599005,
+    "EX_15dap_e": 0.6080128058581273,
+    "EX_1ag160_e": 2.506544590069888,
+    "EX_1ag180_e": 2.783958480985012,
+    "EX_1ag181d9_e": 2.756217091901709,
+    "EX_1ag182d9d12_e": 2.7057470462434328,
+    "EX_25dkglcn_e": 0.4873984877740545,
+    "EX_26dap__M_e": 0.6248703489403895,
+    "EX_2dhglcn_e": 0.5586390444233928
+  },
+  "single_substrate_note": "recorded for the record only; a candidate is NOT dropped for failing this test, because combinations can matter",
+  "solver_param_readback": {
+    "FeasibilityTol": 1e-09,
+    "OptimalityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "MIPGap": 0.0,
+    "MIPGapAbs": 0.0,
+    "Threads": 1,
+    "Seed": 0,
+    "Presolve": 0,
+    "NumericFocus": 0,
+    "TimeLimit": 120.0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "phase_id": "census_numerical_qualification_20261004",
+  "call_cap": 40,
+  "wall_cap_sec": 1800,
+  "query_sec": 15,
+  "threads": 1,
+  "model": "results/census/participation_study/counterexample/acetate_lysine_C39_expansion.lp",
+  "point": "results/census/participation_study/counterexample/feasible_counterexample.sol",
+  "profiles": [
+    {"id": "lp_primal", "relax": true, "method": 0, "scale_flag": -1},
+    {"id": "lp_dual", "relax": true, "method": 1, "scale_flag": -1},
+    {"id": "lp_barrier", "relax": true, "method": 2, "scale_flag": -1},
+    {"id": "lp_primal_unscaled", "relax": true, "method": 0, "scale_flag": 0},
+    {"id": "lp_dual_unscaled", "relax": true, "method": 1, "scale_flag": 0},
+    {"id": "lp_barrier_unscaled", "relax": true, "method": 2, "scale_flag": 0},
+    {"id": "mip_primal", "relax": false, "method": 0, "scale_flag": -1},
+    {"id": "mip_barrier", "relax": false, "method": 2, "scale_flag": -1},
+    {"id": "mip_primal_unscaled", "relax": false, "method": 0, "scale_flag": 0}
+  ],
+  "acceptance": "Full native primal audit for positive solutions. Independently exact-check any available LP Farkas ray. A feasible root LP does not certify a mixed-integer minimum or exclusion. No profile is generally qualified by one passing diagnostic."
+}

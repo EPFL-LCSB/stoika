@@ -670,6 +670,14 @@ class GurobiInterface(SolverInterface):
             "n_bin": None,
             "n_constrs": None,
             "obj": None,
+            # The BOUND, not just the incumbent.  Without it a trace cannot
+            # say how far from optimal a time-limited solve stopped, which is
+            # the difference between "a longer limit would close this" and "a
+            # longer limit is wasted" -- and, on a `status="optimal"` record,
+            # it is what makes an INVALID bound visible at all.  The interface
+            # already retrieves ObjBound below; it simply was not written here.
+            "best_bound": None,
+            "mip_gap_abs": None,
         }
         for key, attr in (
             ("gurobi_runtime", "Runtime"),
@@ -685,6 +693,12 @@ class GurobiInterface(SolverInterface):
         rec["is_mip"] = None if rec["is_mip"] is None else bool(rec["is_mip"])
         if solution is not None and solution.objective_value is not None:
             rec["obj"] = float(solution.objective_value)
+        try:
+            rec["best_bound"] = float(gm.ObjBound)
+        except Exception:  # noqa: BLE001, S110 — undefined without an incumbent
+            pass
+        if rec["obj"] is not None and rec["best_bound"] is not None:
+            rec["mip_gap_abs"] = abs(rec["best_bound"] - rec["obj"])
 
         path = os.path.join(trace_dir, f"milp_trace_{os.getpid()}.jsonl")
         os.makedirs(trace_dir, exist_ok=True)

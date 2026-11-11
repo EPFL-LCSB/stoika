@@ -1,0 +1,30 @@
+{
+  "phase_id": "census_plos_application_refinement_20261005",
+  "call_cap": 220,
+  "wall_cap_sec": 14400,
+  "threads": 1,
+  "tasks": ["maintenance", "pyruvate_export"],
+  "layers": ["fba", "loopless"],
+  "epsilon": 1e-7,
+  "sensitivity_epsilon": 1e-6,
+  "native_atpm": 0.92,
+  "solver_sec": 90,
+  "checker_sec": 360,
+  "max_minimum_queries": 6,
+  "max_support_extensions": 48,
+  "maintenance_sensitivity_ceilings": [10, 11, 16],
+  "initial_bounds": {
+    "maintenance_fba": {"lower": 10, "upper": 10},
+    "maintenance_loopless": {"lower": 10, "upper": 10},
+    "pyruvate_export_fba": {"lower": 17, "upper": 23},
+    "pyruvate_export_loopless": {"lower": 17, "upper": 23}
+  },
+  "initial_bounds_basis": "Independent parent reanalysis: maintenance minimum 10 in both layers; full-family residual refutations establish empty pyruvate families at ceiling 16; complete parent points provide upper bounds 23. The combined reanalysis must verify every inherited bound and physical projection.",
+  "minimum_policy": "Focused FBA bisection with a fresh bounded budget. Loopless lower bounds inherit only through independently checked physical-family inclusion; loopless upper bounds require complete audited extensions. Unknown statuses do not improve lower bounds.",
+  "decision_policy": "Query EDD presence and EDD=0 at each task's current witnessed upper ceiling and one additional slot. Distinguish nonempty budget-required, excluded, optional, empty and unresolved states. Neither support conditioning nor a candidate-family exclusion implies genome-wide gene essentiality.",
+  "full_family_policy": "Extend the retained unrestricted EDD-free FBA supports with loopless separating energies. Positive certificates must be checked against every nonzero full-native internal reaction; negatives apply only to the chosen support.",
+  "sensitivity_policy": "Reaudit complete maintenance points at 1e-6. Query missing participants in selected existing supports, requiring the participant explicitly. Higher-floor outer bounds inherit only from valid weaker-floor parent exclusions, and closure requires complete higher-floor witness coverage.",
+  "continuation_policy": "Preserve the original 30-second phase, including all timeouts and unfinished proofs. This separately frozen 90-second phase sharpens biological task decisions; it is not a replacement performance benchmark.",
+  "negative_policy": "Matching exact Z3/cvc5 UNSAT plus a complete externally checked query-bound CPC refutation. Preserve failures, construction costs and hard process deadlines.",
+  "release_policy": "Canonical results/census, scripts/census, figures/census and thesis/03-census destinations. No external submission or deposition in this phase. Earlier sealed releases remain unchanged."
+}

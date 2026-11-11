@@ -1,0 +1,106 @@
+{
+    "name": "shewanella_minimal",
+    "description": "Lactate minimal medium for Shewanella oneidensis MR-1 (model iSO783, models/shewanella/iSO783.xml). Composition follows the defined 'modified M1' medium of the iSO783 publication (Pinchuk et al., PLoS Comput Biol 6(6):e1000822, 2010) - NH4Cl, NaH2PO4, NaCl, MgCl2, KCl, CaCl2 plus Wolfe's mineral solution - with D-lactate as the single carbon and energy source and O2 as the sole electron acceptor. This is the low-degeneracy pole of a minimal/rich contrast: exactly one organic substrate is offered, so alternative carbon-routing options are as few as the network allows. All bounds use the legacy LPAREN/RPAREN exchange-ID style that iSO783 actually carries. Uptake-available components are given lower_bound = -100.0 and upper_bound = 0.0; H2O, CO2 and H+ are bidirectional (-100.0, 100.0). The -100 is deliberately permissive ('model-centric'): bounds are open so that stoichiometry and thermodynamics determine the achievable physiology rather than a transport ceiling baked into the medium definition. Components not listed keep the workflow default (closed to uptake, free to secrete). See shewanella_minimal_doc.md for sources, the component table, and the unmapped components.",
+    "exchange_constraints": [
+        {
+            "reaction_id": "EX_lac__D_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_o2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_nh4_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_pi_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_so4_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_na1_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_cl_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_k_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_mg2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_ca2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_fe2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_mn2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_cobalt2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_cu2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_ni2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_mobd_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_wo4_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_h2o_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 100.0
+        },
+        {
+            "reaction_id": "EX_co2_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 100.0
+        },
+        {
+            "reaction_id": "EX_h_LPAREN_e_RPAREN_",
+            "lower_bound": -100.0,
+            "upper_bound": 100.0
+        }
+    ]
+}

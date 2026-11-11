@@ -29,3 +29,14 @@ the records the cohort policy names here.
 
 Total: 1217.1 MB unpacked. `docs/strata/README.md` lists, for every
 figure and table, the command and the inputs it reads.
+
+## CENSUS
+
+The CENSUS records unpack into the same folder (`results/census/...`):
+
+```bash
+python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+```
+
+Its manifest is `scripts/census/data_archive_manifest.json`; what it holds,
+and the folder names the records use inside, are in `docs/census/DATA.md`.

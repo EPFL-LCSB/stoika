@@ -1,0 +1,32 @@
+{
+  "phase_id": "census_exact_biology_20261004b",
+  "call_cap": 600,
+  "wall_cap_sec": 7200,
+  "threads": 1,
+  "query_sec": 30,
+  "checker_sec": 60,
+  "max_union_queries": 32,
+  "epsilon": 1e-7,
+  "absolute_ceilings": [10, 11, 15, 16],
+  "contexts": ["native", "glcd_unavailable"],
+  "source_phase": "results/census/cofactor_union",
+  "annotation_model": "models/e_coli/iML1515/model.json",
+  "qualification_phase": "results/census/rational_qualification_final",
+  "candidate_subsystems": [
+    "Glycolysis/Gluconeogenesis", "Pentose Phosphate Pathway", "Citric Acid Cycle",
+    "Pyruvate Metabolism", "Oxidative Phosphorylation", "Anaplerotic Reactions",
+    "Glyoxylate Metabolism", "Methylglyoxal Metabolism"
+  ],
+  "candidate_extra_reactions": ["ATPM", "DHAPT"],
+  "candidate_transports": [
+    "GLCtex_copy1", "GLCtex_copy2", "GLCptspp", "GLCt2pp", "GLCabcpp", "GLCNtex",
+    "D_LACtex", "D_LACt2pp", "L_LACtex", "L_LACt2rpp", "PYRtex", "PYRt2rpp",
+    "ACtex", "ACt2rpp", "FORtex", "FORt2pp", "FORtppi", "ETOHtex", "ETOHtrpp",
+    "CO2tex", "CO2tpp", "O2tex", "O2tpp", "H2Otex", "H2Otpp", "Htex", "H2tex", "H2tpp"
+  ],
+  "family_policy": "Keep every native FBA base row and original counted identity; fix all counted reactions outside the predeclared annotation/transport pool to zero. Keep the native medium, ATP requirement, all other bounds, and the declared GLCDpp availability variant. These restrictions define a different, curated family and never certify the unrestricted genome.",
+  "negative_policy": "Require matching UNSAT decisions from independently compiled Z3 and cvc5 exact rational queries, plus an Ethos-checked CPC refutation tied to the saved cvc5 query, with no trusted steps. Preserve unknowns and rejected proofs without exclusions.",
+  "minimum_policy": "Obtain a rational point on the previously audited feasible support, then binary-search absolute cardinality ceilings. Only qualified negatives advance the lower bound; exact full-row-audited positives improve the upper bound. No network enumeration.",
+  "union_policy": "Ask directly whether any as-yet-unwitnessed counted reaction can participate at the fixed absolute ceiling. Accumulate exact witnesses; close only on a qualified negative. The remaining literal-bound-admissible candidates remain in the outer set after interruption.",
+  "coefficient_scope": "Exact binary rational interpretation of frozen IEEE coefficients, bounds and epsilon. This does not imply exact biological measurements or physiological use."
+}

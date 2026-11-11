@@ -1,0 +1,25 @@
+{
+  "phase_id": "census_first_figures_2026_09_11",
+  "numerical_policy": {
+    "feasibility_tol": 1e-09,
+    "optimality_tol": 1e-09,
+    "integrality_tol": 1e-09,
+    "mip_gap": 0.0,
+    "mip_gap_abs": 0.0,
+    "threads": 1,
+    "seed": 0,
+    "presolve": 0,
+    "numeric_focus": 0,
+    "activity_eps": 1e-07,
+    "output_flag": 0
+  },
+  "call_cap": 12000,
+  "wall_cap_sec": 21600,
+  "ordinary_subsolve_cap_sec": 30.0,
+  "marked_long_call_cap_sec": 120.0,
+  "n_marked_long_calls_allowed": 24,
+  "method_budget_sec": 300.0,
+  "reference_wall_ceiling_sec": 5400,
+  "primary_comparison": "one solver thread, one method worker",
+  "frozen_utc": "2026-09-11T14:55:44Z"
+}

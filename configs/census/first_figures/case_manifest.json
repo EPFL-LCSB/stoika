@@ -1,0 +1,298 @@
+{
+  "phase_id": "census_first_figures_2026_09_11",
+  "frozen_utc": "2026-09-11T14:55:44Z",
+  "model": {
+    "model_id": "iJN1462",
+    "working_file": "models/pseudomonas/iJN1462/model.xml",
+    "n_reactions": 2929,
+    "n_metabolites": 2155,
+    "n_exchange_like": 381,
+    "n_shipped_open_uptake": 34,
+    "objective_reaction": "BiomassKT2440_WT3",
+    "maintenance": {
+      "id": "ATPM",
+      "lb": 0.92,
+      "ub": 0.92
+    }
+  },
+  "exchange_sign_convention": "negative flux == uptake (every open exchange writes the metabolite with coefficient -1)",
+  "exchange_sign_exceptions": [],
+  "counted_universe_rule": "every exchange with a shipped lower_bound < 0 that is not a mineral ion, water, proton, bicarbonate or CO2, and is not an internal sink; ordered by exchange id; capped at 12",
+  "background_B": {
+    "EX_ca2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_cl_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_co2_e": [
+      -100.0,
+      999999.0
+    ],
+    "EX_cobalt2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_cu2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_fe2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_h2o_e": [
+      -100.0,
+      999999.0
+    ],
+    "EX_h_e": [
+      -100.0,
+      999999.0
+    ],
+    "EX_hco3_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_k_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_mg2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_mn2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_mobd_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_na1_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_ni2_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_pi_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_sel_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_so4_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_tungs_e": [
+      -10.0,
+      999999.0
+    ],
+    "EX_zn2_e": [
+      -10.0,
+      999999.0
+    ]
+  },
+  "excluded_internal_sinks": {
+    "sink_PHAg": [
+      -999999.0,
+      999999.0
+    ],
+    "sink_pqqA_kt_c": [
+      -1.0,
+      0.0
+    ]
+  },
+  "counted_universe": [
+    "EX_acmtsoxin_e",
+    "EX_acpptrn_e",
+    "EX_d2one_e",
+    "EX_d3one_e",
+    "EX_d4one_e",
+    "EX_glc__D_e",
+    "EX_mtsoxin_e",
+    "EX_n2one_e",
+    "EX_nh4_e",
+    "EX_o2_e",
+    "EX_pptrn_e",
+    "EX_und2one_e"
+  ],
+  "n_counted": 12,
+  "counted_detail": [
+    {
+      "exchange_id": "EX_acmtsoxin_e",
+      "metabolite": "acmtsoxin_e",
+      "name": "N_Acetylmethionine_sulfoximine exchange",
+      "formula": "C7H13N2O4S",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_acpptrn_e",
+      "metabolite": "acpptrn_e",
+      "name": "N_Acetylphosphinothricin exchange",
+      "formula": "C7H12NO5P",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_d2one_e",
+      "metabolite": "d2one_e",
+      "name": "2_Decanone exchange",
+      "formula": "C10H20O",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_d3one_e",
+      "metabolite": "d3one_e",
+      "name": "3_Decanone exchange",
+      "formula": "C10H20O",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_d4one_e",
+      "metabolite": "d4one_e",
+      "name": "4_Decanone exchange",
+      "formula": "C10H20O",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_glc__D_e",
+      "metabolite": "glc__D_e",
+      "name": "R_D_Glucose_exchange",
+      "formula": "C6H12O6",
+      "shipped_lb": -6.3,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_mtsoxin_e",
+      "metabolite": "mtsoxin_e",
+      "name": "Methionine_sulfoximine exchange",
+      "formula": "C5H12N2O3S",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_n2one_e",
+      "metabolite": "n2one_e",
+      "name": "2_Nonanone exchange",
+      "formula": "C9H18O",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_nh4_e",
+      "metabolite": "nh4_e",
+      "name": "R_Ammonia_exchange",
+      "formula": "H4N",
+      "shipped_lb": -30.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": false
+    },
+    {
+      "exchange_id": "EX_o2_e",
+      "metabolite": "o2_e",
+      "name": "R_O2_exchange",
+      "formula": "O2",
+      "shipped_lb": -100.0,
+      "shipped_ub": 0.0,
+      "counted": true,
+      "carbon": false
+    },
+    {
+      "exchange_id": "EX_pptrn_e",
+      "metabolite": "pptrn_e",
+      "name": "L_Phosphinothricin exchange",
+      "formula": "C5H11NO4P",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    },
+    {
+      "exchange_id": "EX_und2one_e",
+      "metabolite": "und2one_e",
+      "name": "2_Undecanone exchange",
+      "formula": "C11H22O",
+      "shipped_lb": -1000.0,
+      "shipped_ub": 1000.0,
+      "counted": true,
+      "carbon": true
+    }
+  ],
+  "candidates_beyond_cap": [],
+  "support_semantics": "uptake only: j is in the support iff v_EX_j < -activity_eps",
+  "off_semantics": "uptake disabled (lb <- 0); the shipped secretion capacity of the same channel is untouched",
+  "growth_fraction": 0.1,
+  "growth_fraction_note": "an experimental design choice for this phase, not a biological constant",
+  "mu_ref": 0.6156314899057211,
+  "mu_ref_units": "1/h",
+  "requirement": {
+    "reaction": "BiomassKT2440_WT3",
+    "lower_bound": 0.061563148990572115
+  },
+  "qualification_checks": {
+    "source_growth": {
+      "objective_reaction": "BiomassKT2440_WT3",
+      "mu_ref": 0.6156314899057211,
+      "note": "the full restricted library: background B plus every counted candidate available at its shipped bound"
+    },
+    "biomass_from_nothing": {
+      "max_with_every_exchange_closed": -0.0,
+      "solver_status": "2",
+      "passes": true,
+      "note": "an energy-generating cycle would show as a positive value here; this is a mass/energy sanity check, NOT a thermodynamic validation"
+    },
+    "atp_maintenance_from_nothing": {
+      "max_with_every_exchange_closed": -4.928874512833933e-11,
+      "solver_status": "2",
+      "passes": true,
+      "note": "an energy-generating cycle would show as a positive value here; this is a mass/energy sanity check, NOT a thermodynamic validation"
+    },
+    "maintenance_floor_on_closed_medium": {
+      "solver_status": "3",
+      "expected": "infeasible",
+      "passes": true,
+      "note": "with every exchange shut the model cannot meet its own ATPM floor of 0.92 mmol/gDW/h; infeasibility here confirms the maintenance constraint is live and is preserved"
+    }
+  },
+  "solver_param_readback": {
+    "FeasibilityTol": 1e-09,
+    "OptimalityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "MIPGap": 0.0,
+    "MIPGapAbs": 0.0,
+    "Threads": 1,
+    "Seed": 0,
+    "Presolve": 0,
+    "NumericFocus": 0,
+    "TimeLimit": 120.0
+  }
+}

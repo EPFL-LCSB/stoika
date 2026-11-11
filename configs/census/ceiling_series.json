@@ -1,0 +1,40 @@
+{
+  "phase_id_prefix": "census_ceiling_series_20261008",
+  "purpose": "Exact participation union A(C) versus the absolute reaction ceiling C on the paper's P. putida maintenance FBA family, C = 10..24, under the paper's exact evidence rules. Answers how the union grows with the budget and what each closure costs.",
+  "organism": "Pseudomonas putida KT2440 (iJN1462)",
+  "family_file": "results/census/maintenance_application/frozen/maintenance_fba.json.gz",
+  "seed_minima": "results/census/maintenance_application/minima/maintenance_fba.json",
+  "seed_policy": "Each ceiling is a cold start seeded ONLY with the archived minimum witnesses (re-audited at the run's floor and ceiling), never with witnesses from another ceiling, so discovery-query counts are comparable across ceilings.",
+  "ceilings": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+  "epsilon": 1e-07,
+  "solver_sec": 600,
+  "checker_sec": 900,
+  "max_union_queries": 64,
+  "call_cap_per_process": 200,
+  "reservation_deadline_local": "2026-10-08T05:10:00+02:00",
+  "hard_stop_local": "2026-10-08T05:30:00+02:00",
+  "smoke_test": {"ceiling": 10, "expected_a_minus": 11, "archived_union": "results/census/maintenance_application/unions/maintenance_fba_C10.json.gz"},
+  "reproduction_targets": {"10": 11, "11": 17, "16": 42},
+  "floor_variants": {
+    "floor_1e-3": {
+      "epsilon": 0.001,
+      "ceilings": [10, 11, 16],
+      "rationale": "Biologically meaningful activity floor of 1e-3 mmol gDW-1 h-1 on the SAME frozen family. Zero elimination (census_zero_elimination.derive) uses only homogeneous balance rows and literal bounds, and the frozen bounds do not depend on the floor; prepare() and checked_point() take the floor as a parameter. A point at floor 1e-3 is a point at floor 1e-7, so A(C, 1e-3) is a subset of A(C, 1e-7) and the 1e-7 minimum lower bound transfers upward. Unions are run independently (no exclusion is inherited)."
+    }
+  },
+  "negative_policy": "Only matching Z3/cvc5 exact UNSAT and a complete externally checked, query-bound Ethos CPC refutation qualify an exclusion (negative_qualified). Timeouts, unknowns and unfinished checks leave reactions unresolved.",
+  "soundness_policy": "Any exact-audited point (floor f, support S) with |S| <= c and S intersecting a qualified refutation's residual set at ceiling c and floor e <= f, on the same frozen family digest, stops every launched process and writes INCIDENT.md.",
+  "pinned_inputs": [
+    "results/census/maintenance_application/frozen/maintenance_fba.json.gz",
+    "results/census/maintenance_application/minima/maintenance_fba.json",
+    "results/census/maintenance_application/unions/maintenance_fba_C10.json.gz",
+    "results/census/maintenance_application/unions/maintenance_fba_C11.json.gz",
+    "results/census/maintenance_application/unions/maintenance_fba_C16.json.gz",
+    "results/census/maintenance_application/native_calls.jsonl",
+    "results/census/maintenance_application/candidate_reactions.tsv",
+    "results/census/maintenance_summary/summary.json",
+    "configs/census/maintenance_application.json",
+    "configs/census/maintenance_refinement.json"
+  ],
+  "threads": 1
+}

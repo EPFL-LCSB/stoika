@@ -1,0 +1,1267 @@
+builders:
+  curation_pilot:
+    script: curation_pilot.py
+    claim: Exact certificates confirm pre-registered model corrections (no network of any size remains,
+      wild-type growth retained exactly) and expose exact residual bypasses left by a first-found, a
+      literature and a published single fix; a blind held-out test improves one P. putida correction.
+  overnight_scaling:
+    script: maintenance_alternatives.py
+    claim: Up to 270,828 networks, yet one qualified residual refutation closes each P. putida maintenance
+      union from budget C = 10 to 24; the first-participation budgets b_j follow, and per-candidate membership
+      queries need one refutation per excluded reaction.
+  maintenance_application:
+    script: edd_requirement.py
+    claim: 'In an independent organism, task and budget decide EDD: required for pyruvate export from
+      C = 22 to 29 and optional from 30, optional for maintenance from 22; minima are qualified and unrestricted
+      EDD-free witnesses exist.'
+  validation_publication:
+    script: search_verification.py
+    claim: Without a query cap, closure follows the qualification encoding rather than the discovery method;
+      the C = 10 ATP union closes exactly on the 1,201-candidate pool and only numerically on the full
+      model; loopless, TFA and strict-margin checks are qualified in each declared family.
+  exact_publication:
+    script: cofactor_exact.py
+    claim: 'Exact points, external refutations and qualified exhaustive enumeration close the curated
+      ATP minima and unions: without GLCDpp the minimum is 15, the C = 15 union loses exactly 36 reactions
+      and the ED pair enters at C = 16 in both contexts; the unrestricted genome remains open.'
+  publication_followup:
+    script: followup_checks.py
+    claim: An exactly feasible counterexample refutes a numerical absence; aligned brave-reasoning bounds
+      and audited cofactor-sensitive witnesses preserve unresolved decisions and do not establish generic
+      algorithm priority.
+  publication_study:
+    script: participation_study.py
+    claim: Frozen robustness checks, matched output-specific comparison and bounded task qualification,
+      including all numerical rejections and censored runs.
+  fig1_object:
+    script: counted_object.py
+    claim: 'setup, not a claim — the method on an exhaustible toy family: the union A(C), inner and outer
+      sets, the evidence gate and budget nesting'
+  fig2_exact:
+    script: exact_closure.py
+    claim: exhaustible references distinguish correct closed unions, sound open brackets and one false
+      exclusion in the historical replay
+  fig3_pipeline:
+    script: pipeline_coverage.py
+    claim: 'coverage is a property of the pipeline, not of the strategy: what a method can report is separate
+      from whether its completeness claim is evidenced'
+  fig4_cost:
+    script: cost_object.py
+    claim: cost tracks the object requested, not the method chosen; the effective cap, not the family
+      size, bounds what a seeder pays
+  fig5_mechanisms:
+    script: mechanisms.py
+    claim: named, reproducible mechanisms convert "not found" into "absent"; a stated rule prevents it
+  scale_results:
+    script: scale_results.py
+    claim: conditioning cost and union closure vary with the counted minimum; larger pools need not be
+      harder on the measured iML1515 tiers
+  slack_organism_results:
+    script: slack_organism.py
+    claim: relaxing strict minimality lowers cost on the tested instance, while organism comparisons require
+      separate uptake and internal-pool evidence
+  numerical_diagnostics:
+    script: numerical_diagnostics.py
+    claim: zero-growth thermodynamic instances and a contradicted cardinality bound must be diagnosed
+      before interpreting network classifications
+  direct_union:
+    script: direct_union.py
+    claim: Direct queries certify reaction unions without exhausting the family; the most efficient query
+      policy varies across the tested FBA cases.
+  union_thermo:
+    script: union_thermo.py
+    claim: Frozen thermodynamic queries certify core-model unions and strict TCA participation within
+      iML1515; open targets and witness cycles remain explicit.
+main:
+  fig1:
+    builder: fig1_object
+    title: Direct identification of reaction alternatives
+    caption_tex: '\textbf{CENSUS identifies combined reaction sets without enumerating every subnetwork.}
+      $C$ limits active reactions per subnetwork; $A(C)$ combines reactions across subnetworks. \textbf{a},
+      Four products, each supplied by either of two reactions, require $k^\star=4$. Sixteen minimum subnetworks
+      use eight reactions; d is blocked. \textbf{b}, Feasible fluxes confirm participation after every
+      constraint passes exact checking. Exclusion requires Z3 and cvc5 to establish infeasibility and
+      Ethos to accept the proof. Unfinished or unsuccessful checks leave reactions unresolved (yellow).
+      Rows describe alternative outcomes. \textbf{c}, Numerical control at fixed $C=4$. Reaction counts:
+      confirmed $A^-$ (dashed), not-yet-excluded $A^+$ (solid), unresolved gap (yellow). Circles mark
+      solutions; squares completeness. The final call excludes further reactions. Enumeration, individual
+      tests and CENSUS require 17, six and three calls. \textbf{d}, $k^\star=10$, $m=2$ gives $C=12$:
+      sizes ten through twelve qualify. An illustrative uncertain minimum uses confirmations at $C=12$
+      and exclusions at $C=13$. Superscript bounds carry their size limit in parentheses.'
+    layout:
+      canvas_mm:
+      - 170
+      - 216
+      style: census_journal
+      grid:
+        rows: 4
+        cols: 2
+      cells:
+      - letter: a
+        panel: toy_family
+        row: 0
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 6
+        - 10
+        - 158
+        - 46
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: b
+        panel: evidence_gate
+        row: 1
+        col: 0
+        rect_mm:
+        - 6
+        - 66
+        - 158
+        - 40
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+        colspan: 2
+      - letter: c
+        panel: bound_traces
+        row: 2
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 17
+        - 124
+        - 147
+        - 30
+        letter_x_mm: 2.5
+        letter_dy_mm: 9.5
+      - letter: d
+        panel: budget_nesting
+        row: 3
+        col: 0
+        rect_mm:
+        - 6
+        - 179
+        - 158
+        - 29
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+        colspan: 2
+  fig2:
+    builder: fig2_exact
+    title: Where the truth is knowable, the answer is exact
+    caption_tex: \textbf{Exact references expose classification errors and incomplete coverage.} \textbf{a},
+      The case inventory separates analytical and restricted biological references. Every subset up to
+      the minimum size was decided for each reference. \textbf{b}, Witnessed and possible participation
+      sets are compared with the exhaustible reference. Dots indicate $|A^-|$, bars $|A^+|$ and thin grey
+      lines the counted reaction set $|J|$; coincident bounds at the reference indicate an exact set.
+      \textbf{c}, False establishment, false exclusion and an unclosed bracket are counted separately.
+      An unclosed bracket denotes incompleteness rather than a classification error. \textbf{d}, Recorded
+      stopping states distinguish proof from a computational limit. None of the 252 runs establishes complete
+      enumeration of all alternative subnetworks. \textbf{e}, Seed dependence exposes the restricted-carbon
+      false exclusion. The common-profile replay contains 252 arms across seeds 0--2. No false establishment
+      was recorded, but one strategy excluded a reference member. Agreement on qualifying cases therefore
+      does not establish universal strategy soundness.
+    layout:
+      grid:
+        rows: 4
+        cols: 2
+        height_ratios:
+        - 0.78
+        - 1.0
+        - 1.42
+        - 0.75
+        hspace: 0.68
+        wspace: 0.4
+        left: 0.135
+        right: 0.965
+        top: 0.945
+        bottom: 0.06
+      cells:
+      - letter: a
+        panel: case_inventory
+        row: 0
+        col: 0
+        colspan: 2
+        letter_x: -0.055
+      - letter: b
+        panel: brackets
+        row: 1
+        col: 0
+        colspan: 2
+        letter_x: -0.055
+      - letter: c
+        panel: verdict_counts
+        row: 2
+        col: 0
+        letter_x: -0.24
+      - letter: d
+        panel: terminal_states
+        row: 2
+        col: 1
+        letter_x: -0.3
+      - letter: e
+        panel: seed_panel
+        row: 3
+        col: 0
+        colspan: 2
+        letter_x: -0.055
+  fig3:
+    builder: fig3_pipeline
+    title: Coverage is a property of the pipeline, not of the strategy
+    caption_tex: \textbf{Coverage depends on the pipeline and certification pass.} \textbf{a}, Strategies
+      grouped by their evidentiary role; hatching identifies strategies added after the September registry.
+      \textbf{b}, Eligibility for reaction or family claims. \textbf{c}, Paired runs with the residual
+      certification pass disabled and enabled on the same restricted biological cases. Bars indicate $|A^+|$
+      and dots $|A^-|$; the pass reduces the outer set from $J$ to the reference union on all ten paired
+      cases. \textbf{d}, Reported convergence criteria. \textbf{e}, Agreement of reaction bounds with
+      the references. On the two 12-reaction biological cases, all five superset strategies recover the
+      exact participation union when the pass is enabled. This result concerns the union and does not
+      make every strategy a complete family enumerator. Comparisons use recorded single-threaded, fixed-seed
+      runs; no replicate uncertainty is implied.
+    layout:
+      grid:
+        rows: 3
+        cols: 2
+        height_ratios:
+        - 1.0
+        - 1.3
+        - 1.05
+        hspace: 0.78
+        wspace: 0.52
+        left: 0.165
+        right: 0.955
+        top: 0.945
+        bottom: 0.075
+      cells:
+      - letter: a
+        panel: registry_roles
+        row: 0
+        col: 0
+        letter_x: -0.42
+      - letter: b
+        panel: eligibility
+        row: 0
+        col: 1
+        letter_x: -0.38
+      - letter: c
+        panel: certified_switch
+        row: 1
+        col: 0
+        colspan: 2
+        letter_x: -0.085
+      - letter: d
+        panel: converged_by
+        row: 2
+        col: 0
+        letter_x: -0.42
+      - letter: e
+        panel: bounds_agreement
+        row: 2
+        col: 1
+        letter_x: -0.38
+  fig4:
+    builder: fig4_cost
+    title: Cost tracks the object requested, not the method chosen
+    caption_tex: \textbf{The requested object determines which computation is paid for.} \textbf{a}, Matched
+      analytical cases hold the counted pool, minimum cardinality and participation union fixed while
+      changing the number of networks. \textbf{b}, Native solve counts across these matched families.
+      \textbf{c}, Costs on the two restricted biological cases. \textbf{d}, Additional cost of the residual
+      certification pass. \textbf{e}, The distinction between discovery budgets and proof requirements.
+      Limits were $2|J|+8$ for seeders and $|F_{\min}|+9$ for enumeration; no run reached its limit. Complete
+      family enumeration scales with the constructed family size in these controls; union discovery need
+      not. These exact controls calibrate the computational object, not a genome-wide timing law.
+    layout:
+      grid:
+        rows: 3
+        cols: 2
+        height_ratios:
+        - 0.78
+        - 1.18
+        - 1.24
+        hspace: 0.62
+        wspace: 0.5
+        left: 0.155
+        right: 0.95
+        top: 0.945
+        bottom: 0.07
+      cells:
+      - letter: a
+        panel: matched_pair
+        row: 0
+        col: 0
+        colspan: 2
+        letter_x: -0.075
+      - letter: b
+        panel: cost_by_family
+        row: 1
+        col: 0
+        letter_x: -0.3
+      - letter: c
+        panel: cost_biological
+        row: 1
+        col: 1
+        letter_x: -0.26
+      - letter: d
+        panel: discovery_proof
+        row: 2
+        col: 0
+        letter_x: -0.52
+      - letter: e
+        panel: budget_rules
+        row: 2
+        col: 1
+        letter_x: -0.56
+  fig5:
+    builder: fig5_mechanisms
+    title: Three mechanisms that turn a computational limit into a biological claim
+    caption_tex: \textbf{Diagnostics separate demonstrated defects from unsupported explanations.} \textbf{a},
+      Topology grouping changes the counted family on the affected analytical arm. \textbf{b}, The dense-cut
+      warning did not reproduce as an unsound result on these biological cases. \textbf{c}, Pruned stopping
+      states cannot establish exhaustion without an eligible proof re-solve. Relaxing an upper bound cannot
+      remove feasible solutions; the contradictory stopping states identify a numerical or execution defect.
+      \textbf{d}, Threshold margins are inspected separately from solver statuses. \textbf{e}, A rule
+      derived from pipeline structure predicts the reporting state on 312 recorded arms. The outer set
+      remains $A^+=J$ for superset pipelines with the certification pass disabled and without individual
+      reaction tests. This reporting rule does not predict runtime; diagnostic findings apply to the named
+      instances and configurations.
+    layout:
+      grid:
+        rows: 3
+        cols: 2
+        height_ratios:
+        - 1.0
+        - 1.05
+        - 1.1
+        hspace: 0.72
+        wspace: 0.46
+        left: 0.15
+        right: 0.955
+        top: 0.945
+        bottom: 0.07
+      cells:
+      - letter: a
+        panel: topology_grouping
+        row: 0
+        col: 0
+        letter_x: -0.34
+      - letter: b
+        panel: dense_phi_cut
+        row: 0
+        col: 1
+        letter_x: -0.3
+      - letter: c
+        panel: pruned_status
+        row: 1
+        col: 0
+        colspan: 2
+        letter_x: -0.075
+      - letter: d
+        panel: threshold_margin
+        row: 2
+        col: 0
+        letter_x: -0.34
+      - letter: e
+        panel: decision_rule
+        row: 2
+        col: 1
+        letter_x: -0.3
+  fig6:
+    builder: scale_results
+    title: Minimum size, conditioning cost and participation closure
+    caption_tex: \textbf{A larger counted pool need not be harder to condition or classify.} \textbf{a},
+      iML1515 tiers R1 (citric acid cycle), R2 (central carbon) and R3 (alternate carbon) contain 14,
+      119 and 233 counted reactions; both FBA and TFA certify minima of 4, 15 and 2. \textbf{b}, Conditioning
+      wall time includes the cardinality and subsequent conditioning solves; the vertical axis is logarithmic.
+      \textbf{c}, Number of closed participation unions among five strategies, with the certification
+      pass off or on. All 60 cells are represented; union closure is distinct from family enumeration.
+      \textbf{d}, Whole-network conditioning at the 300\,s limit. P0 and P2 denote presolve settings.
+      The contradicted iML1515 P2 optimum is excluded and its P0 outcome is shown. iJN1462/TFA is refused
+      for zero growth. These are fixed-seed measurements, not replicated timing estimates.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.65
+        wspace: 0.55
+        left: 0.12
+        right: 0.97
+        top: 0.92
+        bottom: 0.11
+      cells:
+      - letter: a
+        panel: pool_minimum
+        row: 0
+        col: 0
+        letter_x: -0.23
+      - letter: b
+        panel: conditioning_cost
+        row: 0
+        col: 1
+        letter_x: -0.23
+      - letter: c
+        panel: union_closure
+        row: 1
+        col: 0
+        letter_x: -0.23
+      - letter: d
+        panel: whole_network
+        row: 1
+        col: 1
+        letter_x: -0.23
+  fig7:
+    builder: slack_organism_results
+    title: Near-minimal allowance and matched organism comparisons
+    caption_tex: '\textbf{Near-minimal slack and organism identity test different limits.} \textbf{a},
+      Solver seconds per call for iML1515/R2 at allowances $m=0,\ldots,4$, with ten attempts per run.
+      Allowing one extra reaction lowers measured per-call cost from 15.561 to 7.893\,s on this instance.
+      \textbf{b}, Distinct observed network sizes. Every run reaches its attempt cap, so these are incomplete
+      inventories rather than family-size estimates. \textbf{c}, Conditioning and enumeration-plus-proof
+      wall times on the same 19 uptake exchanges in two organisms. Each family is proof-complete and contains
+      one network. \textbf{d}, Cardinality bounds on the shared 1,252 internal reactions after 300\,s:
+      $[251,278]$ for iML1515 and $[362,383]$ for iJN1462. These are optimisation bounds, not confidence
+      intervals. Neither internal-pool optimum is certified. All panels use presolve disabled and seed
+      0; timing differences are descriptive.'
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.65
+        wspace: 0.65
+        left: 0.12
+        right: 0.97
+        top: 0.92
+        bottom: 0.11
+      cells:
+      - letter: a
+        panel: slack_cost
+        row: 0
+        col: 0
+        letter_x: -0.23
+      - letter: b
+        panel: observed_sizes
+        row: 0
+        col: 1
+        letter_x: -0.23
+      - letter: c
+        panel: uptake_cost
+        row: 1
+        col: 0
+        letter_x: -0.23
+      - letter: d
+        panel: internal_brackets
+        row: 1
+        col: 1
+        letter_x: -0.23
+  fig8:
+    builder: numerical_diagnostics
+    title: Growth refusal and the contradicted presolve bound
+    caption_tex: \textbf{Feasibility and numerical soundness precede biological interpretation.} \textbf{a},
+      iJN1462 has zero growth in each tested thermodynamic configuration, including zero compartment potentials,
+      uniform pH, engine defaults and a rich medium; the FBA control grows at 1.828\,h$^{-1}$. This identifies
+      a failure of the declared thermodynamic instance, not a biological inability to grow. \textbf{b},
+      On iML1515's 2,375-reaction internal pool, presolve 2 reports an optimal inactive-reaction count
+      and bound of 2,001. An independently recounted presolve-0 incumbent reaches 2,002; the time-limited
+      P0 master still has an upper bound of 2,078. \textbf{c}, All 2,002 declared-inactive reactions were
+      read and have exactly zero recorded flux. This recount supports the cardinality contradiction; it
+      does not certify the P0 optimum or constitute an exact-arithmetic feasibility proof.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        height_ratios:
+        - 1.2
+        - 1
+        hspace: 0.7
+        wspace: 0.72
+        left: 0.28
+        right: 0.97
+        top: 0.93
+        bottom: 0.11
+      cells:
+      - letter: a
+        panel: growth_ladder
+        row: 0
+        col: 0
+        colspan: 2
+        letter_x: -0.34
+      - letter: b
+        panel: presolve_contradiction
+        row: 1
+        col: 0
+        letter_x: -0.9
+      - letter: c
+        panel: witness_audit
+        row: 1
+        col: 1
+        letter_x: -0.2
+  fig9:
+    builder: direct_union
+    title: Direct certification of minimum and near-minimum reaction unions
+    caption_tex: '\textbf{Direct union queries separate reaction coverage from network enumeration.} \textbf{a},
+      Query calls on the independent matched controls at widths 4, 8 and 16, whose analytical family sizes
+      are 16, 256 and 65,536. Points are medians and lines span the three seeds; right-pointing symbols
+      denote the 32-query cap without a certified union. Shared minimum-cardinality conditioning is excluded.
+      \textbf{b}, Resolution of the 51 counted reactions for width 16 at seed zero. Maximum coverage and
+      the hybrid close after two additional queries. The capped enumerator witnesses every true participant
+      but leaves 19 nonmembers unresolved. \textbf{c}, Certified reaction-union sizes in the core FBA
+      pilot at allowances $m=0,1,3$. All methods reaching closure agree. Acetate without oxygen cannot
+      meet the declared growth floor and is not plotted as an empty union. \textbf{d}, Query wall times
+      in seconds, including model construction and witness auditing. M: membership; E: expansion; C: maximum
+      coverage; H: hybrid; N: enumeration. G and A denote glucose and acetate. Green cells certify the
+      union; grey cells remain open at the declared wall or call cap. All arms use the same initial minimum
+      witness, a 20\,s wall budget and at most 32 queries. The pilot has one seed per condition; timing
+      differences are descriptive. These are solver-qualified FBA results under the declared activity
+      floor, not thermodynamic or exact-arithmetic certificates.'
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.72
+        wspace: 0.7
+        left: 0.11
+        right: 0.97
+        top: 0.92
+        bottom: 0.11
+      cells:
+      - letter: a
+        panel: queries
+        row: 0
+        col: 0
+        letter_x: -0.23
+      - letter: b
+        panel: resolution
+        row: 0
+        col: 1
+        letter_x: -0.23
+      - letter: c
+        panel: biology
+        row: 1
+        col: 0
+        letter_x: -0.23
+      - letter: d
+        panel: pilot_cost
+        row: 1
+        col: 1
+        letter_x: -0.36
+  fig10:
+    builder: union_thermo
+    title: Thermodynamic union qualification and the genome-scale boundary
+    caption_tex: \textbf{Direct queries transfer to frozen thermodynamic families.} \textbf{a}, Matched
+      core-model unions under aerobic glucose, with $k^\star=34$ in both arms. TFA excludes FRD7, FUM
+      and SUCDi at $m=3$. \textbf{b}, Core TFA query wall times and calls, excluding shared conditioning.
+      Green cells certify the union; grey cells remain open. All policies have 30\,s per target and 8\,s
+      per query. \textbf{c}, Inner--outer union-size brackets at $m=1$ for 14 counted TCA reactions in
+      the full iML1515 background. Both arms certify a four-reaction strict union under each medium. Batch
+      combines evidence from the two primary policies, each capped at 60\,s with 15\,s queries. Member*
+      denotes the separately declared follow-up with 220\,s per target and 20\,s queries; timings are
+      not compared across these budgets. Pooling all available witnesses gives final brackets $[7,14]$
+      and $[10,14]$ for glucose and acetate. Points denote witnessed members and right ticks include unresolved
+      members. \textbf{d}, Core reactions first witnessed beyond the strict union, assayed for a direction-compatible
+      internal cycle in one retained witness. A detected mode does not prove exclusive cycle dependence;
+      a negative assay concerns only that witness's directions. The native TFA inequalities allow zero
+      Gibbs energy. All measurements use seed zero and one thread; the figure reports numerical certificates
+      under the frozen constraints.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.72
+        wspace: 0.72
+        left: 0.15
+        right: 0.97
+        top: 0.92
+        bottom: 0.11
+      cells:
+      - letter: a
+        panel: core_union
+        row: 0
+        col: 0
+        letter_x: -0.28
+      - letter: b
+        panel: policy_cost
+        row: 0
+        col: 1
+        letter_x: -0.22
+      - letter: c
+        panel: genome_brackets
+        row: 1
+        col: 0
+        letter_x: -0.4
+      - letter: d
+        panel: cycles
+        row: 1
+        col: 1
+        letter_x: -0.26
+  fig11:
+    builder: publication_study
+    title: Numerical robustness and direction constraints
+    caption_tex: \textbf{Participation certificates depend on the declared numerical and biochemical family.}
+      \textbf{a}, Glucose core union brackets at $m=3$ across activity floors. Points are witnessed sizes;
+      ticks include unresolved reactions. \textbf{b}, Native, loopless and strict Gibbs-direction families.
+      Labels give each proved minimum and its own $m=3$ ceiling; different absolute ceilings must not
+      be treated as a subset comparison. \textbf{c}, Independently rejected policy runs among all predeclared
+      robustness attempts. Rejection covers invalid primals or contradictory membership evidence and withholds
+      the run's closure claim. \textbf{d}, Selected decisions independently compiled with SCIP. Unresolved
+      or rejected checks remain visible. Robustness policies have 18\,s per target and 5\,s per call.
+      Certificates use floating-point tolerances, including a 10\% audit margin at the lowest activity
+      floor.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.73
+        wspace: 0.9
+        left: 0.15
+        right: 0.97
+        top: 0.92
+        bottom: 0.11
+      cells:
+      - letter: a
+        panel: floor
+        row: 0
+        col: 0
+        letter_x: -0.25
+      - letter: b
+        panel: directions
+        row: 0
+        col: 1
+        letter_x: -0.48
+      - letter: c
+        panel: rejection
+        row: 1
+        col: 0
+        letter_x: -0.45
+      - letter: d
+        panel: independent
+        row: 1
+        col: 1
+        letter_x: -0.47
+  fig12:
+    builder: publication_study
+    title: Matched union comparison without exhaustive enumeration
+    caption_tex: \textbf{The benchmark compares the same participation target.} \textbf{a}, Median query
+      counts over three seeds in width-16 matched analytical families. Both have $k^\star=16$ and a 32-reaction
+      union, but contain two or 65,536 minimum supports. Hatching denotes incomplete certification. \textbf{b},
+      Closure fractions over all analytical and metabolic targets; rejected and time-limited attempts
+      remain in denominators. \textbf{c}, Paired query-wall-time ratios to optimised membership. Only
+      pairs in which both policies close are shown; diamonds give medians and labels give the number of
+      pairs. This conditional comparison must be read alongside closure rates. \textbf{d}, Median query
+      wall times and closure counts over three seeds for core-model $m=3$ targets. All methods share a
+      validated initial witness, a 12\,s budget, 4\,s queries and at most 96 calls. Conditioning and construction
+      costs are tabulated separately. State flip and cuts adapt published DEXOM and MiNEA principles to
+      the common net-reaction family; these are not timings of the original packages. The final matrix
+      uses explicit linear activity, NumericFocus=3 and IntegralityFocus=1. Earlier repeats and numerical
+      failures are retained. Subminimum lower ceilings, introduced when the native minimum remained open,
+      are included in panel b.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 1.0
+        wspace: 0.7
+        left: 0.12
+        right: 0.97
+        top: 0.92
+        bottom: 0.17
+      cells:
+      - letter: a
+        panel: analytical_calls
+        row: 0
+        col: 0
+        letter_x: -0.23
+      - letter: b
+        panel: closure
+        row: 0
+        col: 1
+        letter_x: -0.23
+      - letter: c
+        panel: paired_cost
+        row: 1
+        col: 0
+        letter_x: -0.23
+      - letter: d
+        panel: metabolic_budget
+        row: 1
+        col: 1
+        letter_x: -0.45
+  fig13:
+    builder: publication_study
+    title: Whole-network tasks and union bounds with an open minimum
+    caption_tex: \textbf{Task qualification reports what the computation establishes.} \textbf{a}, Minimum-cardinality
+      brackets for all seven predeclared nongrowing tasks. A cross marks a preparation without an audited
+      incumbent. Shown lower bounds use the independent SCIP checks; disputed Gurobi genome lower bounds
+      and all its genome exclusions are withheld. SCIP finds 38 reactions for acetate lysine and a glucose
+      lysine witness with 39 reactions, refuting the Gurobi minima of 39 and 43. Full reconstructions
+      are retained; all non-exchange, non-biomass reactions except the artificial product drain are counted.
+      \textbf{b}, True near-minimum union bounds at $m=0,1$, normalised by the counted universe. When
+      the minimum remains in $[L,U]$, positive evidence comes only from ceiling $L+m$ and negative evidence
+      only from $U+m$. Missing rows indicate that conditioning supplied no audited incumbent. \textbf{c},
+      F4 controls with a deliberately withheld minimum certificate. The $[3,4]$, $m=1$ case can close
+      participation while the supplied minimum bracket remains open. This is not a naturally interrupted
+      minimum. \textbf{d}, ATP feasibility after closing all substrate uptake except water and protons,
+      without a counted activity floor. A feasible control blocks a physiological ATP-routing claim under
+      that model policy. Gurobi task preparations have 90\,s and query policies 20\,s with 5\,s calls;
+      the independent SCIP minimum checks have 45\,s. These are bounded model applications, not experimentally
+      validated metabolic or engineering predictions.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.86
+        wspace: 1.05
+        left: 0.23
+        right: 0.97
+        top: 0.92
+        bottom: 0.13
+      cells:
+      - letter: a
+        panel: task_minimum
+        row: 0
+        col: 0
+        letter_x: -0.86
+      - letter: b
+        panel: task_unions
+        row: 0
+        col: 1
+        letter_x: -0.53
+      - letter: c
+        panel: withheld
+        row: 1
+        col: 0
+        letter_x: -0.7
+      - letter: d
+        panel: energy
+        row: 1
+        col: 1
+        letter_x: -0.43
+  fig14:
+    builder: publication_followup
+    title: Exact counterexample and aligned brave-reasoning comparison
+    caption_tex: \textbf{Numerical negatives and direct-union precedents require separate checks.} \textbf{a},
+      The archived default MIP negative is refuted. Six standalone LP profiles return audited feasible
+      points; three explicit MIP root profiles and the higher-floor cold MIP reach their limits without
+      a point. \textbf{b}, Rational Gaussian elimination gives a feasible interval within a fixed 39-reaction
+      acetate lysine support. Its interior point satisfies all 9,000 native rows, bounds and integer requirements
+      for 9,832 variables, with zero tolerance, in both the original and exported model. CYTBDpp lies
+      outside the disputed closed union. This proves feasibility of this query, not reliability of unrelated
+      negatives. \textbf{c}, CENSUS expansion closes 54 of 54 aligned analytical targets; clingo brave
+      reasoning closes 48. Widths 4, 8 and 16, two coupling policies, ceilings $q-1,q,q+1$ and three seeds
+      define the targets. Every bound contains its analytical truth. \textbf{d}, Paired query wall times,
+      including construction and auditing, under an 8\,s limit. Triangles mark open ASP attempts; smaller
+      times do not imply closure. The diagonal marks equal time. This is a comparison of the established
+      brave-reasoning principle on identical support families, not original Meneco or Fluto package timings.
+      The analytical minimum is shared; no exponential list is constructed.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.82
+        wspace: 0.92
+        left: 0.22
+        right: 0.97
+        top: 0.92
+        bottom: 0.13
+      cells:
+      - letter: a
+        panel: numerical_profiles
+        row: 0
+        col: 0
+        letter_x: -0.72
+      - letter: b
+        panel: exact_interval
+        row: 0
+        col: 1
+        letter_x: -0.18
+      - letter: c
+        panel: brave_closure
+        row: 1
+        col: 0
+        letter_x: -0.63
+      - letter: d
+        panel: brave_times
+        row: 1
+        col: 1
+        letter_x: -0.36
+  fig15:
+    builder: publication_followup
+    title: Cofactor-sensitive feasible routes and open genome participation bounds
+    caption_tex: \textbf{Cofactor-sensitive witnesses do not establish a minimum or closed union.} \textbf{a},
+      Audited nongrowing iML1515 glucose ATP supports contain ten reactions with GLCDpp allowed and fifteen
+      with GLCDpp blocked. The second count was later proved minimal within the 163-candidate pool (Section
+      6); in the unrestricted model it is supported only numerically. Blocking GLCDpp is a declared reaction-availability
+      sensitivity motivated by PQQ biochemistry, not a gene knockout or new experiment. \textbf{b}, Inner
+      and outer participation counts for six explicit absolute ceilings at $\varepsilon=10^{-7}$; every
+      union remains open. Zero inner counts mean no accepted point was found at that ceiling. Only literal
+      bounds prohibiting both activity directions supply analytical exclusions. A rejected SCIP point
+      is retained without supplying membership. \textbf{c}, Witnesses normalized and fully reaudited at
+      the common ATP demand of 8.39. Their ATP-to-glucose ratios are one and two; these are properties
+      of the illustrated flux vectors, not globally optimal yields. \textbf{d}, Activity in those individual
+      witnesses; an off entry is not a union absence. The fermentative witness also lifts to the native
+      family. At a common ceiling of fifteen, accepted witnesses establish at least 23 native participants
+      and fifteen in the restricted family; the open unions cannot be subtracted. Independent numerical
+      checks and biochemical curation remain necessary for a physiological claim.
+    layout:
+      grid:
+        rows: 2
+        cols: 2
+        hspace: 0.92
+        wspace: 0.9
+        left: 0.17
+        right: 0.97
+        top: 0.92
+        bottom: 0.18
+      cells:
+      - letter: a
+        panel: feasible_supports
+        row: 0
+        col: 0
+        letter_x: -0.32
+      - letter: b
+        panel: absolute_bounds
+        row: 0
+        col: 1
+        letter_x: -0.46
+      - letter: c
+        panel: task_fluxes
+        row: 1
+        col: 0
+        letter_x: -0.36
+      - letter: d
+        panel: example_membership
+        row: 1
+        col: 1
+        letter_x: -0.58
+  fig16:
+    builder: exact_publication
+    title: Cofactor availability changes E. coli alternatives
+    caption_tex: '\textbf{Without glucose dehydrogenase, the minimum subnetwork size rises to 15 and 36
+      reactions lose participation at size limit 15.} Only 163 iML1515 reactions are allowed, with all
+      1,877 metabolite mass balances retained; other counted reactions are fixed to zero. GLCDpp, periplasmic
+      glucose dehydrogenase; PQQ, its cofactor pyrroloquinoline quinone; $C$, maximum subnetwork size.
+      \textbf{a}, At activity threshold $10^{-7}$, a 15-reaction solution and checked infeasibility at
+      14 establish the minimum without GLCDpp. Squares in a and b indicate coincident lower and upper
+      bounds. \textbf{b}, Complete combined reaction-set sizes. With GLCDpp, independently checked enumeration
+      establishes 52 and 57 reactions at $C=15$ and 16; without it, direct completeness proofs establish
+      the sets. Containment of the restricted condition establishes exact losses of 36 and 33 reactions.
+      \textbf{c}, Confirmed (+), excluded (--) and infeasible (hatched) conditions. Outlined cells highlight
+      EDD (6-phosphogluconate dehydratase) and EDA (2-dehydro-3-deoxy-6-phosphogluconate aldolase), which
+      first participate at $C=16$ in both variants. KDPG, 2-keto-3-deoxy-6-phosphogluconate; PTS, phosphotransferase
+      system. \textbf{d}, Solver execution versus proof-checking time in the 4 October analyses. Circles,
+      original formulation; squares, an equivalent formulation of the same constraints; triangles, saved-proof
+      rechecks. Filled markers indicate accepted proofs and open markers unsuccessful checks; the dashed
+      diagonal indicates equal times. Checker limits: 60, 150 and 360--900\,s; later rechecks retain original
+      solver time. Accepted flux distributions satisfy all original constraints exactly.'
+    layout:
+      canvas_mm:
+      - 170
+      - 170
+      style: census_journal
+      grid:
+        rows: 3
+        cols: 2
+      cells:
+      - letter: a
+        panel: minima
+        row: 0
+        col: 0
+        rect_mm:
+        - 33
+        - 11
+        - 46
+        - 13
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: b
+        panel: unions
+        row: 0
+        col: 1
+        rect_mm:
+        - 104
+        - 11
+        - 60
+        - 42
+        letter_x_mm: 86.0
+        letter_dy_mm: 4.0
+      - letter: c
+        panel: participation
+        row: 1
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 69
+        - 79
+        - 72
+        - 42
+        letter_x_mm: 2.5
+        letter_dy_mm: 12.5
+      - letter: d
+        panel: proof_cost
+        row: 2
+        col: 0
+        rect_mm:
+        - 22
+        - 134
+        - 62
+        - 24
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+  fig17:
+    builder: validation_publication
+    title: Search and verification costs and computational reach
+    caption_tex: '\textbf{Finding reactions and independently verifying completeness have different computational
+      costs.} Core-model FBA/TFA at size limits $C=34$ and 37, two random search initialisations. The
+      reference search implements the direct-search procedure associated with Meneco and Fluto; the original
+      packages were not timed. \textbf{a}, Complete FBA reaction sets against search time, without a search-count
+      cap. The active-reaction limit is expressed by a sum of activity indicators or equivalent logical
+      decisions. Sum settings A/B use solver/checker limits of 60/240 and 20/120\,s; logical counting
+      uses 60 or 300\,s solving and 900\,s checking (same outcomes). CENSUS points are offset left, reference
+      points right. Both complete the same conditions. Diamonds show the earlier 30\,s run with a 12-search
+      cap. TFA sets remain incomplete. \textbf{b}, Identical final test over 40 unresolved reactions at
+      $C=34$. The sum formulation gives four successful checks at 206--232\,s and five 240\,s timeouts
+      (open circles); the logical formulation gives two successful checks at 5.6--5.9\,s. Vertical line,
+      checker limit. \textbf{c}, Broader ATP-maintenance and lysine analyses. Bars span confirmed to not-yet-excluded
+      counts; filled square, independently verified complete set; hollow square, numerical completeness
+      without a completed independent proof. \textbf{d}, Earlier 30\,s comparison: summed wall time; grey,
+      proof verification; right-hand labels, complete sets out of four.'
+    layout:
+      canvas_mm:
+      - 170
+      - 170
+      style: census_journal
+      grid:
+        rows: 3
+        cols: 2
+      cells:
+      - letter: a
+        panel: closures_vs_budget
+        row: 0
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 22
+        - 12
+        - 56
+        - 42
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: b
+        panel: c34_proof_time
+        row: 1
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 36
+        - 78
+        - 52
+        - 13
+        letter_x_mm: 2.5
+        letter_dy_mm: 5.5
+      - letter: c
+        panel: transfer
+        row: 2
+        col: 0
+        rect_mm:
+        - 20
+        - 112
+        - 58
+        - 46
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: d
+        panel: matched_cost
+        row: 2
+        col: 1
+        rect_mm:
+        - 122
+        - 112
+        - 27
+        - 28
+        letter_x_mm: 88.0
+        letter_dy_mm: 4.0
+  fig18:
+    builder: validation_publication
+    title: Sensitivity to loopless and thermodynamic constraints
+    caption_tex: '\textbf{Loopless and thermodynamic constraints retain the ED participation pattern;
+      a strict driving-force margin shifts it to larger subnetworks.} Restricted 163-reaction \textit{E.~coli}
+      ATP-maintenance analysis without glucose dehydrogenase (GLCDpp). FBA, flux balance analysis; loopless,
+      FBA excluding internal cycles; TFA, thermodynamics-based flux analysis; strict, driving-force margin
+      $\delta=10^{-3}$ or 1\,kJ/mol. $C$ is maximum subnetwork size. \textbf{a}, Combined reaction sets
+      at $C=15$. Squares denote matching lower and upper bounds. Under a strict margin, zero-Gibbs-energy
+      transport reactions (Htex, H2Otex, H2Otpp) cannot carry flux; sizes 15--17 are infeasible and the
+      minimum becomes 18. \textbf{b}, Entner--Doudoroff enzymes EDD and EDA are excluded at $C=15$ and
+      confirmed at 16 under default TFA, and excluded at 18 and confirmed at 19 under strict TFA, with
+      complete sets of 19 and 27 reactions. The right column gives the reaction count: a single complete
+      value or a range from confirmed to not-yet-excluded reactions. At $C=16$, the complete 24-reaction
+      FBA set bounds loopless and TFA alternatives from above. Three verified TFA solutions remain feasible
+      at $\delta=1$\,kJ/mol if zero-Gibbs-energy reactions may operate at equilibrium. \textbf{c}, Feasibility
+      of selected FBA flux distributions after adding loopless or TFA variables and constraints. Rejection
+      concerns only that fixed distribution, rather than all alternatives. \textbf{d}, Recorded operations:
+      solver calls, external proof checks and attempts interrupted before solving, including unsuccessful
+      computations.'
+    layout:
+      canvas_mm:
+      - 170
+      - 170
+      style: census_journal
+      grid:
+        rows: 3
+        cols: 2
+      cells:
+      - letter: a
+        panel: robust_bounds
+        row: 0
+        col: 0
+        rect_mm:
+        - 20
+        - 28
+        - 40
+        - 40
+        letter_x_mm: 2.5
+        letter_dy_mm: 18.0
+      - letter: b
+        panel: ed_membership
+        row: 0
+        col: 1
+        rect_mm:
+        - 110
+        - 28
+        - 52
+        - 36
+        letter_x_mm: 76.0
+        letter_dy_mm: 18.0
+      - letter: c
+        panel: conditioned
+        row: 1
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 62
+        - 105
+        - 56
+        - 26
+        letter_x_mm: 2.5
+        letter_dy_mm: 15.0
+      - letter: d
+        panel: accounting
+        row: 2
+        col: 0
+        rect_mm:
+        - 46
+        - 142
+        - 58
+        - 18
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+  fig19:
+    builder: maintenance_application
+    title: Task and size determine the EDD requirement
+    caption_tex: '\textbf{The metabolic task and permitted subnetwork size determine whether EDD is required,
+      optional or absent in \textit{Pseudomonas putida}.} Both nongrowing iJN1462 analyses retain all
+      2,145 metabolite mass-balance equations, fix ATP maintenance at 0.92 and permit glucose uptake up
+      to ten; the second additionally requires at least 0.1 pyruvate export (flux units: mmol\,gDW$^{-1}$\,h$^{-1}$).
+      Only 125 reactions are allowed to be active; all 2,546 counted reaction identities remain represented.
+      FBA, flux balance analysis; loopless, FBA excluding internal cycles; EDD, 6-phosphogluconate dehydratase.
+      $C$ is maximum subnetwork size. \textbf{a}, Verified minimum-size bounds at activity threshold $10^{-7}$,
+      identical at $10^{-6}$. Squares indicate matching lower and upper bounds. \textbf{b}, Verified flux
+      distributions with EDD inactive in the unrestricted model without a size limit; displayed sizes
+      are feasible upper bounds, not proven minima. \textbf{c}, EDD classification at $10^{-7}$: required,
+      active in every admissible subnetwork; optional, alternatives exist with and without EDD; excluded,
+      active in none; empty/hatched, no feasible subnetwork; dash, not tested. Earlier classifications
+      (export $C\le23$, maintenance $C\le24$) agree at $10^{-6}$. A requirement needs both a feasible
+      solution and an independently checked proof that no EDD-free solution exists. Within the allowed
+      reaction set, EDD-free export first becomes feasible at $C=30$. Complete ATP-maintenance FBA reaction
+      sets contain 42, 54, 70 and 79 reactions at $C=16$, 22, 23 and 24. A reaction requirement under
+      these constraints is not a gene-essentiality prediction.'
+    layout:
+      canvas_mm:
+      - 170
+      - 122
+      style: census_journal
+      grid:
+        rows: 2
+        cols: 2
+      cells:
+      - letter: a
+        panel: task_minima
+        row: 0
+        col: 0
+        rect_mm:
+        - 44
+        - 12
+        - 36
+        - 24
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: b
+        panel: full_model_witnesses
+        row: 0
+        col: 1
+        rect_mm:
+        - 126
+        - 12
+        - 40
+        - 24
+        letter_x_mm: 86.0
+        letter_dy_mm: 4.0
+      - letter: c
+        panel: edd_decisions
+        row: 1
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 44
+        - 64
+        - 96
+        - 36
+        letter_x_mm: 2.5
+        letter_dy_mm: 10.0
+  fig20:
+    builder: overnight_scaling
+    title: Reaction alternatives in P. putida ATP maintenance
+    caption_tex: '\textbf{Direct identification resolves reactions across large subnetwork families.}
+      \textit{P.~putida} iJN1462 ATP maintenance, FBA, threshold $10^{-7}$. \textbf{a}, Conceptual sketch:
+      125 allowed counted reactions, 114 after zero-flux checks; all mass balances retained, other counted
+      reactions inactive. Enumeration counts distinct active reaction sets $N(C)$, irrespective of flux
+      values. CENSUS finds their combined reactions $A(C)$. \textbf{b}, Top: $N(C)$, logarithmic scale;
+      solutions checked exactly, exhaustion proof-checked through size 22 (filled circles); sizes 23--24
+      rely on Z3 (open). Bottom: combined reactions across all subnetworks (squares) or those without
+      a smaller feasible subset (open circles); dotted line, 114 eligible reactions. Every combined set
+      has a checked completeness proof. Discovery counts: Table B. Threshold $10^{-3}$ gives identical
+      combined sets. \textbf{c}, Smallest subnetwork size permitting reaction activity, $b_j$; 35 reactions
+      remain excluded through $C=24$. \textbf{d}, Exact individual reaction tests versus CENSUS; identical
+      results. Limits differed; machine shared. CPU seconds except \textit{E.~coli} $C=15$: 219\,s recorded
+      plus 260\,s proof checking (wall time).'
+    layout:
+      canvas_mm:
+      - 170
+      - 222
+      style: census_journal
+      grid:
+        rows: 4
+        cols: 1
+      cells:
+      - letter: a
+        panel: study_schematic
+        row: 0
+        col: 0
+        rect_mm:
+        - 6
+        - 8
+        - 158
+        - 45
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: b
+        panel: union_series
+        row: 1
+        col: 0
+        rect_mm:
+        - 26
+        - 88
+        - 120
+        - 25
+        letter_x_mm: 2.5
+        letter_dy_mm: 21.0
+      - letter: c
+        panel: participation_spectrum
+        row: 2
+        col: 0
+        rect_mm:
+        - 26
+        - 137
+        - 120
+        - 30
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: d
+        panel: membership_cost
+        row: 3
+        col: 0
+        rect_mm:
+        - 26
+        - 188
+        - 140
+        - 23
+        letter_x_mm: 2.5
+        letter_dy_mm: 9.5
+  fig21:
+    builder: curation_pilot
+    title: Model-curation pilot with certified corrections
+    caption_tex: >-
+      \textbf{Exact certificates confirm model corrections and expose bypasses that partial fixes leave.}
+      Six false viability predictions for gene deletions, in the full models: \textit{E.~coli}
+      iML1515 (\textit{gpsA}, \textit{folD}, \textit{prs}; \textit{carA}/\textit{carB}, a known control) and \textit{P.~putida} iJN1462 (\textit{carAB},
+      \textit{proB}); activity threshold $10^{-3}$, exact rational arithmetic. \textbf{a}, $k^\star$, the fewest
+      counted reactions in a network that lets the mutant grow, qualified by a checked refutation at
+      $k^\star-1$ (yellow, \textit{proB}: a 22-reaction network exists, but the lower bound is not
+      proof-checked). Light cells: no network of any size remains, shown by an exact Farkas
+      certificate and a checked refutation without a reaction budget. Dark cells: an exact residual
+      bypass; outlined cells are listed in \textbf{b}. The first-found fix blocks the reactions that
+      the mutant's flux balance analysis (FBA) solution uses and the wild type's does not; the
+      published single fix restricts CBMKr to its catabolic direction. Growth: exact lower bound for
+      the corrected wild type. \textbf{b}, Residual bypasses as BiGG reaction identifiers; bold,
+      reactions named in the text. \textbf{c}, Blind test of the \textit{P.~putida} \textit{carAB} correction
+      on 107,974 gene--condition pairs from randomly barcoded transposon sequencing in 96
+      conditions: change in Matthews correlation coefficient ($\Delta$MCC), against 1,000 random
+      single-reaction direction restrictions. \textbf{d}, Qualified $k^\star-1$ refutations: Z3
+      decision, cvc5 solve, cvc5 run including proof export, Ethos proof check and proof size.
+      Reactions: GLYK, glycerol kinase; FTHFLi, formate--tetrahydrofolate ligase; GARFT,
+      phosphoribosylglycinamide formyltransferase; R1PK, ribose-1-phosphokinase; CBMKr, carbamate
+      kinase; OXAMTC, oxamate transcarbamoylase; ORNCD, ornithine cyclodeaminase; NACODA,
+      annotated N-acetylornithine deacetylase (PP\_5186), written in iJN1462 as deacetylating
+      N-acetylglutamate 5-semialdehyde to glutamate 5-semialdehyde; MGSA, methylglyoxal synthase; ALLTN, allantoinase; URIC,
+      uricase.
+    layout:
+      canvas_mm:
+      - 170
+      - 196
+      style: census_journal
+      grid:
+        rows: 3
+        cols: 2
+      cells:
+      - letter: a
+        panel: case_outcomes
+        row: 0
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 52
+        - 21
+        - 110
+        - 54
+        letter_x_mm: 2.5
+        letter_dy_mm: 14.0
+      - letter: b
+        panel: residual_routes
+        row: 1
+        col: 0
+        colspan: 2
+        rect_mm:
+        - 6
+        - 89
+        - 160
+        - 45
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: c
+        panel: heldout_null
+        row: 2
+        col: 0
+        rect_mm:
+        - 22
+        - 146
+        - 58
+        - 26
+        letter_x_mm: 2.5
+        letter_dy_mm: 4.0
+      - letter: d
+        panel: proof_cost
+        row: 2
+        col: 1
+        rect_mm:
+        - 120
+        - 146
+        - 36
+        - 26
+        letter_x_mm: 88.0
+        letter_dy_mm: 4.0

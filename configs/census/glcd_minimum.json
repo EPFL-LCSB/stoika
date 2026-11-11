@@ -1,0 +1,36 @@
+{
+  "phase_id": "census_glcd_minimum_20261008",
+  "call_cap": 120,
+  "wall_cap_sec": 17400,
+  "hard_stop_local": "2026-10-08T05:20:00",
+  "solver_sec": 600,
+  "process_margin_sec": 600,
+  "checker_sec": 1800,
+  "max_union_queries": 32,
+  "epsilon": 1e-07,
+  "minimum_ceiling": 14,
+  "union_ceiling": 16,
+  "worker_address_space_gb": 24,
+  "source_phase": "results/census/exact_biology_reduced",
+  "proof_extension_phase": "results/census/exact_proof_extension",
+  "context": "glcd_unavailable",
+  "frozen_family": "results/census/exact_biology_reduced/frozen/glcd_unavailable.json.gz",
+  "frozen_family_sha256": "ac06c7c6c9846ef75b073da44e52682654649f6199d0485e763a208b7aea06ee",
+  "smoke": {
+    "archived_key": "glcd_unavailable_min_C13_2",
+    "ceiling": 13,
+    "expected_query_sha256": "6b75e80238fd4dbb14b36d545f3ad1580ba9b2426fae30ecf0f15fc4ba38fa9c",
+    "expected_status": "unsat"
+  },
+  "archived_qualified_refutations": {
+    "glcd_unavailable_min_C7_0": "results/census/exact_biology_reduced/raw/glcd_unavailable_min_C7_0.json.gz",
+    "glcd_unavailable_min_C11_1": "results/census/exact_biology_reduced/raw/glcd_unavailable_min_C11_1.json.gz",
+    "glcd_unavailable_min_C13_2": "results/census/exact_proof_extension/glcd_unavailable_min_C13_2.json",
+    "glcd_unavailable_C15_unseen_1": "results/census/exact_proof_extension/glcd_unavailable_C15_unseen_1.json"
+  },
+  "encoding": "census_rational_smt_reduced.prepare (identical to the archived exact_biology_reduced_20261004b queries); exact child workers census_validation_worker.py; z3 and cvc5 launched concurrently as separate OS processes",
+  "negative_policy": "Qualified only with z3 UNSAT + cvc5 UNSAT on the same saved query and a complete Ethos check of the cvc5 CPC refutation bound to the saved query (census_rational_smt.check_proof / negative_qualified). Timeouts and unknowns are unresolved.",
+  "positive_policy": "Every SAT point is audited in exact rational arithmetic against the zero-eliminated family, the untightened curated family and the full native rows before it counts.",
+  "incident_policy": "Any exact point that uses a reaction excluded by an archived qualified refutation in the same family, ceiling and floor stops the phase and writes INCIDENT.md.",
+  "scope": "Curated 163-candidate GLCDpp-unavailable ATP family of iML1515 (glucose, ATPM 8.39). A new phase; archived records are read-only inputs pinned by sha256."
+}

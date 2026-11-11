@@ -7,6 +7,9 @@ Use :func:`detect_available_threads` everywhere instead of
 HPC ``taskset`` limits on Linux), falls back gracefully on macOS /
 Windows, and can be overridden by the ``STOIKA_MAX_THREADS`` env var.
 
+It also holds the two scan-layout helpers, :func:`compute_scan_worker_layout`
+and :func:`get_sequential_thread_budget`.
+
 Usage
 -----
 
@@ -114,3 +117,78 @@ def split_threads(total: int, n_workers: int) -> int:
     if n_workers <= 0:
         return total
     return max(1, total // n_workers)
+
+
+def compute_scan_worker_layout(
+    *,
+    min_threads_per_worker: int = 4,
+    cpu_count: int | None = None,
+) -> tuple[int, int]:
+    """
+    Canonical machine-agnostic layout for the parallel scanning phases
+    (MILP probe scans, directionality probes, FVA tightening).
+
+    Rule of thumb: spawn as many workers as possible while guaranteeing a
+    *minimum* of ``min_threads_per_worker`` cores per worker (default 4),
+    so each worker's per-MILP solve is past the single-LP threading
+    cliff. Total core demand never exceeds ``cpu_count`` (no
+    oversubscription).
+
+    Concretely::
+
+        n_workers = max(1, cpu_count // min_threads_per_worker)
+        threads_per_worker = max(min_threads_per_worker, cpu_count // n_workers)
+
+    The product ``n_workers × threads_per_worker`` saturates available
+    cores on machines whose core count is divisible by
+    ``min_threads_per_worker``, and otherwise leaves at most
+    ``min_threads_per_worker - 1`` cores idle.
+
+    Examples (default ``min_threads_per_worker=4``):
+
+        cpu=4   → 1 × 4   = 4   (full)
+        cpu=8   → 2 × 4   = 8   (full)
+        cpu=12  → 3 × 4   = 12  (full)
+        cpu=16  → 4 × 4   = 16  (full)
+        cpu=20  → 5 × 4   = 20  (full)
+        cpu=72  → 18 × 4  = 72  (full)
+        cpu=10  → 2 × 5   = 10  (full — last bucket absorbs leftovers)
+        cpu=14  → 3 × 4   = 12  (2 idle — unavoidable without dropping
+                                  below the 4-thread floor)
+
+    On cpu_count < min_threads_per_worker (degenerate small-machine case)
+    we fall back to 1 worker × cpu_count threads — sequential solves
+    using everything available.
+
+    The same helper is used for variability tightening, probe scanning, and
+    Phase-2 directionality probing so that a run on a 12-core laptop and
+    a run on a 72-core server always pick the same shape (only sized
+    to their respective core counts).
+    """
+    import os as _os
+
+    cpu = cpu_count if cpu_count is not None else (_os.cpu_count() or 1)
+    cpu = max(1, int(cpu))
+    min_t = max(1, int(min_threads_per_worker))
+
+    if cpu < min_t:
+        # Degenerate: not enough cores for the minimum; one sequential
+        # worker grabs everything.
+        n_workers = 1
+        threads_per_worker = cpu
+    else:
+        n_workers = max(1, cpu // min_t)
+        threads_per_worker = max(min_t, cpu // n_workers)
+    return n_workers, threads_per_worker
+
+
+def get_sequential_thread_budget(cpu_count: int | None = None) -> int:
+    """
+    Thread budget for *sequential* phases (deep master solve, support
+    enumeration, single-MIP solves). No parallel workers compete, so the
+    full machine is available — return ``cpu_count``.
+    """
+    import os as _os
+
+    cpu = cpu_count if cpu_count is not None else (_os.cpu_count() or 1)
+    return max(1, int(cpu))

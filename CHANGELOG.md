@@ -26,3 +26,23 @@ First STRATA content in stoika.
   redHUMAN), each with its thermodynamic and compartment data
   (`models/README.md`, `NOTICE`). `data/media/`: media and the diet download
   manifest. `data/archive/`: download target of the Zenodo data archive.
+
+### CENSUS
+
+First CENSUS content in stoika, on the same engine.
+
+- CENSUS: support families of a flux-analysis question with explicit
+  coverage semantics (exact, bounded, unresolved), direct union queries and
+  exact certificate checks; the activity certification and label provenance
+  modules are in `stoika.analysis`, the scan-layout helpers in
+  `stoika.utils.threads`.
+- `examples/census/` and `tutorials/census/`: a direct union on the E. coli
+  core model and three tutorials (support families and k*, coverage
+  semantics, certificate checks).
+- `scripts/census/`: one script per figure and scripted table of the paper
+  (`figures/`) and the harnesses that produced the records (`method/`,
+  `exact/`, `curation/` READMEs); `configs/census/` holds their configs. See
+  `docs/census/README.md`, `docs/census/DATA.md` (data archive) and
+  `docs/census/TOOLCHAIN.md` (exact toolchain).
+- `models/`: iML1515 (E. coli), iJN1462 (P. putida) and iSO783
+  (S. oneidensis), each with its thermodynamic and compartment data.

@@ -1,0 +1,26 @@
+{
+    "c": {
+        "name": "Cytoplasm",
+        "pH": 7.0,
+        "ionicStr": 0.25,
+        "membranePot": {
+            "c": 0,
+            "e": -100
+        },
+        "symbol": "c",
+        "c_max": 0.05,
+        "c_min": 1e-06
+    },
+    "e": {
+        "name": "Extracellular (ReMIND medium)",
+        "pH": 7.0,
+        "ionicStr": 0.25,
+        "membranePot": {
+            "c": 100,
+            "e": 0
+        },
+        "symbol": "e",
+        "c_max": 0.1,
+        "c_min": 1e-08
+    }
+}

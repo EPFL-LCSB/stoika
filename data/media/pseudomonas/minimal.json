@@ -1,0 +1,121 @@
+{
+    "name": "pputida_minimal",
+    "description": "M9-style defined minimal salts medium with D-glucose as the single carbon source, for the Pseudomonas putida KT2440 genome-scale model iJN1462 (Nogales et al. 2020, Environ Microbiol 22:255-269, doi:10.1111/1462-2920.14843). The inorganic base is taken verbatim from the exchange bounds distributed inside models/pseudomonas/iJN1462.xml, which encodes the authors' own minimal-medium condition (glucose, ammonium, phosphate, sulfate and trace metals); only the numeric bounds are re-scaled to this repository's convention. Glucose is the single organic carbon source, so the network has one entry point into central metabolism, which is the low-degeneracy end of the minimal/rich contrast this medium pair is built for. All uptake-available components are set to lower_bound = -100 mmol gDW^-1 h^-1, upper_bound = 0 (uptake-only); H2O, CO2 and H+ are bidirectional at [-100, +100]. The -100 is deliberately permissive ('model-centric'): the bound is opened wide so that stoichiometry and thermodynamics determine the achievable physiology, rather than a transport ceiling baked into the medium definition. Components not listed here are left to the workflow default (closed to uptake, free to secrete); note that this requires the medium to be applied with close_initial_exchanges set to 'all_exchanges' or 'uptakes_only', because iJN1462 ships with 32 exchanges already open for uptake (including EX_glc__D_e at -6.3).",
+    "exchange_constraints": [
+        {
+            "reaction_id": "EX_ca2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_cl_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_cobalt2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_cu2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_fe2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_hco3_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_k_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_mg2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_mn2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_mobd_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_na1_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_nh4_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_ni2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_o2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_pi_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_sel_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_so4_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_tungs_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_zn2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        },
+        {
+            "reaction_id": "EX_h2o_e",
+            "lower_bound": -100.0,
+            "upper_bound": 100.0
+        },
+        {
+            "reaction_id": "EX_co2_e",
+            "lower_bound": -100.0,
+            "upper_bound": 100.0
+        },
+        {
+            "reaction_id": "EX_h_e",
+            "lower_bound": -100.0,
+            "upper_bound": 100.0
+        },
+        {
+            "reaction_id": "EX_glc__D_e",
+            "lower_bound": -100.0,
+            "upper_bound": 0.0
+        }
+    ]
+}

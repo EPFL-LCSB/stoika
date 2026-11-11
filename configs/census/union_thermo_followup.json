@@ -1,0 +1,11 @@
+{
+  "reason": "Both primary batch policies left TFA near-minimum TCA targets open. Test targeted membership as a separately budgeted follow-up; do not pool timings with primary policy comparisons.",
+  "contexts": ["iML1515_glucose_R1", "iML1515_acetate_R1"],
+  "arm": "tfa",
+  "slack": 1,
+  "method": "membership",
+  "method_sec": 220,
+  "query_sec": 20,
+  "method_calls": 14,
+  "reuse": "Frozen primary model and its certified minimum witness; no new conditioning, no support exclusions, and no previous union-query witnesses used as starts."
+}

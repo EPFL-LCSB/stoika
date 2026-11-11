@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Download the STRATA data archive from Zenodo into data/archive/.
+"""Download a chapter's data archive (STRATA or CENSUS) from Zenodo into data/archive/.
 
 The archive ([Zenodo DOI pending]) holds the recorded results and the cohort
 models that the figure, benchmark and cohort scripts read. Every downloaded file
-is checked against the SHA-256 listed in ``data_archive_manifest.json`` (shipped
-next to this script); a file that the manifest does not list, or whose checksum
+is checked against the SHA-256 listed in the chapter's ``data_archive_manifest.json``
+(``scripts/strata/`` or, with ``--chapter census``, ``scripts/census/``); a file that the manifest does not list, or whose checksum
 differs, is refused. Existing files are never overwritten silently: a file that
 is already present with the right checksum is kept, and one with a different
 checksum stops the run unless ``--replace`` is given.
@@ -13,6 +13,7 @@ Usage::
 
     python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id>
     python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract
+    python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
 
 ``--extract`` unpacks downloaded ``.zip`` / ``.tar.gz`` files into the folder
 (``--dest``, default ``data/archive``), so that it can be passed to the figure
@@ -36,6 +37,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 MANIFEST = HERE / "data_archive_manifest.json"
+#: Each chapter's archive manifest; both archives unpack into the same folder.
+MANIFESTS = {"strata": MANIFEST, "census": ROOT / "scripts/census/data_archive_manifest.json"}
 
 
 def record_id(url: str) -> str:
@@ -73,14 +76,19 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("record_url", help="Zenodo record URL, https://zenodo.org/records/<id>")
     ap.add_argument("--dest", type=Path, default=ROOT / "data/archive",
                     help="download folder (default: data/archive)")
-    ap.add_argument("--manifest", type=Path, default=MANIFEST,
-                    help="JSON file mapping each archive file name to its SHA-256")
+    ap.add_argument("--chapter", choices=sorted(MANIFESTS), default="strata",
+                    help="whose data archive: strata (default) or census")
+    ap.add_argument("--manifest", type=Path, default=None,
+                    help="JSON file mapping each archive file name to its SHA-256 "
+                         "(default: the --chapter manifest)")
     ap.add_argument("--replace", action="store_true",
                     help="replace a present file whose checksum differs from the manifest")
     ap.add_argument("--extract", action="store_true", help="unpack downloaded archives")
     ap.add_argument("--verify-only", action="store_true",
                     help="only check the unpacked members in --dest against the manifest")
     args = ap.parse_args(argv)
+    if args.manifest is None:
+        args.manifest = MANIFESTS[args.chapter]
 
     manifest = json.loads(args.manifest.read_text())
     if args.verify_only:

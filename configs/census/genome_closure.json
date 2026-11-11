@@ -1,0 +1,68 @@
+{
+  "phase_id_prefix": "census_genome_closure_20261008",
+  "call_cap": 200,
+  "wall_cap_sec": 18000,
+  "hard_stop_local": "2026-10-08T05:20:00",
+  "epsilon": 1e-07,
+  "ceiling": 10,
+  "pools": {
+    "atp_full": {
+      "frozen": "results/census/validation_campaign/frozen/atp_full.json.gz",
+      "frozen_sha256": "7a3c359c41dc94ef366f0f09a89647a69abaa752e2fef0e37afc360202e3396a",
+      "archived_target": "results/census/validation_campaign/targets/atp_full_C10.json.gz",
+      "archived_minimum_C9": "results/census/validation_targeted/queries/atp_full_minimum_C9.json.gz",
+      "expected_a_minus": ["ATPM", "ATPS4rpp", "CYTBO3_4pp", "GLCDpp", "GLCNtex", "GLCtex_copy1", "GLCtex_copy2", "H2Otpp", "Htex", "O2tex", "O2tpp"],
+      "expected_possible": 2193,
+      "gurobi_problem": "original_data"
+    },
+    "atp_expanded": {
+      "frozen": "results/census/validation_campaign/frozen/atp_expanded.json.gz",
+      "frozen_sha256": "714acc28bbfd818ba53e613af12eaa83821b60058a938349e0fc4312696a86a1",
+      "archived_target": "results/census/validation_campaign/targets/atp_expanded_C10.json.gz",
+      "archived_minimum_C9": "results/census/validation_targeted/queries/atp_expanded_minimum_C9.json.gz",
+      "expected_a_minus": ["ATPM", "ATPS4rpp", "CYTBO3_4pp", "GLCDpp", "GLCNtex", "GLCtex_copy1", "GLCtex_copy2", "H2Otpp", "Htex", "O2tex", "O2tpp"],
+      "expected_possible": 894,
+      "gurobi_problem": "untightened_data"
+    }
+  },
+  "cofactor_frozen": "results/census/cofactor_union/frozen/native.json.gz",
+  "cofactor_frozen_sha256": "2592de23d6bd655ff59783ebe8b95dfb3e980ffb4b9c21641bb71dedfc26afff",
+  "proof_tools_source": "results/census/boolean_validation_qualification",
+  "exact": {
+    "encoding": "census_boolean_cardinality.prepare (equivalent prefix unary Boolean counter; qualified in boolean_validation_qualification_20261005)",
+    "solver_sec": 7200,
+    "process_margin_sec": 1800,
+    "checker_sec": 7200,
+    "max_queries": 4,
+    "smoke_solver_sec": 120,
+    "worker_address_space_gb": {"atp_full": 40, "atp_expanded": 24},
+    "checker_address_space_gb": {"atp_full": 48, "atp_expanded": 32},
+    "proof_size_cap_gb": 20,
+    "min_free_disk_gb": 50,
+    "min_mem_available_gb": 8
+  },
+  "numerical": {
+    "formulation": "census_linear_activity.LinearActivityBackend (explicit linear two-way activity; no GenConstrIndicator), RootPolicy method=0",
+    "threads": 16,
+    "presolve": 0,
+    "numeric_focus": 3,
+    "integrality_focus": 1,
+    "feasibility_tol": 1e-09,
+    "optimality_tol": 1e-09,
+    "integrality_tol": 1e-09,
+    "mip_gap": 0.0,
+    "time_limit_sec": 10800,
+    "smoke_time_limit_sec": 300,
+    "max_queries": 32,
+    "exact_solver_sec": 600,
+    "process_margin_sec": 600
+  },
+  "scip": {
+    "time_limit_sec": 7200,
+    "presolve": "off (SCIP_PARAMSETTING.OFF applied at model construction)",
+    "deps": "/tmp/census-scip-deps"
+  },
+  "negative_policy": "Exact closure only with z3 UNSAT + cvc5 UNSAT on the same saved Boolean-counter query plus a complete Ethos check of the cvc5 CPC refutation bound to that query. A Gurobi INFEASIBLE residual is a numerical closure only (Presolve=0), optionally cross-checked by SCIP with presolve disabled; it is never reported as exact.",
+  "positive_policy": "A Gurobi point counts as an exact positive only after a numerical audit, an exact z3/cvc5 rational point with support inside the Gurobi support that still contains an unseen reaction, and checked_point audits against the zero-eliminated, untightened and native rows.",
+  "scope": "iML1515 glucose ATP task (ATPM 8.39), FBA rows, activity floor 1e-7, absolute ceiling 10. atp_full = every counted reaction (2,373; 2,193 not literally fixed to zero after exact zero elimination). atp_expanded = the 1,201-candidate pool (894 admissible)."
+}

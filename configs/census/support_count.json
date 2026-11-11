@@ -1,0 +1,150 @@
+{
+  "phase_id": "census_support_count_20261008",
+  "out": "results/census/support_count",
+  "purpose": "Count distinct counted supports N(C) (all supports with at most C counted active reactions, minimal and non-minimal alike) by numerical Gurobi solution-pool enumeration on the sanctioned linear-activity formulation, compare the effort with a same-engine union-expansion loop, and exactly audit counted supports with Z3 plus the archived Fraction point checker. Gurobi counts and the 'exhaustive' flag are numerical labels; only Z3-found, checked_point-audited supports are exact positives. A numerical participation spectrum (min sum z subject to z_j = 1 per candidate) is computed at lower priority.",
+  "epsilon": 1e-07,
+  "families": {
+    "putida_maintenance_fba": {
+      "bundle": "results/census/maintenance_application/frozen/maintenance_fba.json.gz",
+      "ceilings": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "stop_higher_ceilings_after_cap": true,
+      "archived_exact_unions": {
+        "10": "results/census/maintenance_application/unions/maintenance_fba_C10.json.gz",
+        "11": "results/census/maintenance_application/unions/maintenance_fba_C11.json.gz",
+        "16": "results/census/maintenance_application/unions/maintenance_fba_C16.json.gz"
+      },
+      "archived_minimum": {
+        "file": "results/census/maintenance_application/minima/maintenance_fba.json",
+        "qualified_lower": 10
+      }
+    },
+    "ecoli_native": {
+      "bundle": "results/census/exact_biology_reduced/frozen/native.json.gz",
+      "ceilings": [
+        10,
+        11,
+        15,
+        16
+      ],
+      "stop_higher_ceilings_after_cap": false,
+      "archived_exact_unions": {
+        "10": "results/census/exact_biology_reduced/native_C10.json",
+        "11": "results/census/exact_biology_reduced/native_C11.json",
+        "15": "results/census/exact_biology_reduced/native_C15.json",
+        "16": "results/census/exact_biology_reduced/native_C16.json"
+      },
+      "archived_closure_extensions": {
+        "10": "results/census/exact_proof_extension/native_C10_unseen_1.json"
+      },
+      "archived_minimum": {
+        "file": "results/census/exact_biology_reduced/native_minimum.json",
+        "qualified_lower": 10
+      },
+      "extension_note": "C15 and C16 added at 01:59 with spare cores (archived unions open: 52-148 and 57-148); reviewer interest in floor-level participants at native C15."
+    },
+    "ecoli_glcd_unavailable": {
+      "bundle": "results/census/exact_biology_reduced/frozen/glcd_unavailable.json.gz",
+      "ceilings": [
+        15,
+        16
+      ],
+      "stop_higher_ceilings_after_cap": false,
+      "archived_exact_unions": {
+        "15": "results/census/exact_biology_reduced/glcd_unavailable_C15.json",
+        "16": "results/census/exact_biology_reduced/glcd_unavailable_C16.json"
+      },
+      "archived_closure_extensions": {
+        "15": "results/census/exact_proof_extension/glcd_unavailable_C15_unseen_1.json"
+      },
+      "archived_minimum": {
+        "file": "results/census/exact_proof_extension/glcd_unavailable_min_C13_2.json",
+        "qualified_lower": 14
+      }
+    }
+  },
+  "gurobi": {
+    "PoolSearchMode": 2,
+    "PoolSolutions": 200000,
+    "PoolGapAbs": "C",
+    "Presolve": 0,
+    "NumericFocus": 3,
+    "IntegralityFocus": 1,
+    "FeasibilityTol": 1e-09,
+    "OptimalityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "MIPGap": 0.0,
+    "MIPGapAbs": 0.0,
+    "DualReductions": 0,
+    "Threads": 2,
+    "Seed": 0,
+    "TimeLimit": 2700,
+    "SoftMemLimit_GB": 8
+  },
+  "numerical_audit": {
+    "row_and_bound_residual_max": 1e-08,
+    "activity_row_violation_max": 1e-08,
+    "integrality_max": 1e-08,
+    "support_rule": "z_j > 0.5, cross-checked against |v_j| >= epsilon - 1e-8 (the activity-row tolerance)"
+  },
+  "expansion": {
+    "rule": "Same model with objective 0: sum z <= C and sum of z over not-yet-seen reactions >= 1, with the same exact-pattern LP completion and the same numerical cuts as the enumeration; stop when Gurobi reports INFEASIBLE.",
+    "per_call_time_limit_sec": 600,
+    "wall_cap_sec": 1500
+  },
+  "exact_audit": {
+    "max_supports_per_ceiling": 3000,
+    "sample_rule": "All supports when N <= 3000; otherwise the 3000 supports with the smallest SHA-256(seed:family:sorted support) rank (a seeded uniform sample that is nested across ceilings), plus every minimum-size support.",
+    "seed": 20261008,
+    "z3_timeout_sec": 120,
+    "z3_seed": 0,
+    "query": "census_boolean_cardinality.prepare(data, counted, epsilon, fixed_support=S) plus one ['boolvar', j] assertion per j in S; Z3 QF_LRA in a spawn worker; the rational point is checked by census_maintenance_application.checked_point(bundle, point, epsilon, ceiling=|S|, fixed_support=S) on data, untightened_data and original_data and its support must equal S.",
+    "deps": [
+      "/tmp/census-exact-deps",
+      "<PREFIX>/census-exact-deps"
+    ]
+  },
+  "spectrum": {
+    "rule": "For every possibly nonzero counted reaction j: min sum z subject to z_j = 1 on the same linear-activity model (no ceiling). Numerical optimum = numerical value only; the returned support, if exactly audited, is an exact UPPER bound on k_j*.",
+    "per_call_time_limit_sec": 120,
+    "threads": 2,
+    "per_reaction_wall_sec": 300
+  },
+  "resources": {
+    "cpu_budget_cores": 20,
+    "max_concurrent_gurobi_jobs": 8,
+    "deadline_local": "2026-10-08T05:30:00",
+    "launch_margin_sec": 900,
+    "min_free_disk_gb": 50,
+    "schedule": "z3 per-size enumerations first (1 core each), then CENSUS-style Z3 union loops (1 core), then Gurobi comparators (2 cores), spectrum (2 cores), exact audits of Gurobi-found supports and spectrum supports (spawn pools)."
+  },
+  "enumeration": {
+    "rule": "Method of record for N(C). Same model, objective 0, sum z <= C. Each MILP point is re-solved as an LP with its rounded (z, f, b) pattern fixed exactly (the big-M leak ub*IntFeasTol = 100*1e-9 = 1e-7 equals epsilon, so raw MILP points can carry a full floor through a binary accepted as 0). A valid completion adds its support and a support no-good cut; a failed completion adds a subset cut (sum of z outside S >= 1) when the LP with v_j = 0 outside S is INFEASIBLE, otherwise a cut of that single (f, b) pattern. Exhaustive (numerical) when the MILP becomes INFEASIBLE.",
+    "wall_cap_sec": 3000
+  },
+  "pool_note": "The prescribed PoolSearchMode=2 pool is kept as a comparator. Its members are judged by the same fixed-pattern LP completion. A first run (legacy_v1_unpolished) showed the pool is not monotone in C on these families (34 valid supports at C12 but 21 at C13 for P. putida), so it is not used as the count of record.",
+  "z3_enumeration": {
+    "rule": "Method of record for N(C). Z3 QF_LRA, exact rationals, archived Boolean prefix-counter cardinality (census_boolean_cardinality.prepare with ceiling C). Incremental: after each sat model, the rational point is checked with census_maintenance_application.checked_point (ceiling C) and a blocking clause excludes exactly that activity pattern (= support). Exhaustive when Z3 answers UNSAT (exact arithmetic, not independently proof-checked). Before it, a CENSUS-style union loop (one fresh Z3 query per unseen-participant question) is timed on the same encoding.",
+    "per_check_timeout_sec": 600,
+    "wall_cap_sec": 12000,
+    "union_wall_cap_sec": 1800,
+    "support_cap": 200000,
+    "why_not_gurobi": "Gurobi routes on the sanctioned formulation were numerically unreliable here: (1) big-M leak ub*IntFeasTol = 100*1e-9 = 1e-7 = epsilon, so a binary accepted as 0 can carry a full floor; (2) Presolve=0/NumericFocus=3 returned INFEASIBLE on models with feasible points (also seen with Cuts=0 and NumericFocus=0 rechecks); (3) the PoolSearchMode=2 pool was not monotone in C. They are kept as a NUMERICAL comparator only.",
+    "per_size": "Enumeration is run per exact support size s (prefix counter with ceiling s plus its own helper for at least s asserted true); N(C) = sum over s <= C; exhaustive for C when every size <= C ended in UNSAT. Sizes below the archived qualified minimum are not enumerated (putida 10, E. coli native 10, GLCDpp-unavailable 14)."
+  }
+}
