@@ -14,7 +14,7 @@ authors:
 license: Apache-2.0
 repository-code: "https://github.com/EPFL-LCSB/stoika"
 version: "0.1.0a2"
-date-released: "2026-11-11"
+date-released: "2026-11-12"
 keywords:
   - flux balance analysis
   - thermodynamics-based flux analysis

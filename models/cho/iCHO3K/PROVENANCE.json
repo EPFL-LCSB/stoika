@@ -1,0 +1,58 @@
+{
+ "model": "iCHO3K, the published generic unblocked model (Chinese hamster ovary cells)",
+ "publication": "Di Giusto P, Choi D-H, Antonakoudis A, et al. A community reconstruction of Chinese hamster metabolism and structural systems biology elucidate metabolic rewiring in lactate-free CHO cells. Cell Systems 17(6):101574 (2026), https://doi.org/10.1016/j.cels.2026.101574",
+ "upstream": {
+  "repository": "https://github.com/LewisLabUCSD/iCHO3K",
+  "commit": "ec770bf2cef78df8a0cce427265db11273eba967",
+  "path": "iCHO3K/Model/iCHO3K_cho_generic_unblocked.xml",
+  "git_blob": "a10ff5abb76142fb01229c9573ba06489096fed8",
+  "last_changed": "commit a56cd7cd, 2026-03-16",
+  "bytes": 16132107,
+  "sha256": "9e8cc6dc1d3d440763baa8bec89b61bb10df3a6bc87da7f4975d738dd9b1eefb",
+  "licence": "CC-BY-4.0, stated in the upstream README.md (section License) at that commit (sha256 05804fa15970c1d08250672d145fa664d9c13c9499ab37fec36cb5030a212c81); the repository has no separate licence file"
+ },
+ "files": {
+  "model.xml": {
+   "sha256": "cd9efba08e68048eec8e36dbc5c41f0c666a3e4235dc7c71dc19c1ff79e4953d",
+   "derived_from": "upstream file above (sha256 9e8cc6dc1d3d440763baa8bec89b61bb10df3a6bc87da7f4975d738dd9b1eefb)",
+   "changes": [
+    "every species gets bqbiol:is https://identifiers.org/bigg.metabolite/<id>, the BiGG id transcribed from the species id (4695 species)",
+    "the 943 species the MetaNetX 4.5 overlay of this model accepts (copies without an estimate from the resolver alone, in a group whose one MNX entity matches every copy's non-H elements and electron count) also get metanetx.chemical, inchikey, and the chebi, kegg.compound and seed.compound ids MNX 4.5 chem_xref maps to that entity (secondary and obsolete ids left out): 943 MNX, 943 InChIKey, 1136 ChEBI, 322 KEGG, 412 SEED resources",
+    "nothing else: reactions, stoichiometry, bounds, reversibility, GPRs, names, metabolite ids, compartments (nine, with im), formulas, charges, gene products, objective and notes are identical to the upstream file"
+   ],
+   "tool": "python-libsbml only (no COBRApy round trip); script scripts/thermo/annotate_icho3k_sbml.py (sha256 e9a667b21b76a722f0a47669634802edb60201c9a8505bdffca781fcb32be9ba) applying data/annotation_overlays/iCHO3K_id_table.tsv (sha256 a0309402288040d51c72d6777786c9ab03ec47ceb73f2407a583f09236de68c2), both in the authors' working repository (not distributed), commit 3497eef2ae775044299f9e88c8828b7caa919e8c",
+   "check": "libsbml reads 0 errors; FBA (biomass_cho) 0 on the shipped bounds and 205.440053 on the all-open test medium, for the upstream file and this one alike"
+  },
+  "thermo.json": {
+   "sha256": "55b3c73b17ef6d06181dd83305a3d3352fd8460aa07f6c6443ea4ccf48bb9827",
+   "what": "standard Gibbs energies of formation, their uncertainties and the compound each metabolite resolves to, keyed by the model's metabolite ids",
+   "built_from": "the upstream model with one bigg.metabolite id per species (sha256 45ff0a581246d734375c936fc46d5204a4bc55175a2b6de3fdbdba62ddec4716): same reactions, metabolites, formulas and compartments as model.xml; the database is keyed by metabolite id, so model.xml loads it",
+   "builder": "resolver v4 of the authors' working repository, commit dc93157af7d5b337d36e79ce5e838be849a3931c (the stoika engine does not include it; stoika-build-thermodb-from-equilibrator does not reproduce this file)",
+   "command": "build_thermodb_from_equilibrator --model iCHO3K.xml --output iCHO3K.json --ph 7.5 --ionic-strength 0.25 --pmg 3.0 --temperature 298.15 --rmse-inf 1e5 -v --compound-resolution fallthrough --annotation-overlay iCHO3K_overlay_combined.tsv",
+   "annotation_overlay": {
+    "combined_sha256": "af3c63fb3443b6cd9f0996a18d91f91804535b779b60f79d035320bc60a0372d",
+    "parts": {
+     "iCHO3K.tsv": "c8d140c3bf96cadf9880c9b4fb7a15e7252301b0c00bcc21bc860a630e1aa8e0",
+     "iCHO3K_mnx45.tsv (MetaNetX 4.5 overlay)": "bf05a3df3509b2a83183cdfca6c7936f293ca8cf445496016e483ee17bd3892a"
+    },
+    "overlay_generator_sha256": "e4198cd82c22d69c9e3d4e7c685359ba7f0ba7a39a82f5ebdb6d2f07ed490b06"
+   },
+   "equilibrator_cache": "compounds.sqlite sha256 12a28e5a639097d39c7fb03bb740b7ddb204a3da8ee6d4bbac413e8b22e5cb28",
+   "counts": "4695 metabolites, 2875 with an estimate",
+   "note": "the pinned build (sha256 7da7b4b2ee377fecf07b86af65ab9c2f729a0e4c610cac4eab0661b394dca9e1) with one change: the overlay path in its build metadata is made relative to the authors' working repository; no value changed"
+  },
+  "compartments.json": {
+   "sha256": "512931f451d65d0bc97a790d4658cdf79f45c81b3f5f7094d435e1f9653d37e5",
+   "source": "data/compartment_data/cho.json of the authors' working repository, commit 35523df112877713d2636bb3112951ada21e48bc; nine compartments with im (the inner mitochondrial membrane); potentials absolute (mV, psi_e = 0)"
+  }
+ },
+ "metanetx": {
+  "release": "MetaNetX/MNXref 4.5 (2025/08/13)",
+  "licence": "CC-BY-4.0 (copyright 2011 SystemsX, SIB Swiss Institute of Bioinformatics); MNXref data may also be subject to the terms of the resources they come from",
+  "citation": "Moretti S et al., Nucleic Acids Res 49(D1):D570-D574 (2021), https://doi.org/10.1093/nar/gkaa992",
+  "chem_xref.tsv": "ba2451ffd9ba3342f8a64a966f8540d08ca82d9f70a28ee84a03aeb0bf6ed135",
+  "chem_prop.tsv": "8463f8ee94a1eaec6d6820a05bf09455675a9eb41ac72230dd0d85c9d6c800d2",
+  "chem_depr.tsv": "de0778d39df767eec7620f318e58e5828902795c48b8f8b388e6f17fdccc6d0d"
+ },
+ "equilibrator": "Beber ME et al., Nucleic Acids Res 50(D1):D603-D609 (2022), https://doi.org/10.1093/nar/gkab1106"
+}

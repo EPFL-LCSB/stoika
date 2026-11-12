@@ -97,6 +97,33 @@ licence.
 6. data/media/yeast/yeast9_shipped_bounds.json lists the exchange bounds
    shipped with yeast-GEM (yeast9), https://github.com/SysBioChalmers/yeast-GEM.
 
+7. iCHO3K (models/cho/iCHO3K/)
+
+   The published iCHO3K model, iCHO3K_cho_generic_unblocked.xml from
+   https://github.com/LewisLabUCSD/iCHO3K (commit
+   ec770bf2cef78df8a0cce427265db11273eba967), by the iCHO3K contributors,
+   licensed under the Creative Commons Attribution 4.0 International License
+   (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Di Giusto P,
+   Choi D-H, Antonakoudis A, et al., Cell Systems 17(6):101574 (2026),
+   https://doi.org/10.1016/j.cels.2026.101574. Changes: BiGG, MetaNetX,
+   InChIKey, ChEBI, KEGG and SEED identifiers added to the species with
+   libsbml; nothing else changed. models/cho/iCHO3K/PROVENANCE.json records
+   the upstream file, its SHA-256 and every change.
+
+   The added MetaNetX identifiers and the cross-references derived from them
+   come from MetaNetX/MNXref release 4.5, copyright 2011 SystemsX, SIB Swiss
+   Institute of Bioinformatics, licensed under CC BY 4.0
+   (https://www.metanetx.org/mnxdoc/mnxref.html); MNXref data may also be
+   subject to the terms of the resources they come from. Moretti S et al.,
+   Nucleic Acids Res 49(D1):D570-D574 (2021),
+   https://doi.org/10.1093/nar/gkaa992.
+
+   models/cho/iCHO3K/thermo.json holds values derived with eQuilibrator
+   (Beber ME et al., Nucleic Acids Res 50(D1):D603-D609 (2022),
+   https://doi.org/10.1093/nar/gkab1106) and resolved through the same
+   MetaNetX 4.5 identifiers. A licence for the derived values was not
+   recorded.
+
 Not bundled: the AGORA2 diet files (downloaded into data/media/diets/ by
 scripts/strata/cohort/acquire_conditions.py from the pinned URLs in
 data/media/diets/manifest.json) and the AGORA2 cohort models (in the data

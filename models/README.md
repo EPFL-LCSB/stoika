@@ -5,7 +5,8 @@ third-party data or derived from it and keep their own terms; `NOTICE` carries
 the attribution texts. SHA-256 digests are of the files as bundled.
 
 Each model has its own folder, `models/<organism>/<model>/`, holding
-everything that model needs: `model.json` (COBRApy JSON), its thermodynamic
+everything that model needs: `model.json` (COBRApy JSON) or `model.xml`
+(SBML), its thermodynamic
 data, `compartments.json` (pH, ionic strength, membrane potential and
 concentration bounds per compartment), its metabolite lexicon and
 `PROVENANCE.json` (the acquisition record: upstream URLs, versions and
@@ -13,7 +14,10 @@ digests). Media are in `data/media/` (`data/media/README.md` says which models
 each one fits); test fixtures are in `tests/data/`. Models, thermodynamic and
 compartment data, lexicons and media are bundled byte for byte as curated by
 the authors; only the text records (`PROVENANCE.json`, `*_doc.md`) were
-edited (local paths removed, paths updated to this layout). "Licence not
+edited (local paths removed, paths updated to this layout). iCHO3K's
+`model.xml` is the published SBML with BiGG and MetaNetX 4.5 identifiers
+added to its species and nothing else changed; its `PROVENANCE.json` and
+`README.md` are generated. "Licence not
 recorded" means that no licence for that specific file was found in the
 provenance records.
 
@@ -28,6 +32,11 @@ provenance records.
 | `data/media/shewanella/minimal.json` | S. oneidensis minimal medium (CENSUS) | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `30e5143c8da8d78aef43f45dd1f92eeb94684af20127d01984f3d04a05d804cf` |
 | `data/media/shewanella/minimal_doc.md` | its sources | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `7c5983358b5f65f68facb8401f9b3f188d868d3336e6909eee70629e1c69400f` |
 | `data/media/yeast/yeast9_shipped_bounds.json` | the 16 uptake bounds shipped with yeast-GEM yeast9, transcribed | yeast-GEM https://github.com/SysBioChalmers/yeast-GEM (yeast9 model file) | yeast9 | licence not recorded for yeast9 (yeast-GEM v8.3.4: CC-BY-4.0) | `83a40f75983d3e9a9533edccf9f2525e434d141a2c340bd87e89f666d7ad5863` |
+| `models/cho/iCHO3K/PROVENANCE.json` | acquisition record for iCHO3K | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `6f64a814d25187d491a7260bb6c37d2242bc5f16860c0110dbb531182e47dbbf` |
+| `models/cho/iCHO3K/README.md` | what the iCHO3K folder holds and how to load it | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `b6024ef4d2186051039ebb2bceb1988c4b8f400d1dd0de6e02f77b171d85794b` |
+| `models/cho/iCHO3K/compartments.json` | CHO compartment data (nine compartments, with im) | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `512931f451d65d0bc97a790d4658cdf79f45c81b3f5f7094d435e1f9653d37e5` |
+| `models/cho/iCHO3K/model.xml` | iCHO3K, published generic unblocked model (SBML), with BiGG and MetaNetX 4.5 identifiers added | https://github.com/LewisLabUCSD/iCHO3K, iCHO3K/Model/iCHO3K_cho_generic_unblocked.xml (Di Giusto et al. 2026, doi:10.1016/j.cels.2026.101574); annotations added with libsbml (MetaNetX 4.5, CC-BY-4.0) | commit ec770bf2cef78df8a0cce427265db11273eba967 | CC-BY-4.0 | `cd9efba08e68048eec8e36dbc5c41f0c666a3e4235dc7c71dc19c1ff79e4953d` |
+| `models/cho/iCHO3K/thermo.json` | eQuilibrator-derived thermodynamic data for iCHO3K (resolver v4 + MetaNetX 4.5) | generated in the authors' working repository with eQuilibrator (Beber et al. 2022, doi:10.1093/nar/gkab1106); identifiers from MetaNetX 4.5 (CC-BY-4.0) | resolver v4, commit dc93157a | licence not recorded | `55b3c73b17ef6d06181dd83305a3d3352fd8460aa07f6c6443ea4ccf48bb9827` |
 | `models/e_coli/e_coli_core/compartments.json` | E. coli compartment data | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `8260cd57c8426668e6402797bb9fa8e4cbd692bba095fc2521852f61ca5dd935` |
 | `models/e_coli/e_coli_core/lexicon.csv` | E. coli core metabolite lexicon | this repository (authors' curation, cited sources in the file's documentation) | - | Apache-2.0 (stoika) | `32509914dd2088212918095e691d405403068a2dfd26327410638e4cf126e83f` |
 | `models/e_coli/e_coli_core/model.json` | E. coli core model (Listing 1) | BiGG Models, https://bigg.ucsd.edu (exact download not recorded) | not recorded | BiGG Models terms (research and non-profit use; see NOTICE) | `97c6e9116d0f7d3be1c41fe14e5741a702e875be3ff26ed41e2a2a062d5db5da` |
@@ -77,6 +86,7 @@ ionic-strength and concentration values documented for CHO):
 * `models/e_coli/e_coli_core/compartments.json`: doi:10.1016/0022-2836(91)90212-O, doi:10.1038/nchembio.186, doi:10.1128/JB.00615-07
 * `tests/data/compartment_data/yeast.json`: doi:10.1016/j.bbabio.2017.06.005, doi:10.1021/cr500448t, doi:10.1089/ars.2009.2996, doi:10.1091/mbc.e04-11-0973, doi:10.1099/mic.0.022038-0, doi:10.1111/j.1742-4658.2009.07517.x, doi:10.1146/annurev.biochem.73.011303.074134, doi:10.1152/physrev.2001.81.1.1, doi:10.1186/1475-2859-10-S1-S6
 * `tests/data/compartment_data/human.json`: doi:10.1016/j.bbrc.2004.11.105, doi:10.1016/j.ceca.2008.01.005, doi:10.1073/pnas.95.12.6803, doi:10.1146/annurev-physiol-012110-142317, doi:10.1529/biophysj.107.122762
+* `models/cho/iCHO3K/compartments.json`: doi:10.1016/j.bbamem.2011.12.026, doi:10.1016/j.bbrc.2004.11.105, doi:10.1016/j.ceca.2008.01.005, doi:10.1073/pnas.95.12.6803, doi:10.1146/annurev-physiol-012110-142317, doi:10.1529/biophysj.107.122762
 
 The publication models use the compartment table of their deposit
 (`models/*/*/compartments.json`); the yeast deposit's table as published is
