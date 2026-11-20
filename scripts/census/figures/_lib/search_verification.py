@@ -48,7 +48,7 @@ METHOD = {'census_expansion': ('CENSUS', CENSUS_COLORS['census_expansion']),
           'clingo_lpx_brave': ('reference search', CENSUS_COLORS['brave_reasoning'])}
 LAYER = {'fba': ('FBA', CENSUS_COLORS['fba']),
          'loopless': ('loopless', CENSUS_COLORS['loopless']),
-         'tfa': ('TFA', CENSUS_COLORS['tfa'])}
+         'tfa': ('TFA, δ = 0', CENSUS_COLORS['tfa'])}
 GREY_TEXT = '#4D4D4D'
 
 
@@ -386,7 +386,7 @@ def robust_bounds(ax, ctx):
     layers, floors = ['fba', 'loopless', 'tfa', 'strict'], [1e-7, 1e-6]
     for yy, layer in enumerate(layers):
         name, color = LAYER['tfa' if layer == 'strict' else layer]
-        ax.text(-0.62, yy, 'TFA, strict' if layer == 'strict' else name,
+        ax.text(-0.62, yy, 'TFA, δ > 0' if layer == 'strict' else name,
                 ha='right', va='center', fontsize=PT.BODY)
         for xx, eps in enumerate(floors):
             if layer == 'strict':
@@ -427,7 +427,7 @@ def ed_membership(ax, ctx):
     lines = [('loopless', 15), ('loopless', 16), ('tfa', 15), ('tfa', 16),
              ('strict', 18), ('strict', 19)]
     for yy, (layer, ceiling) in enumerate(lines):
-        label = (f'TFA strict, C = {ceiling}' if layer == 'strict'
+        label = (f'TFA, δ > 0, C = {ceiling}' if layer == 'strict'
                  else f'{LAYER[layer][0]}, C = {ceiling}')
         ax.text(-0.62, yy, label, ha='right', va='center', fontsize=PT.BODY)
         unions = set()

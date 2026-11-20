@@ -48,7 +48,7 @@ def floor(ax,ctx):
 
 def directions(ax,ctx):
     labels=[];y=0
-    for variant,short in [("floor_1e-05","Native"),("loopless","Loopless"),("strict_dg","Strict DG")]:
+    for variant,short in [("floor_1e-05","Native / "),("loopless","Loopless / "),("strict_dg","")]:
         for arm in ["fba","tfa"]:
             ds=[d for d in records(ctx.data,"robustness") if d["context"]==variant+"_"+arm]
             if not ds:continue
@@ -58,7 +58,8 @@ def directions(ax,ctx):
             ax.plot(lo,y,"o",color=COLORS[arm],ms=4)
             if hi>lo:ax.plot(hi,y,"|",color=COLORS[arm],ms=8)
             k=d["minimum_bracket"]["lower"]
-            labels.append(f"{short} / {arm.upper()}\nk*={k}, K={k+3}")
+            name="FBA" if arm=="fba" else ("TFA, δ > 0" if variant=="strict_dg" else "TFA, δ = 0")
+            labels.append(f"{short}{name}\nk*={k}, K={k+3}")
             source(ctx,variant+"/"+arm,lo,hi,"union_size_bracket",minimum=k,absolute_ceiling=k+3)
             y+=1
     ax.set_yticks(range(y),labels);ax.invert_yaxis()
@@ -68,7 +69,7 @@ def directions(ax,ctx):
 
 def rejection(ax,ctx):
     ds=records(ctx.data,"robustness")
-    variants=[("floor_1e-05",r"Floor $10^{-5}$"),("floor_1e-06",r"Floor $10^{-6}$"),("floor_1e-07",r"Floor $10^{-7}$"),("presolve","Presolve 2"),("scale100","Units ×100"),("loopless","Loopless"),("strict_dg","Strict DG")]
+    variants=[("floor_1e-05",r"Floor $10^{-5}$"),("floor_1e-06",r"Floor $10^{-6}$"),("floor_1e-07",r"Floor $10^{-7}$"),("presolve","Presolve 2"),("scale100","Units ×100"),("loopless","Loopless"),("strict_dg","TFA, δ > 0")]
     for i,(key,label) in enumerate(variants):
         rows=[r for d in ds if d["info"]["variant"]==key for r in d["runs"]]
         rejected=sum(r["invalid"] for r in rows)

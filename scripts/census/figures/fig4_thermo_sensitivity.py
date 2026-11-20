@@ -1,4 +1,4 @@
-"""Figure 4 of the article: Loopless and thermodynamic constraints retain the ED participation pattern; a strict driving-force margin shifts it to larger subnetworks.
+"""Figure 4 of the article: Loopless and thermodynamic constraints retain the ED participation pattern; a positive driving-force margin shifts it to larger subnetworks.
 
 Registry key ``fig18`` in ``_lib/figures.yaml``; drawing code ``_lib/search_verification.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:
