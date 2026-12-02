@@ -46,3 +46,12 @@ First CENSUS content in stoika, on the same engine.
   `docs/census/TOOLCHAIN.md` (exact toolchain).
 - `models/`: iML1515 (E. coli), iJN1462 (P. putida) and iSO783
   (S. oneidensis), each with its thermodynamic and compartment data.
+- Controlled FBA/TFA benchmark (Additional file 1, Section 11, Tables L-Q,
+  Figs O and P): `scripts/census/benchmark/` (benchmark modules, campaign
+  driver and supervisor, the declared sensitivity family, the analysis,
+  table and figure scripts, the final diagnostic; guide in its README),
+  `scripts/census/fba_tfa_benchmark/` (preparation-stage checks),
+  `scripts/census/figures/figO_fba_tfa_benchmark.py` and
+  `figP_fba_tfa_sensitivity.py`, and two test modules. Its record is a
+  second CENSUS archive file, `census_fba_tfa_benchmark.tar.gz`
+  (`docs/census/DATA.md`).

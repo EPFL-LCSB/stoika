@@ -61,10 +61,14 @@ python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --ex
 | Fig L (Additional file 1) | `python scripts/census/figures/figL_whole_network_tasks.py --data-root data/archive` | archive: `results/census/participation_study/` |
 | Fig M (Additional file 1) | `python scripts/census/figures/figM_counterexample.py --data-root data/archive` | archive: `results/census/participation_followup/` |
 | Fig N (Additional file 1) | `python scripts/census/figures/figN_cofactor_routes.py --data-root data/archive` | archive: `results/census/participation_followup/` |
+| Fig O (Additional file 1) | `python scripts/census/figures/figO_fba_tfa_benchmark.py --data-root data/archive` | archive: `results/census/fba_tfa_benchmark/analysis/` |
+| Fig P (Additional file 1) | `python scripts/census/figures/figP_fba_tfa_sensitivity.py --data-root data/archive` | archive: `results/census/fba_tfa_benchmark/analysis/`, `results/census/fba_tfa_benchmark/sensitivity_debris0/analysis/` |
 | Table A (Additional file 1) | `python scripts/census/figures/tableA_maintenance_unions.py --data-root data/archive` | archive: `results/census/maintenance_summary/` |
 | Method runs (Figs 1-2, A-N, Table A records) | see scripts/census/method/README.md | shipped: `configs/census/`, `models/e_coli/iML1515/model.json`, `models/pseudomonas/iJN1462/model.xml` |
 | Exact certification (Figs 3, 4, 7, M records) | see scripts/census/exact/README.md | shipped: `configs/census/`, `docs/census/TOOLCHAIN.md` |
 | Curation pilot (Fig 6, Tables 2, G-K records) | see scripts/census/curation/README.md | shipped: `docs/census/curation_pilot_protocol.md`, `models/pseudomonas/iJN1462/model.xml`; archive: `results/census/curation_pilot/frozen_protocol.json`, `results/census/curation_pilot/frozen_protocol.sha256` |
+| Tables L-Q (Additional file 1): benchmark analysis, final diagnostic and satisfiable recheck | see scripts/census/benchmark/README.md (ten analysis scripts, --data-root data/archive; Tables L, N, Q written from the reports) | archive: `results/census/fba_tfa_benchmark/`, `results/census/validation_campaign/frozen/` |
+| Controlled FBA/TFA benchmark runs (Tables L-Q, Figs O-P records) | see scripts/census/benchmark/README.md | shipped: `docs/census/TOOLCHAIN.md`, `models/e_coli/e_coli_core/model.json`; archive: `results/census/fba_tfa_benchmark/manifest.json`, `results/census/fba_tfa_benchmark/main/CAMPAIGN.json`, `results/census/fba_tfa_benchmark/proof_tools/`, `results/census/validation_campaign/frozen/` |
 | Tables 1, 2 (article), B-K and the task-context table (Additional file 1) | not scripted in this release: written in the manuscript from the recorded summaries their captions name | archive: `results/census/curation_pilot/`, `results/census/participation_study/`, `results/census/ceiling_series/`, `results/census/membership_baseline/`, `results/census/soundness_followup/`, `results/census/scip_exact_pilot/` (not all are in the archive yet; see DATA.md) |
 
 Each figure script writes `<Name>.png`, `.pdf`, `_source_map.tsv` and
@@ -75,6 +79,31 @@ with a published file. Fonts are pinned per figure
 with matplotlib 3.10.6, Pillow 11.3.0 and NumPy 2.3.3; other versions draw
 the same figures with small pixel differences. For byte-identical files:
 `python -m pip install matplotlib==3.10.6 pillow==11.3.0 numpy==2.3.3`.
+
+## Controlled FBA/TFA benchmark
+
+Additional file 1, Section 11 (Tables L-Q, Figs O and P) runs five procedures
+on the frozen E. coli core family at the same absolute ceilings (C = 36, 37
+and 39): FBA support enumeration (A), the same enumeration followed by an
+existential TFA (δ = 0) filter (B), direct TFA support enumeration (C),
+CENSUS under TFA (D) and CENSUS under FBA as a control (E), with Z3 on one
+thread and 1,800 s per run; a declared sensitivity family and a final
+targeted diagnostic follow. The code is in `scripts/census/benchmark/` (its
+README lists every script, the order in which the analysis scripts run and
+how the copies relate to the recorded ones), the tests in
+`tests/census/test_fba_tfa_benchmark.py` and `test_fba_tfa_debris0.py`; they
+need z3 and cvc5, and the tests that read the records or check proofs skip,
+with the reason, until the benchmark archive and the pinned Ethos are in
+place. The complete record (protocol, manifests, ledgers, witnesses, saved
+queries, proofs, Ethos outputs, reports) is the archive file
+`census_fba_tfa_benchmark.tar.gz` (`docs/census/DATA.md`). Figs O and P and
+the products behind Tables M, O and P are redrawn from it without a solver
+(table above); re-running a campaign needs the exact toolchain of
+`docs/census/TOOLCHAIN.md`, up to 6 h, and the numerical stack the core
+family was frozen with: each run rebuilds the family and compares it with the
+frozen one bit for bit, which NumPy 2.3.3 with its default BLAS threading
+reproduces and one BLAS thread or NumPy 2.4.6 does not (details in the
+benchmark README).
 
 ## Re-running the analyses
 

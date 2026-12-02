@@ -1,9 +1,13 @@
 # CENSUS paper figures and tables
 
-One script per figure of the article (Figs 1–7) and of Additional file 1 (Figs A–N), and one per
+One script per figure of the article (Figs 1–7) and of Additional file 1 (Figs A–P), and one per
 regenerated table. They redraw from recorded results under `results/census/` and never solve
 anything. All drawing code is in `_lib/` (one module per topic, composed by `_lib/kit.py`; the
 layouts, panel letters and captions are in `_lib/figures.yaml`); `_common.py` is the runner.
+Figs O and P (the controlled FBA/TFA benchmark) are drawn by the benchmark's own figure scripts
+(`../benchmark/analysis/make_figures.py` and `make_figures_debris0.py`; guide in
+`../benchmark/README.md`); their wrappers here take the same `--data-root` and `--out-dir` and
+write the four panels of each figure, one image each, in the records' layout under `--out-dir`.
 
 ```bash
 python scripts/census/figures/fig1_counted_object.py                 # writes figures/census/paper/Fig1.{png,pdf}
@@ -43,6 +47,8 @@ python scripts/census/figures/fig1_counted_object.py --data-root DIR --out-dir O
 | Fig L | `figL_whole_network_tasks.py` | `fig13` | `_lib/participation_study.py` | `participation_study` |
 | Fig M | `figM_counterexample.py` | `fig14` | `_lib/followup_checks.py` | `participation_followup` |
 | Fig N | `figN_cofactor_routes.py` | `fig15` | `_lib/followup_checks.py` | `participation_followup` |
+| Fig O | `figO_fba_tfa_benchmark.py` | none | `../benchmark/analysis/make_figures.py` | `fba_tfa_benchmark` |
+| Fig P | `figP_fba_tfa_sensitivity.py` | none | `../benchmark/analysis/make_figures_debris0.py` | `fba_tfa_benchmark` |
 
 The commands that produced those results are in `../method/README.md`, `../exact/README.md` and
 `../curation/README.md`.
@@ -55,4 +61,6 @@ The commands that produced those results are in `../method/README.md`, `../exact
 
 The other tables (Tables 1–2 of the article, Tables B–K and the task-context table of Additional file 1)
 were written by hand in the manuscript from the recorded summaries named in their captions; no script
-regenerates them yet.
+regenerates them yet. Tables L–Q of Additional file 1 (the benchmark) were written from the products
+of `../benchmark/analysis/` (Tables M, O and P) and from the benchmark reports (Tables L, N and Q);
+see `../benchmark/README.md`.
