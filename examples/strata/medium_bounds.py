@@ -1,4 +1,4 @@
-"""Listing 1 of the STRATA paper: a medium is set by reaction bounds.
+"""Listing S1 of the STRATA paper: a medium is set by reaction bounds.
 
 Glucose uptake is limited to 5 mmol/gDW/h and acetate secretion of at least
 2 mmol/gDW/h is required, by editing two exchange-reaction bounds before the

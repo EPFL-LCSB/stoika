@@ -40,7 +40,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts" / "strata" / "benchmark"))
 
 SLUG = "publication_panel_v1"
-CFG = ROOT / f"configs/strata/{SLUG}"
+CFG = ROOT / "configs/strata/benchmark/publication_panel"
 REG = {r["case_id"]: r for r in
        json.loads((CFG / "publication_panel_registry.json").read_text())}
 POLICY = json.loads((CFG / "publication_panel_policy.json").read_text())
@@ -249,6 +249,19 @@ def run_strata(case_id: str, representation: str) -> dict:
 
 #: Reference packages for the thermodynamic level, per case. A case with no
 #: usable package has no such level; it is not substituted from another organism.
+def data_path(rel: str) -> Path:
+    """``ROOT / rel``, or its copy in the unpacked data archive (``data/archive/``).
+
+    iJO1366's eQuilibrator database (7.8 MB) is not in the repository; the
+    STRATA data archive (``strata_supporting_records``) holds it at the same
+    relative path, so ``fetch_data_archive.py --extract`` puts it at
+    ``data/archive/data/equilibrator_thermo/iJO1366.json``.
+    """
+    here = ROOT / rel
+    archived = ROOT / "data/archive" / rel
+    return here if here.exists() or not archived.exists() else archived
+
+
 THERMO_PACKAGE = {
     "PUB_EC": {"thermo": "data/equilibrator_thermo/iJO1366.json",
                "compartments": "models/e_coli/e_coli_core/compartments.json",
@@ -334,9 +347,9 @@ def run_strata_tfba(case_id: str) -> dict:
 
     t = time.monotonic()
     cfg = ThermoSetupConfig(
-        thermo_data_filepath=ROOT / spec["thermo"],
-        compartment_data_filepath=ROOT / spec["compartments"],
-        lexicon_filepath=(ROOT / spec["lexicon"]) if spec["lexicon"] else None)
+        thermo_data_filepath=data_path(spec["thermo"]),
+        compartment_data_filepath=data_path(spec["compartments"]),
+        lexicon_filepath=data_path(spec["lexicon"]) if spec["lexicon"] else None)
     tm = setup_thermo_model(base, cfg, model_name_suffix="ladder").thermo_model
     tm.prepare_thermo_data(assume_input_dgf_units=tm.thermo_db_units)
     tm._preserve_thermo_during_build = True
@@ -384,11 +397,14 @@ def main() -> int:
     ap.add_argument("--case", required=True)
     ap.add_argument("--block", type=int, required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--ledger", default="phase",
+    ap.add_argument("--ledger", default="fig123",
                     choices=("phase", "followup", "fig123"),
-                    help="'phase' is the publication-panel ledger (closed); "
-                         "'followup' is the separately-bound ledger for live "
-                         "follow-up work after that phase's window expired")
+                    help="'fig123' (default) is the ledger of the runs behind "
+                         "Figs S3-S7, the one the drivers use; 'phase' is the "
+                         "publication-panel ledger (closed: it needs that "
+                         "phase's clock file); 'followup' is the separately-bound "
+                         "ledger for follow-up work after that phase's window "
+                         "expired")
     ap.add_argument("--kind", default="measured",
                     help="'measured' for a panel run; 'diagnostic' for a smoke "
                          "or gate run, which is capped separately")

@@ -43,8 +43,8 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts" / "strata" / "benchmark"))
 
 SLUG = "publication_panel_v1"
-CFG = ROOT / f"configs/strata/{SLUG}"
-OUT = ROOT / f"results/strata/{SLUG}/raw_variability"
+CFG = ROOT / "configs/strata/benchmark/publication_panel"
+OUT = ROOT / "results/strata/benchmark/publication_panel/raw_variability"
 REG = {r["case_id"]: r for r in
        json.loads((CFG / "publication_panel_registry.json").read_text())}
 

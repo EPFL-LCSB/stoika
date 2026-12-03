@@ -1,25 +1,39 @@
 #!/usr/bin/env python3
 """Download a chapter's data archive (STRATA or CENSUS) from Zenodo into data/archive/.
 
-The archive ([Zenodo DOI pending]) holds the recorded results and the cohort
-models that the figure, benchmark and cohort scripts read. Every downloaded file
-is checked against the SHA-256 listed in the chapter's ``data_archive_manifest.json``
-(``scripts/strata/`` or, with ``--chapter census``, ``scripts/census/``); a file that the manifest does not list, or whose checksum
-differs, is refused. Existing files are never overwritten silently: a file that
-is already present with the right checksum is kept, and one with a different
-checksum stops the run unless ``--replace`` is given.
+STRATA's data files are in the Zenodo record *STRATA software and
+reproducibility materials (v0.2.0)*, DOI 10.5281/zenodo.24800068
+(https://zenodo.org/records/24800068), which the manifest names, so no URL is
+needed. That record also holds the source archive of release v0.2.0,
+REPRODUCE.md and SHA256SUMS; this script downloads only the data files the
+manifest lists (the recorded results, the cohort models and the historical
+code states that the figure, benchmark and cohort scripts read). The CENSUS
+archive is not published yet ([Zenodo DOI pending]): ``--chapter census``
+needs its record URL.
+
+Every downloaded file is checked against the SHA-256 listed in the chapter's
+``data_archive_manifest.json`` (``scripts/strata/`` or, with ``--chapter census``,
+``scripts/census/``); a file of the record that the manifest does not know,
+or whose checksum differs, is refused. Existing files are never overwritten
+silently: a file that is already present with the right checksum is kept, and
+one with a different checksum stops the run unless ``--replace`` is given.
+Before the record is public, Zenodo answers with an error and nothing is
+downloaded.
 
 Usage::
 
-    python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id>
-    python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract
+    python scripts/strata/fetch_data_archive.py
+    python scripts/strata/fetch_data_archive.py --extract
     python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
 
 ``--extract`` unpacks downloaded ``.zip`` / ``.tar.gz`` files into the folder
 (``--dest``, default ``data/archive``), so that it can be passed to the figure
 scripts as ``--data-root``, and then checks every unpacked member against the
 size and SHA-256 that the manifest's ``members`` list gives for it.
-``--verify-only`` repeats that member check on an unpacked folder.
+``--verify-only`` repeats that member check on an unpacked folder. Both fail
+(exit status 1) when a listed member is missing or differs. Archives that are
+already present with the right checksum are unpacked again by ``--extract``;
+when every listed file is present, Zenodo is not contacted.
 """
 from __future__ import annotations
 
@@ -30,6 +44,8 @@ import re
 import shutil
 import sys
 import tarfile
+import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -39,6 +55,8 @@ ROOT = HERE.parents[1]
 MANIFEST = HERE / "data_archive_manifest.json"
 #: Each chapter's archive manifest; both archives unpack into the same folder.
 MANIFESTS = {"strata": MANIFEST, "census": ROOT / "scripts/census/data_archive_manifest.json"}
+#: Download URL of one file of a published Zenodo record.
+FILE_URL = "https://zenodo.org/records/{id}/files/{name}?download=1"
 
 
 def record_id(url: str) -> str:
@@ -70,10 +88,48 @@ def safe_extract(path: Path, dest: Path) -> None:
             t.extractall(dest, filter="data")
 
 
+def open_url(url: str, what: str):
+    """``urlopen`` that turns an HTTP or network error into a refusal."""
+    try:
+        return urllib.request.urlopen(url, timeout=60)
+    except urllib.error.HTTPError as exc:
+        raise SystemExit(f"{what}: Zenodo answered {exc.code} {exc.reason} for {url}; the "
+                         "record is not published yet, or the URL is wrong. Nothing more "
+                         "is downloaded.") from None
+    except urllib.error.URLError as exc:
+        raise SystemExit(f"{what}: Zenodo could not be reached ({exc.reason}); "
+                         "nothing more is downloaded") from None
+
+
+def record_files(record: dict) -> list[str]:
+    """File names of a Zenodo record, from its API answer (a list or 'entries')."""
+    files = record.get("files") or []
+    if isinstance(files, dict):
+        files = files.get("entries") or []
+        if isinstance(files, dict):
+            files = list(files.values())
+    return [f.get("key") or f.get("filename") for f in files if isinstance(f, dict)]
+
+
+def resolve_record(url: str | None, manifest: dict, chapter: str) -> tuple[str, dict]:
+    """The record id to download from and the manifest's record block (or {})."""
+    record = manifest.get("record")
+    record = record if isinstance(record, dict) else {}
+    if url is None:
+        url = record.get("url")
+        if not url:
+            raise SystemExit(f"the {chapter.upper()} data archive is not published yet "
+                             f"({manifest.get('record', 'no record named')}); give its "
+                             "record URL, https://zenodo.org/records/<id>")
+    return record_id(url), record
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("record_url", help="Zenodo record URL, https://zenodo.org/records/<id>")
+    ap.add_argument("record_url", nargs="?", default=None,
+                    help="Zenodo record URL, https://zenodo.org/records/<id> (default: "
+                         "the record the chapter's manifest names)")
     ap.add_argument("--dest", type=Path, default=ROOT / "data/archive",
                     help="download folder (default: data/archive)")
     ap.add_argument("--chapter", choices=sorted(MANIFESTS), default="strata",
@@ -97,25 +153,42 @@ def main(argv: list[str] | None = None) -> int:
     if not expected:
         raise SystemExit(f"{args.manifest} lists no files yet (the archive is not published); "
                          "nothing can be verified, so nothing is downloaded")
-    api = f"https://zenodo.org/api/records/{record_id(args.record_url)}"
-    with urllib.request.urlopen(api, timeout=60) as response:
-        record = json.load(response)
     args.dest.mkdir(parents=True, exist_ok=True)
-    for item in record.get("files", []):
-        name = item["key"]
-        if name not in expected:
+    local = {name: args.dest / name for name in expected}
+    if all(path.is_file() and sha256(path) == expected[name] for name, path in local.items()):
+        print(f"all {len(local)} files present with the right checksum; Zenodo not contacted")
+        if args.extract:
+            for name, path in sorted(local.items()):
+                if name.endswith((".zip", ".tar.gz", ".tgz")):
+                    safe_extract(path, args.dest)
+                    print(f"{name}: unpacked")
+        return verify_members(manifest, args.dest) if args.extract else 0
+    rid, record = resolve_record(args.record_url, manifest, args.chapter)
+    other = record.get("other_files", {})
+    with open_url(f"https://zenodo.org/api/records/{rid}", f"record {rid}") as response:
+        names = record_files(json.load(response))
+    for name in names:
+        if name not in expected and name not in other:
             raise SystemExit(f"{name}: not listed in {args.manifest.name}; refused")
+    lacking = sorted(set(expected) - set(names))
+    if lacking:
+        raise SystemExit(f"record {rid} lacks {', '.join(lacking)}; nothing is downloaded")
+    for name in sorted(set(names) & set(other)):
+        print(f"{name}: not a data file; not downloaded")
+    for name in sorted(expected):
         target = args.dest / name
         if target.exists():
             if sha256(target) == expected[name]:
                 print(f"{name}: present, checksum ok")
+                if args.extract:
+                    safe_extract(target, args.dest)
                 continue
             if not args.replace:
                 raise SystemExit(f"{name}: present with a different checksum; "
                                  "rerun with --replace to download it again")
+        url = FILE_URL.format(id=rid, name=urllib.parse.quote(name))
         partial = target.with_name(target.name + ".part")
-        with urllib.request.urlopen(item["links"]["self"], timeout=60) as response, \
-                partial.open("wb") as out:
+        with open_url(url, name) as response, partial.open("wb") as out:
             shutil.copyfileobj(response, out)
         if sha256(partial) != expected[name]:
             partial.unlink()
@@ -129,19 +202,22 @@ def main(argv: list[str] | None = None) -> int:
 
 def verify_members(manifest: dict, dest: Path) -> int:
     """Check every member the manifest lists that is present under ``dest``."""
-    bad, present = [], 0
+    bad, present, missing = [], 0, []
     for member in manifest.get("members", []):
         path = dest / member["path"]
         if not path.is_file():
+            missing.append(member["path"])
             continue
         present += 1
         if path.stat().st_size != member["bytes"] or sha256(path) != member["sha256"]:
             bad.append(member["path"])
     print(f"members: {present} of {len(manifest.get('members', []))} present, "
-          f"{len(bad)} differ from the manifest")
+          f"{len(missing)} missing, {len(bad)} differ from the manifest")
     for path in bad[:20]:
         print(f"  differs: {path}")
-    return 1 if bad else 0
+    for path in missing[:20]:
+        print(f"  missing: {path}")
+    return 1 if bad or missing else 0
 
 
 if __name__ == "__main__":

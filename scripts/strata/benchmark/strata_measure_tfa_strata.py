@@ -35,14 +35,28 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts" / "strata" / "benchmark"))
 
 SLUG = "publication_panel_v1"
-OUT = ROOT / f"results/strata/{SLUG}/tfa"
-CFG = ROOT / f"configs/strata/{SLUG}"
+OUT = ROOT / "results/strata/benchmark/publication_panel/tfa"
+CFG = ROOT / "configs/strata/benchmark/publication_panel"
 REG = {r["case_id"]: r for r in
        json.loads((CFG / "publication_panel_registry.json").read_text())}
 
 #: Reference packages by case. Each case uses its OWN source package; the
 #: eQuilibrator entry exists only for PUB_EC, as the contrast that shows the
 #: zero-growth boundary is a property of the reference data.
+def data_path(rel: str) -> Path:
+    """``ROOT / rel``, or its copy in the unpacked data archive (``data/archive/``).
+
+    iJO1366's eQuilibrator database (7.8 MB) and the ETFL database converted to
+    this package's JSON form (``DB_AlbertyUpdate.json``, 15.5 MB) are not in the
+    repository; the STRATA data archive (``strata_supporting_records``) holds
+    them at the same relative paths, so ``fetch_data_archive.py --extract`` puts
+    them under ``data/archive/``.
+    """
+    here = ROOT / rel
+    archived = ROOT / "data/archive" / rel
+    return here if here.exists() or not archived.exists() else archived
+
+
 REFERENCES_BY_CASE = {
     "PUB_SC": {
         "source_yetfl": {
@@ -75,7 +89,7 @@ REFERENCES_BY_CASE = {
 
 REFERENCES = {
     "source_etfl_alberty": {
-        "thermo_json": ROOT / "results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.json",
+        "thermo_json": data_path("results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.json"),
         "compartments": ROOT / "models/e_coli/iJO1366/compartments.json",
         "lexicon": ROOT / "models/e_coli/iJO1366/lexicon.csv",
         "provenance": ("the ETFL repository's own thermo_data.thermodb "
@@ -88,7 +102,7 @@ REFERENCES = {
                        "SEED annotations for 1611 of them"),
     },
     "source_etfl_alberty_matched": {
-        "thermo_json": ROOT / "results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.json",
+        "thermo_json": data_path("results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.json"),
         "compartments": ROOT / "models/e_coli/e_coli_core/compartments.json",
         "lexicon": ROOT / "models/e_coli/iJO1366/lexicon.csv",
         "provenance": ("the ETFL database and lexicon, with THIS PROJECT's "
@@ -101,7 +115,7 @@ REFERENCES = {
                        "psi_c = -150 mV, psi_p = psi_e = 0."),
     },
     "equilibrator": {
-        "thermo_json": ROOT / "data/equilibrator_thermo/iJO1366.json",
+        "thermo_json": data_path("data/equilibrator_thermo/iJO1366.json"),
         "compartments": ROOT / "models/e_coli/e_coli_core/compartments.json",
         "lexicon": None,
         "provenance": ("the project's eQuilibrator-derived package; NOT the "
@@ -197,8 +211,10 @@ def main() -> int:
     ap_ = argparse.ArgumentParser()
     ap_.add_argument("--case", default="PUB_EC")
     ap_.add_argument("--rep", type=int, default=0)
-    ap_.add_argument("--ledger", default="phase",
-                     choices=("phase", "followup", "fig123"))
+    ap_.add_argument("--ledger", default="fig123",
+                     choices=("phase", "followup", "fig123"),
+                     help="'fig123' (default) is the ledger the drivers use; "
+                          "'phase' is the closed publication-panel ledger")
     ap_.add_argument("--out", default=str(OUT / "tfa_qualification.json"))
     a = ap_.parse_args()
 

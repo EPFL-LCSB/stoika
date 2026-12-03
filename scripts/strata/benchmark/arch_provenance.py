@@ -27,7 +27,7 @@ import sys
 import time
 from pathlib import Path
 
-from stoika.repo_root import repository_root  # noqa: E402
+from stoika.repo_root import repository_root, source_revision  # noqa: E402
 ROOT = repository_root(__file__)
 OUT = ROOT / os.environ.get("ARCH_OUT", "results/strata/benchmark/run")
 
@@ -40,9 +40,17 @@ def _run(*cmd: str) -> str:
         return f"<unavailable: {exc}>"
 
 
-def _diff(paths: tuple[str, ...]) -> bytes:
+def _diff(paths: tuple[str, ...]) -> bytes | None:
+    """Uncommitted changes under ``paths``; None in a copy without .git
+    (a release archive or ZIP download), where no change can be measured."""
+    if source_revision(ROOT) is None:
+        return None
     return subprocess.run(["git", "diff", "HEAD", "--", *paths],
                           capture_output=True, cwd=ROOT, check=True).stdout
+
+
+def _sha(data: bytes | None) -> str | None:
+    return None if data is None else hashlib.sha256(data).hexdigest()
 
 
 def _untracked(path: str) -> list[str]:
@@ -87,20 +95,19 @@ def _host() -> dict:
 @functools.lru_cache(maxsize=1)
 def collect() -> dict:
     src_diff = _diff(("src",))
-    untracked = _untracked("src")
+    untracked = _untracked("src") if src_diff is not None else []
     return {
         "collected_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "git_head": _run("git", "rev-parse", "HEAD").strip(),
+        "git_head": source_revision(ROOT),
         "git_branch": _run("git", "rev-parse", "--abbrev-ref", "HEAD").strip(),
-        "src_dirty_diff_sha256": hashlib.sha256(src_diff).hexdigest(),
-        "src_dirty_diff_bytes": len(src_diff),
+        "src_dirty_diff_sha256": _sha(src_diff),
+        "src_dirty_diff_bytes": None if src_diff is None else len(src_diff),
         "src_dirty_files": _run("git", "diff", "HEAD", "--name-only", "--",
                                 "src").split(),
         "src_untracked_files": {
             p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
             for p in untracked},
-        "arch_scripts_diff_sha256": hashlib.sha256(
-            _diff(("scripts/strata/benchmark",))).hexdigest(),
+        "arch_scripts_diff_sha256": _sha(_diff(("scripts/strata/benchmark",))),
         "arch_scripts_untracked": _untracked("scripts/strata/benchmark"),
         "versions": _versions(),
         "host": _host(),
@@ -114,9 +121,11 @@ def snapshot(dest: Path | None = None) -> Path:
     scripts, which are what drove the timing) next to the results."""
     dest = dest or OUT / "source_snapshot"
     dest.mkdir(parents=True, exist_ok=True)
-    (dest / "src_dirty.diff").write_bytes(_diff(("src",)))
-    (dest / "arch_scripts.diff").write_bytes(_diff(("scripts/strata/benchmark",
-                                                    "tests/unit/strata")))
+    for name, paths in (("src_dirty.diff", ("src",)),
+                        ("arch_scripts.diff", ("scripts/strata/benchmark", "tests/unit/strata"))):
+        diff = _diff(paths)
+        if diff is not None:          # a copy without .git has no diff to save
+            (dest / name).write_bytes(diff)
     for p in _untracked("src") + _untracked("scripts/strata/benchmark"):
         target = dest / "untracked" / p
         target.parent.mkdir(parents=True, exist_ok=True)

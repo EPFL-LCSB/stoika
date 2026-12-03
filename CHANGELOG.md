@@ -2,7 +2,13 @@
 
 All notable changes to stoika are documented in this file.
 
-## 0.1.0a2 - STRATA snapshot (unreleased)
+## 0.2.0 - 2026-12-03
+
+First public release, with STRATA and CENSUS. Archived on Zenodo with the
+STRATA paper's reproducibility materials: STRATA software and reproducibility materials (v0.2.0),
+https://doi.org/10.5281/zenodo.24800068 (tag `v0.2.0`).
+
+### STRATA
 
 First STRATA content in stoika.
 
@@ -13,7 +19,7 @@ First STRATA content in stoika.
 - STRATA engine: metabolic model, stored optimization problem and solver
   model as separate layers; FBA and TFA formulations; Gurobi and CPLEX
   adapters; variability analysis.
-- `examples/strata/`: the examples cited by the paper, including Listing 1
+- `examples/strata/`: the examples cited by the paper, including Listing S1
   (`medium_bounds.py`).
 - `tutorials/strata/`: five numbered tutorials on the E. coli core model, as
   jupytext sources and executed notebooks.

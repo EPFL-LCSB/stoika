@@ -200,6 +200,13 @@ def code_changed(*recorded):
         print("note: code changed since these results were recorded:", ", ".join(changed))
 
 
+def _frozen_policy():
+    """frozen_policy.py of this folder (a third-party input may be withheld by the data archive)."""
+    spec=importlib.util.spec_from_file_location('strata_frozen_policy',Path(__file__).resolve().parent/'frozen_policy.py')
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module
+
+
 def validate_report(source,report):
     assert report['status']=='passed_checked_source_backed_constraint_transfer'
     assert report['source_provenance_sha256']==sha(SOURCE)
@@ -207,7 +214,9 @@ def validate_report(source,report):
     # Recorded data must match; code may have changed since the measurement (reported only).
     for path,digest in report['output_sha256'].items():assert sha(ROOT/path)==digest,path
     protocol=report['protocol']
-    for path,digest in protocol['input_sha256'].items():assert sha(ROOT/path)==digest,path
+    for path,digest in protocol['input_sha256'].items():
+        if not (ROOT/path).is_file() and _frozen_policy().withheld_input(ROOT/path,digest):continue
+        assert sha(ROOT/path)==digest,path
     code_changed(report['implementation_sha256'],protocol['implementation_sha256'])
     assert set(report['results_summary'])==set(ARMS)
     assert report['counts']=={'Gurobi_constructions':4,'Gurobi_optimizations':14,

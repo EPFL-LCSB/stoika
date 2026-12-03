@@ -1,5 +1,5 @@
-"""Figure 2: constructing the same optimization problems through four routes (construction
-  benchmark, eleven timed repetitions).
+"""Figure 2: joint interface preparation and solver model construction from identical inputs
+  (construction benchmark, eleven timed repetitions).
 
 Inputs (under --data-root): results/strata/benchmark/construction/ (bench_*_construction.json, measured by
   scripts/strata/benchmark/arch_campaign.py);

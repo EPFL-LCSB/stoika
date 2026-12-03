@@ -59,6 +59,49 @@ def redaction_matches(path: Path, pinned: str) -> bool:
             and block.get("design_sha256") == design_sha256(policy))
 
 
+_SCRUB: dict[str, dict] = {}
+SCRUB_MAP = "results/strata/path_scrub_map.json"
+
+
+def published_copy_of(path: Path) -> str | None:
+    """The recorded SHA-256 of which the data-archive file ``path`` is the published
+    copy (paths and host name replaced), per the archive's path_scrub_map.json."""
+    for parent in Path(path).resolve().parents:
+        spec = parent / SCRUB_MAP
+        if spec.is_file():
+            key = str(spec)
+            if key not in _SCRUB:
+                _SCRUB[key] = json.loads(spec.read_text(encoding="utf-8"))["deposited_to_original_sha256"]
+            return _SCRUB[key].get(file_sha256(path))
+    return None
+
+
+def withheld_input(path: Path, pinned: str) -> bool:
+    """True when ``path`` is missing because the data archive withholds it.
+
+    A third-party input whose licence does not allow redistribution is left out
+    of the archive and listed in path_scrub_map.json (``withheld_members``) with
+    the SHA-256 the records pin. Such an input cannot be checked; one line is
+    printed per file instead.
+    """
+    path = Path(path)
+    for parent in path.resolve().parents:
+        spec = parent / SCRUB_MAP
+        if spec.is_file():
+            listed = json.loads(spec.read_text(encoding="utf-8")).get("withheld_members", [])
+            for entry in listed:
+                if entry.get("original_sha256") == pinned and Path(entry["member"]).name == path.name:
+                    key = "withheld:" + str(path)
+                    if key not in _REPORTED:
+                        _REPORTED.add(key)
+                        print(f"withheld input: {path.name} is not in the data archive (third-party "
+                              f"licence); the records pin sha256={pinned}, as {SCRUB_MAP} lists it",
+                              flush=True)
+                    return True
+            return False
+    return False
+
+
 def verified_file(path: Path, pinned: str) -> Path | None:
     """The file that stands for the pinned policy at ``path``, or None.
 
@@ -69,6 +112,13 @@ def verified_file(path: Path, pinned: str) -> Path | None:
     if not pinned:
         return None
     if path.is_file() and file_sha256(path) == pinned:
+        return path
+    if path.is_file() and published_copy_of(path) == pinned:
+        key = "copy:" + str(path)
+        if key not in _REPORTED:
+            _REPORTED.add(key)
+            print(f"archived copy verified: {path.name} is the published copy of the recorded "
+                  f"file sha256={pinned} (results/strata/path_scrub_map.json)", flush=True)
         return path
     for candidate in ((path, stand_in(path)) if path.suffix == ".json" else ()):
         if candidate.is_file() and redaction_matches(candidate, pinned):

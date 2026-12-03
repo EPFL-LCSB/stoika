@@ -13,12 +13,37 @@ authors:
     affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
 license: Apache-2.0
 repository-code: "https://github.com/EPFL-LCSB/stoika"
-version: "0.1.0a2"
-date-released: "2026-11-30"
+version: "0.2.0"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24800068"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24800068"
+    description: "Version-specific DOI of release v0.2.0 on Zenodo: STRATA software and reproducibility materials (v0.2.0)"
+  - type: url
+    value: "https://zenodo.org/records/24800068"
+    description: "Zenodo record of release v0.2.0: source archive, data files of the STRATA paper, REPRODUCE.md and SHA256SUMS"
 keywords:
   - flux balance analysis
   - thermodynamics-based flux analysis
   - genome-scale metabolic models
+# The paper's DOI is added when it exists; until then the manuscript is cited
+# without one. Zenodo assigns a concept DOI (all versions) when the record is
+# published; the DOI above is that of this version.
+preferred-citation:
+  type: article
+  title: "STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling"
+  status: in-preparation
+  authors:
+    - family-names: Joly
+      given-names: Denis
+      orcid: "https://orcid.org/0000-0003-1954-9637"
+      affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
+    - family-names: Hatzimanikatis
+      given-names: Vassily
+      orcid: "https://orcid.org/0000-0001-6432-4694"
+      affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
+  repository-code: "https://github.com/EPFL-LCSB/stoika"
 references:
   - type: software
     title: "CENSUS (stoika)"
@@ -33,7 +58,7 @@ references:
         affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
     license: Apache-2.0
     repository-code: "https://github.com/EPFL-LCSB/stoika"
-    version: "0.1.0a2"
+    version: "0.2.0"
     keywords:
       - support families
       - coverage semantics

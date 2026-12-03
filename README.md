@@ -145,7 +145,7 @@ The development of Stoika has been assisted by AI-powered coding tools, includin
 
 ## License
 
-The license for Stoika is **Apache License, Version 2.0 (Apache-2.0)**, subject to EPFL authorization and verification of component-specific rights.
+The license for Stoika is **Apache License, Version 2.0 (Apache-2.0)**.
 
 The full license text is included in the repository's `LICENSE` file. Third-party software, models, and datasets may be subject to separate licensing terms.
 
@@ -155,21 +155,91 @@ Developed at the **Laboratory of Computational Systems Biotechnology, EPFL, Swit
 
 ## STRATA
 
-STRATA (Joly and Hatzimanikatis, in preparation) separates a flux-analysis study
-into three layers that can each be inspected and edited: the metabolic model,
-the stored optimization problem (FBA linear program or TFA mixed-integer
-program) and the solver model. It is the first stoika component.
+STRATA (Joly and Hatzimanikatis, *STRATA: explicit formulation and efficient
+solver model construction for genome-scale metabolic modelling*, manuscript in
+preparation) keeps the three layers of a flux-analysis study apart, so that
+each can be inspected, saved and edited on its own: the metabolic model
+(reactions, metabolites, bounds, medium, objective), the stored optimization
+problem (the variables, constraints and objective of an FBA linear program or
+a TFA mixed-integer program) and the solver model built from it. It is the
+first released stoika component; its engine (`src/stoika/`) is the one the
+other components, such as CENSUS, build on.
+
+### Install (Python 3.11)
 
 ```bash
-python -m pip install ".[gurobi]"
-python examples/strata/medium_bounds.py      # Listing 1 of the paper
+git clone https://github.com/EPFL-LCSB/stoika.git
+cd stoika
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install ".[gurobi,sbml]" -c constraints/strata-measured.txt
 ```
 
-* Guide, figure-to-script map and reproduction notes: [docs/strata/README.md](docs/strata/README.md)
+On Debian and Ubuntu, `python3.11 -m venv` needs the `python3.11-venv`
+package (`sudo apt install python3.11-venv`).
+
+`constraints/strata-measured.txt` pins the versions the paper's results were
+measured with (gurobipy 12.0.3, optlang 1.8.3, NumPy 2.3.3, SciPy 1.16.2,
+COBRApy 0.29.1, from the lock file of the authors' environment); without `-c`
+pip installs any versions `pyproject.toml` allows. Further extras (`plot`,
+`scripts`, `pytfa-comparator`, `equilibrator`, `mat`, `cplex`, `test`, `all`)
+are described in [docs/strata/README.md](docs/strata/README.md); the pyTFA
+comparator (`pytfa-comparator`) needs pip 24.0 for its install step.
+
+### Gurobi
+
+STRATA solves with Gurobi through `gurobipy` (Gurobi 9.5 to 12; the paper used
+12.0.3). Gurobi is commercial software: you need your own installation and
+licence. The `gurobipy` package from PyPI comes with a size-limited licence
+that is enough for the quick start below and the tutorials on the E. coli core
+model; genome-scale models need a full licence. Gurobi offers free academic
+licences ([Gurobi academic program](https://www.gurobi.com/academia/academic-program-and-licenses/)).
+Without a Gurobi licence you can still read models and build the metabolic
+model and the stored FBA/TFA problems (`python examples/strata/fba_layers.py
+--build-only`), and redraw every figure and table of the paper from the
+recorded results (`scripts/strata/figures/`, which never call a solver).
+The paper's results were all obtained with Gurobi; an optional CPLEX
+interface (`cplex` extra) exists but was not used for them.
+
+### Quick start
+
+```bash
+python examples/strata/medium_bounds.py
+```
+
+This is Listing S1 of the paper. It reads the E. coli core model
+(`models/e_coli/e_coli_core/model.json`), limits glucose uptake to
+5 mmol/gDW/h and requires acetate secretion of at least 2 mmol/gDW/h by
+editing two exchange-reaction bounds, builds the FBA problem, solves it and
+prints the growth rate (0.369765 h^-1), checking it against the paper's value.
+
+* Guide, commands and parameters, figure-to-script map and reproduction notes: [docs/strata/README.md](docs/strata/README.md)
+* Reproducing the paper (inputs, code state of the records, command and expected output for every figure, table and quantitative statement; historical code states): [docs/strata/REPRODUCE.md](docs/strata/REPRODUCE.md)
 * Tutorials (notebooks): [tutorials/strata/](tutorials/strata/)
 * Examples: [examples/strata/](examples/strata/)
 * Bundled models and their licences: [models/README.md](models/README.md), [NOTICE](NOTICE)
 * How to cite: [CITATION.cff](CITATION.cff)
+
+### How to cite and reproducibility materials
+
+Release `v0.2.0` (2026-12-03) is archived on Zenodo as *STRATA software and reproducibility materials (v0.2.0)*,
+version-specific DOI [10.5281/zenodo.24800068](https://doi.org/10.5281/zenodo.24800068). To cite
+this release, cite that DOI; to cite the method, cite the paper above
+([CITATION.cff](CITATION.cff) gives both).
+
+The record (https://zenodo.org/records/24800068) holds the source archive of tag `v0.2.0`
+and the materials behind the paper's figures and tables: the recorded
+measurements, the cohort models, the historical code states that produced
+them, `REPRODUCE.md` and `SHA256SUMS`.
+`python scripts/strata/fetch_data_archive.py --extract` downloads the data
+files into `data/archive/` and checks them;
+[docs/strata/REPRODUCE.md](docs/strata/REPRODUCE.md) gives the inputs, code
+state, command and expected output of every figure, table and quantitative
+statement. The software is under the Apache License 2.0; the authors' records
+and documentation in the record are under CC BY 4.0, and third-party files
+keep their own licences. Zenodo assigns a concept DOI, which resolves to the
+latest version, when the record is published; it will be added here.
 
 ## CENSUS
 

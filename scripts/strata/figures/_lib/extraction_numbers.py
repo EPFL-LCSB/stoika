@@ -3,8 +3,8 @@
 variable values is 1.72-2.06 times faster through STRATA than optlang) from
 results/strata/benchmark/solve_and_extraction (no hand-typed numbers).
 
-The construction numbers of the paper (Table 3, Fig. 2) come from the v4
-construction re-run and are produced by table3_construction.py, not here.
+The construction numbers of the paper (Fig. 2, Tables S10 and S15) come from the v4
+construction re-run and are produced by tableS10_S15_construction.py, not here.
 extraction_ratio.json is written into --out-dir (default
 results/strata/paper_tables, relative to the repository root); nothing is
 written under thesis/."""

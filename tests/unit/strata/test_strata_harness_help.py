@@ -19,7 +19,10 @@ ENTRY_POINTS = [
     "cohort/acquire_models_pilot.py", "cohort/acquire_models_original.py",
     "cohort/acquire_models_scale.py", "cohort/acquire_conditions.py", "cohort/run_cohort.py",
     "cohort/analyze_cohort.py", "cohort/review_cohort.py", "cohort/run_physiology.py",
-    "cohort/run_respiratory.py", "cohort/review_respiratory.py", "fetch_data_archive.py",
+    "cohort/run_respiratory.py", "cohort/review_respiratory.py",
+    "benchmark/strata_run_ladder.py", "benchmark/strata_run_first_answer.py",
+    "benchmark/strata_run_next_answer.py", "benchmark/strata_run_variability.py",
+    "fetch_data_archive.py",
 ]
 #: Code folders the lean script tree must not use.
 RETIRED = re.compile(r"scripts/strata/(arch/|[a-z_]+_v\d+/)")
@@ -48,6 +51,25 @@ def test_entry_point_shows_help_without_data(entry, bare_tree):
                           capture_output=True, text=True, cwd=bare_tree, env=env, timeout=300)
     assert done.returncode == 0, done.stderr[-2000:]
     assert "usage:" in done.stdout
+
+
+@pytest.mark.parametrize("ledger", ["benchmark/strata_ledger.py", "benchmark/perf_ledger.py",
+                                    "benchmark/arch_ledger.py"])
+def test_ledger_help_creates_no_ledger(ledger, bare_tree):
+    env = {**os.environ, "PYTHONPATH": str(REPO / "src"), "OMP_NUM_THREADS": "1",
+           "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
+    done = subprocess.run([sys.executable, str(bare_tree / "scripts/strata" / ledger), "--help"],
+                          capture_output=True, text=True, cwd=bare_tree, env=env, timeout=300)
+    assert done.returncode == 0, done.stderr[-2000:]
+    assert "usage:" in done.stdout
+    assert not sorted(bare_tree.rglob("*.sqlite*")), "--help created a ledger"
+
+
+@pytest.mark.parametrize("script", ["benchmark/strata_measure_first_answer.py",
+                                    "benchmark/strata_measure_tfa_strata.py"])
+def test_measurement_scripts_default_to_the_drivers_ledger(script):
+    text = (STRATA / script).read_text()
+    assert re.search(r'add_argument\("--ledger", default="fig123"', text), script
 
 
 def test_entry_points_are_documented():

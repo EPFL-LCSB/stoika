@@ -11,19 +11,56 @@ Paper: Joly D, Hatzimanikatis V. *STRATA* (manuscript in preparation).
 
 ## Install
 
-From a clone of this repository (Python 3.11):
+stoika needs Python 3.11 (`requires-python = ">=3.11,<3.12"`). From a clone of
+this repository:
 
 ```bash
-python -m pip install ".[gurobi]"
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install ".[gurobi,sbml]" -c constraints/strata-measured.txt
 ```
 
-Gurobi is the supported solver; the `gurobipy` wheel from PyPI carries a
-size-limited licence that solves the examples and tutorials, while
-genome-scale models need a full (for example academic) licence. Optional
-extras: `sbml` (read SBML through COBRApy), `plot`, `mat` (MATLAB v7.3 files),
+On Debian and Ubuntu, `python3.11 -m venv` needs the `python3.11-venv`
+package (`sudo apt install python3.11-venv`).
+
+`constraints/strata-measured.txt` pins every distribution stoika can install
+at the version of the environment that measured the paper's results (Python
+3.11.15, gurobipy 12.0.3, optlang 1.8.3, NumPy 2.3.3, SciPy 1.16.2, COBRApy
+0.29.1; its header names what it leaves unpinned). Without `-c`, pip installs
+any versions `pyproject.toml` allows. Optional extras: `gurobi`, `sbml` (read
+SBML through COBRApy), `plot` (figure scripts), `mat` (MATLAB v7.3 files),
 `cplex`, `equilibrator` (eQuilibrator: build thermodynamic databases and
-correlated uncertainties), `scripts` (plotting and the benchmark comparators
-used by `scripts/strata/`), `test`, and `all`.
+correlated uncertainties), `scripts` (plotting and the COBRApy and optlang
+benchmark comparators used by `scripts/strata/`), `pytfa-comparator` (pyTFA
+0.9.4, the third comparator; below), `test`, and `all`.
+
+**pyTFA comparator.** The pyTFA arms of the benchmark
+(`scripts/strata/benchmark/strata_measure_tfa_pytfa.py` and the pyTFA arms of
+`strata_run_dynamic.py` and `strata_run_parallel.py`) need pyTFA 0.9.4. pip
+24.1 and later refuse its package metadata, so install it as a separate, last
+step with pip 24.0:
+
+```bash
+python -m pip install "pip<24.1"
+python -m pip install ".[pytfa-comparator]" -c constraints/strata-measured.txt
+```
+
+Keep pip 24.0 in that environment: a newer pip's `pip check` reports that it
+cannot parse pyTFA's metadata.
+
+**Gurobi.** STRATA solves with Gurobi through `gurobipy` (Gurobi 9.5 to 12;
+the paper used 12.0.3). Gurobi is commercial software and each user needs
+their own installation and licence. The `gurobipy` wheel from PyPI carries a
+size-limited licence that solves the examples and the E. coli core
+tutorials; genome-scale models need a full licence, which Gurobi gives free
+of charge to academic users
+(https://www.gurobi.com/academia/academic-program-and-licenses/). Without a
+licence you can read models, build the metabolic model and the stored FBA and
+TFA problems (`python examples/strata/fba_layers.py --build-only`) and redraw
+every figure and table of the paper (the figure scripts never call a solver).
+An optional CPLEX interface (`cplex` extra) exists; the paper's results were
+all obtained with Gurobi.
 
 **With or without eQuilibrator.** The `equilibrator` and `test` extras install
 equilibrator-api 0.6, equilibrator-cache and component-contribution. Without
@@ -53,7 +90,7 @@ works as well.
 python examples/strata/medium_bounds.py
 ```
 
-This is Listing 1 of the paper: it reads `models/e_coli/e_coli_core/model.json`,
+This is Listing S1 of the paper: it reads `models/e_coli/e_coli_core/model.json`,
 sets the glucose uptake and acetate secretion bounds, builds the FBA problem
 and solves it (growth 0.369765 h^-1, acetate secretion 2).
 `examples/strata/fba_layers.py` walks through the three layers on a model
@@ -87,8 +124,8 @@ for Figs S13, S14 and S16, librsvg and Poppler (`pdftoppm`, `pdfimages`).
 Byte-identical images also need the plotting releases that drew the published
 ones: add `-c scripts/strata/figures/constraints.txt` to that install (other
 releases draw the same content with small anti-aliasing differences). The
-records are in the Zenodo data archive: download it
-with `python scripts/strata/fetch_data_archive.py <record URL> --extract`
+records are in the Zenodo data archive (DOI 10.5281/zenodo.24800068): download it
+with `python scripts/strata/fetch_data_archive.py --extract`
 (into `data/archive/`, which the scripts read by default; `--data-root`
 names another folder). `--reference
 <published image>` compares a product with the published figure.
@@ -99,11 +136,9 @@ names another folder). `--reference
 | item | command | inputs |
 |---|---|---|
 | Fig. 1 | `python scripts/strata/figures/fig1_workflow.py --data-root data/archive` | archive: `results/strata/figure_manifests/workflow/`, `results/strata/figure_manifests/complete/` |
-| Fig. 2 | `python scripts/strata/figures/fig2_construction.py --data-root data/archive` | archive: `results/strata/figure_manifests/construction/`, `results/strata/figure_manifests/complete/` |
-| Fig. 3 | `python scripts/strata/figures/fig3_cohort_design.py --data-root data/archive` | archive: `results/strata/cohort/` |
-| Fig. 4 | `python scripts/strata/figures/fig4_query_budget.py --data-root data/archive` | archive: `results/strata/cohort/` |
-| Fig. 5 | `python scripts/strata/figures/fig5_cohort.py --data-root data/archive` | archive: `results/strata/cohort/` |
-| Fig. 6 | `python scripts/strata/figures/fig6_edit_routes.py --data-root data/archive` | archive: `results/strata/edit_routes/` |
+| Fig. 2 | `python scripts/strata/figures/fig2_construction.py --data-root data/archive` | archive: `results/strata/benchmark/construction/`, `results/strata/figure_manifests/construction/`, `results/strata/figure_manifests/complete/` |
+| Fig. 3 | `python scripts/strata/figures/fig3_query_budget.py --data-root data/archive` | archive: `results/strata/cohort/` |
+| Fig. 4 | `python scripts/strata/figures/fig4_editing_routes.py --data-root data/archive` | archive: `results/strata/edit_routes/edit_routes/edit_routes_report.json` |
 | Fig. S1 | `python scripts/strata/figures/figS1_formulations.py --data-root data/archive` | archive: `results/strata/benchmark/solve_and_extraction/`, `results/strata/figure_manifests/supplementary/`, `results/strata/cohort/confirmation/`, `results/strata/cohort/scaling/`, `results/strata/benchmark/publication_panel/`, `results/strata/yeast/membrane_policy/`, `results/strata/yeast/pka_replay/` |
 | Fig. S2 | `python scripts/strata/figures/figS2_screen.py --data-root data/archive` | archive: `results/strata/benchmark/solve_and_extraction/`, `results/strata/figure_manifests/supplementary/`, `results/strata/cohort/confirmation/`, `results/strata/cohort/scaling/`, `results/strata/benchmark/publication_panel/`, `results/strata/yeast/membrane_policy/`, `results/strata/yeast/pka_replay/` |
 | Fig. S3 | `python scripts/strata/figures/figS3_first_answer.py --data-root data/archive` | archive: `results/strata/benchmark/solve_and_extraction/`, `results/strata/figure_manifests/supplementary/`, `results/strata/cohort/confirmation/`, `results/strata/cohort/scaling/`, `results/strata/benchmark/publication_panel/`, `results/strata/yeast/membrane_policy/`, `results/strata/yeast/pka_replay/` |
@@ -121,16 +156,58 @@ names another folder). `--reference
 | Fig. S15 | `python scripts/strata/figures/figS15_historical_cohort.py --data-root data/archive` | archive: `results/strata/cohort/confirmation/`, `results/strata/cohort/`, `results/strata/guardrails/`, `results/strata/edit_routes/` |
 | Fig. S16 | `python scripts/strata/figures/figS16_historical_query_budget.py --data-root data/archive` | shipped: `models/e_coli/e_coli_core/model.json`; archive: `results/strata/cohort/confirmation/`, `results/strata/figure_manifests/complete/`, `results/strata/cohort/`, `results/strata/guardrails/`, `results/strata/edit_routes/` |
 | Fig. S17 | `python scripts/strata/figures/figS17_respiratory.py --data-root data/archive` | shipped: `models/e_coli/e_coli_core/model.json`; archive: `results/strata/cohort/` |
-| Supplementary text: extraction ratio (1.72-2.06) | `python scripts/strata/figures/supp_extraction_ratio.py --data-root data/archive` | archive: `results/strata/benchmark/solve_and_extraction/` |
-| Tables 2, S1-S3 | not scripted in this release: model and problem dimensions read from the shipped models and the benchmark registries, and the solver settings of each experiment | none |
-| Tables 3, S10 | `python scripts/strata/figures/table3_construction.py --data-root data/archive` | archive: `results/strata/benchmark/construction/`, `results/strata/figure_manifests/construction/`, `results/strata/figure_manifests/complete/` |
-| Tables 4, S4, S5, S11, S12 | `python scripts/strata/figures/table4_cohort.py --data-root data/archive` | archive: `results/strata/cohort/` |
+| Fig. S18 | `python scripts/strata/figures/figS18_cohort_design.py --data-root data/archive` | archive: `results/strata/cohort/` |
+| Fig. S19 | `python scripts/strata/figures/figS19_cohort.py --data-root data/archive` | archive: `results/strata/cohort/` |
+| Table 1, Tables S4, S5, S11, S12 | `python scripts/strata/figures/table1_cohort.py --data-root data/archive` | archive: `results/strata/cohort/` |
+| Table S2 | `python scripts/strata/figures/tableS2_exported_problems.py --data-root data/archive` | archive: `results/strata/benchmark/construction/registry_PUB_EC.json`, `results/strata/benchmark/construction/registry_PUB_EC_lp.json`, `results/strata/benchmark/construction/registry_PUB_HS.json`, `results/strata/benchmark/construction/registry_PUB_HS_lp.json`, `results/strata/benchmark/construction/registry_PUB_SC.json`, `results/strata/benchmark/construction/registry_PUB_SC_lp.json`, `results/strata/benchmark/construction/registry_copies.sha256.v1` |
 | Tables S7-S9 | `python scripts/strata/figures/tableS7_S9_workflow.py --data-root data/archive` | archive: `results/strata/benchmark/solve_and_extraction/`, `results/strata/figure_manifests/supplementary/`, `results/strata/cohort/confirmation/`, `results/strata/cohort/scaling/`, `results/strata/benchmark/publication_panel/`, `results/strata/yeast/membrane_policy/`, `results/strata/yeast/pka_replay/` |
-| Cohort re-run (records behind Figs 3-5, Table 4) | `python scripts/strata/cohort/run_cohort.py run-all` | shipped: `configs/strata/cohort/query_budget/pilot_policy.json`; archive: `configs/strata/cohort/pilot/cohort_registry.json`, `data/cohort/original/`, `data/cohort/scale/`, `results/strata/cohort/confirmation/`, `results/strata/cohort/query_budget/`, `results/strata/cohort/scaling/`; download: `data/media/diets/` |
-| Benchmark re-run (records behind Figs 2, S1-S12, Tables 2, 3) | `see scripts/strata/benchmark/README.md` | shipped: `models/e_coli/iJO1366/`, `models/yeast/yeast8.3.4/`, `models/human/recon3d/`, `data/media/` |
+| Tables S10, S15 | `python scripts/strata/figures/tableS10_S15_construction.py --data-root data/archive` | archive: `results/strata/benchmark/construction/`, `results/strata/figure_manifests/construction/`, `results/strata/figure_manifests/complete/` |
+| Tables S1, S3, S6 | not scripted in this release (see docs/strata/REPRODUCE.md) | none |
+| Supplementary text: extraction ratio (1.72-2.06) | `python scripts/strata/figures/supp_extraction_ratio.py --data-root data/archive` | archive: `results/strata/benchmark/solve_and_extraction/` |
+| Cohort re-run (records behind Fig. 3, Table 1, Figs S2, S15, S16, S18, S19, Tables S4, S5, S11, S12) | `python scripts/strata/cohort/run_cohort.py run-all` | shipped: `configs/strata/cohort/query_budget/pilot_policy.json`; archive: `configs/strata/cohort/pilot/cohort_registry.json`, `data/cohort/original/`, `data/cohort/scale/`, `results/strata/cohort/confirmation/`, `results/strata/cohort/query_budget/`, `results/strata/cohort/scaling/`; download: `data/media/diets/` |
+| Benchmark re-run (records behind Figs 2, S1, S11, Tables S2, S10, S15, the extraction ratio) | `see scripts/strata/benchmark/README.md` | shipped: `models/e_coli/iJO1366/`, `models/yeast/yeast8.3.4/`, `models/human/recon3d/`, `data/media/` |
+| Editing-route re-run (records behind Fig. 4) | `python scripts/strata/benchmark/run_edit_routes.py` | shipped: `models/e_coli/e_coli_core/model.json` |
+| Publication-panel re-run (records behind Figs S3-S7, Tables S7-S9, Section S2.5) | `see scripts/strata/benchmark/README.md` | shipped: `models/e_coli/iJO1366/`, `models/yeast/yeast8.3.4/`, `models/human/recon3d/`, `data/media/` |
 
-Tables 1, 5 and S6 are descriptive and have no producer.
+Tables S1, S3 and S6 are not scripted in this release; Tables S13, S14 and
+S16 are descriptive. Figure 4 is drawn in Nimbus Sans (`fonts-urw-base35` on
+Debian and Ubuntu), which no file of this repository ships; with it the PNG is
+pixel-identical to the printed one.
 `scripts/strata/figures/README.md` names the drawing modules each script runs.
+[REPRODUCE.md](REPRODUCE.md) adds, for every figure, table and quantitative
+statement, the SHA-256 of the inputs and of the expected output, and the
+historical code state that produced the records.
+
+## Commands and parameters
+
+**Figure and table scripts** (`scripts/strata/figures/<item>.py`) share these
+options:
+
+| option | meaning |
+|---|---|
+| `--data-root DIR` | folder holding `results/`, `data/` and `models/` (default: `data/archive`, the unpacked data archive) |
+| `--out-dir DIR` | where the product is written (default `figures/strata/paper`, or `results/strata/paper_tables` for tables) |
+| `--reference FILE` | compare the product with a published file; prints `identical`, `pixel-identical` or the number of differing pixels |
+| `--uniform-fonts` | draw every Liberation Sans face from one release instead of the per-figure choice that reproduces the printed images |
+| `--keep-work` | keep the private work tree the script ran in |
+
+**Measurement harnesses**: `scripts/strata/benchmark/README.md` (construction
+and solve benchmark, editing routes, first-answer, next-answer, parallel and
+dynamic measurements) and `scripts/strata/cohort/README.md` (AGORA2 cohort)
+give each command with the settings that produced the paper's records; every
+script prints its options with `--help`.
+
+**Command-line tools** installed with the package:
+
+| command | what it does | parameters |
+|---|---|---|
+| `stoika-annotate-model` | writes resolver-visible metabolite identifiers (BiGG and others) into the annotations of an SBML or JSON model, so that thermodynamic data can be matched | `--model PATH` (`.xml`/`.sbml`: SBML route; `.json`: JSON route), `--output PATH` (not the input), `--overwrite` (replace existing entries), `--namespaces NS ...` (JSON route), `--verify` (JSON route: check that only annotations changed), `-v` |
+| `stoika-build-thermodb-from-equilibrator` | builds the thermodynamic data JSON of a model with eQuilibrator (`equilibrator` extra) | `--model PATH`, `--output PATH`, `--ph` (7.5), `--ionic-strength` (0.25 M), `--pmg` (3.0), `--temperature` (298.15 K), `--rmse-inf` (100000 kJ/mol, for reactions outside the group-contribution span), `-v` |
+| `stoika-convert-thermodb` | converts a pyTFA `.thermodb` file to the stoika JSON format | `INPUT.thermodb OUTPUT.json` |
+
+**Examples** (`examples/strata/`): `medium_bounds.py` (Listing S1, needs
+Gurobi; the size-limited licence suffices) and `fba_layers.py` (the three
+layers on a model built in code; `--build-only` stops before the solver).
 The measurements themselves are re-run with `scripts/strata/benchmark/` and
 `scripts/strata/cohort/` (their READMEs give the commands); a re-run writes
 new records under `results/strata/`, which the figure scripts read with
@@ -173,7 +250,7 @@ redaction was verified.
 
 ## What re-running needs
 
-* **The AGORA2 cohort** (Figs 3-5, Table 4, Figs S2, S15-S16) uses 100 AGORA2
+* **The AGORA2 cohort** (Fig. 3, Table 1, Figs S2, S15-S16, S18-S19) uses 100 AGORA2
   reconstructions (VMH AGORA2 version 2.01). They and the three cohort model
   lists (`configs/strata/cohort/{pilot,original,scale}/cohort_registry.json`, about 8 MB each)
   are in the data archive (`strata_cohort_models.tar.gz`); the cohort harness
@@ -192,5 +269,6 @@ redaction was verified.
   layout change the bytes of renamed sources and configurations, so a check
   against those recorded source digests reports a difference; recorded data
   digests are unchanged.
-* **Benchmark comparators**: COBRApy, optlang and pyTFA (`pip install
-  ".[scripts]"`).
+* **Benchmark comparators**: COBRApy and optlang (`pip install ".[scripts]"`)
+  and pyTFA 0.9.4 (`pip install ".[pytfa-comparator]"` with pip 24.0; see
+  Install).

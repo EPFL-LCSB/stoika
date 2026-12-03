@@ -1,6 +1,6 @@
 # STRATA 100-model cohort harness
 
-Measures the cohort results of the STRATA paper (Figs. 3-5, S15, S16, Table 4,
+Measures the cohort results of the STRATA paper (Figs. 3, S15, S16, S18, S19, Table 1,
 Tables S4, S5, S11, S12): AGORA2 gut-microbe models are read, put on their
 published diets, and asked the same questions through four strategies (STRATA or
 COBRApy, each with a per-model cache or one union model), in fresh worker

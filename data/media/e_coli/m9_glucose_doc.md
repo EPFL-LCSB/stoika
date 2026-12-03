@@ -72,7 +72,7 @@ unless marked bidirectional.
 | H+ | `EX_h_e` | C J M | Bidirectional `[-100, +100]`. |
 
 Most components have no exchange in the E. coli core model, which therefore
-does not use this file: Listing 1 and the tutorials set its bounds in code
+does not use this file: Listing S1 and the tutorials set its bounds in code
 (`examples/strata/medium_bounds.py`). The bench salts map onto ions (there is
 no `EX_nacl_e`; NaCl enters as `EX_na1_e` + `EX_cl_e`), the usual convention
 of constraint-based models.

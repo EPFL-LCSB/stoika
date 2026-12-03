@@ -101,7 +101,7 @@ def main():
     master=json.loads(MASTER.read_text());previous=master['figures']['fig2_construction']
     expected=previous['plotted_data'];inputs=[MASTER,OLD,style_path]
     fig=plt.figure(figsize=(170/25.4,137/25.4))
-    fig.legend(handles=[Patch(**JOINT,label='4–5  Formulate + construct')],
+    fig.legend(handles=[Patch(**JOINT,label='4–5 Recreate objects + construct solver model')],
                loc='upper center',bbox_to_anchor=(.53,.995),frameon=False,
                fontsize=9.5,handlelength=2.3,handleheight=1.0,borderaxespad=.1)
     plotted={};all_stats={}
@@ -136,7 +136,7 @@ def main():
             ax.set_xticks(positions,[software,'STRATA'])
             ax.tick_params(axis='x',length=0,labelsize=MIN_PT,pad=6)
             ax.tick_params(axis='y',direction='out',length=3,width=.65,colors=MUTED,labelsize=MIN_PT)
-            if ci==0:ax.set_ylabel('Construction time (s)',fontsize=9.5,labelpad=5)
+            if ci==0:ax.set_ylabel('Joint interval (s)',fontsize=9.5,labelpad=5)
             ax.spines[['top','right']].set_visible(False)
             for spine in ax.spines.values():spine.set_color('#8b98a2');spine.set_linewidth(.6)
             ax.set_axisbelow(True);ax.grid(axis='y',color=GRID,lw=.6)

@@ -21,12 +21,11 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-import subprocess
 import sys
 import time
 from pathlib import Path
 
-from stoika.repo_root import repository_root  # noqa: E402
+from stoika.repo_root import repository_root, source_revision  # noqa: E402
 ROOT = repository_root(__file__)
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts" / "strata"))
@@ -294,9 +293,8 @@ def export(case_id: str, dest: Path, problem_class: str = "milp",
         },
         "provenance": {
             "exported_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-            "git_head": subprocess.run(["git", "rev-parse", "HEAD"],
-                                       capture_output=True, text=True,
-                                       check=True).stdout.strip(),
+            # None in a copy without .git (release archive, ZIP download).
+            "git_head": source_revision(ROOT),
             "acquisition_seconds": acquisition_s,
             "note": ("acquisition/preparation time is recorded here and is NOT "
                      "charged to any comparative route"),
@@ -340,6 +338,10 @@ def registry_path(case: str, problem_class: str, source: str = "") -> Path:
 
 
 if __name__ == "__main__":
+    if any(a in ("-h", "--help") for a in sys.argv[1:]):
+        print("usage: arch_registry.py [CASE [lp|milp [SOURCE]]]  "
+              "(CASE: PUB_EC, PUB_SC or PUB_HS; default PUB_EC milp)\n\n" + (__doc__ or ""))
+        sys.exit(0)
     case = sys.argv[1] if len(sys.argv) > 1 else "PUB_EC"
     pc = sys.argv[2] if len(sys.argv) > 2 else "milp"
     src = sys.argv[3] if len(sys.argv) > 3 else ""

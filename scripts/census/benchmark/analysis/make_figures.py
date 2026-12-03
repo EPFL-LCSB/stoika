@@ -21,7 +21,7 @@ FIG = _paths.OUT / "report" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 RT = json.load(open(HERE / "run_table.json"))["runs"]
 ID = json.load(open(HERE / "identity_comparisons.json"))
-# review round 1: the single stuck z3 query per C/D run (killed or returned unknown), one encoding in Fig. c
+# The single stuck z3 query per C/D run (killed or returned unknown), one encoding in Fig. c
 STUCK = json.load(open(HERE / "review_round1_checks.json"))["stuck_query_per_run"]
 BY = {r["run_id"]: r for r in RT}
 

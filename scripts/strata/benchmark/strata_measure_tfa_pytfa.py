@@ -33,17 +33,16 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts" / "strata" / "benchmark"))
 
 SLUG = "publication_panel_v1"
-OUT = ROOT / f"results/strata/{SLUG}/tfa"
-CFG = ROOT / f"configs/strata/{SLUG}"
+OUT = ROOT / "results/strata/benchmark/publication_panel/tfa"
+CFG = ROOT / "configs/strata/benchmark/publication_panel"
 REG = {r["case_id"]: r for r in
        json.loads((CFG / "publication_panel_registry.json").read_text())}
 
-SRC = ROOT / "data/strata/publication_sources/PUB_EC"
-DB_NATIVE = SRC / "thermo_data/thermo_data.thermodb"
-LEXICON = SRC / "thermo_data/iJO1366_lexicon.csv"
-COMP = SRC / "thermo_data/iJO1366_compartment_data.json"
-
-CANON = ROOT / "data/strata/publication_sources/canonical"
+# Every data path is written out in full, so that a release that moves these
+# files (stoika keeps them under models/) can rewrite each one.
+DB_NATIVE = ROOT / "models/e_coli/iJO1366/thermo.thermodb"
+LEXICON = ROOT / "models/e_coli/iJO1366/lexicon.csv"
+COMP = ROOT / "models/e_coli/iJO1366/compartments.json"
 
 #: Per case: the reference package pyTFA is given. Both cases get the SOURCE
 #: package, never eQuilibrator -- pyTFA cannot load that one, so using it would
@@ -52,13 +51,13 @@ CASE_PACKAGE = {
     "PUB_EC": {"thermo": DB_NATIVE, "lexicon": LEXICON,
                "compartments": ROOT / "models/e_coli/e_coli_core/compartments.json",
                "transpose": True},
-    "PUB_SC": {"thermo": CANON / "PUB_SC_thermo.json",
+    "PUB_SC": {"thermo": ROOT / "models/yeast/yeast8.3.4/thermo/thermo.json",
                "lexicon": ROOT / "models/yeast/yeast8.3.4/thermo/lexicon.csv",
-               "compartments": CANON / "PUB_SC_compartments.json",
+               "compartments": ROOT / "models/yeast/yeast8.3.4/compartments.json",
                "transpose": True},
-    "PUB_HS": {"thermo": CANON / "PUB_HS_thermo.json",
-               "lexicon": CANON / "PUB_HS_lexicon.csv",
-               "compartments": CANON / "PUB_HS_compartments.json",
+    "PUB_HS": {"thermo": ROOT / "models/human/recon3d/thermo.json",
+               "lexicon": ROOT / "models/human/recon3d/lexicon.csv",
+               "compartments": ROOT / "models/human/recon3d/compartments.json",
                "transpose": True},
 }
 

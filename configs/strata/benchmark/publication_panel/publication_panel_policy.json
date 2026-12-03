@@ -1,0 +1,152 @@
+{
+  "phase": "publication_panel_v1",
+  "frozen_utc": "2026-09-09T18:55:21Z",
+  "frozen_before_any_solve": true,
+  "numerical_profile": "SHARED_N_BASE (continuous arms) / N_BASE_CERTIFIED (integer arms)",
+  "shared_n_base_values": {
+    "Method": -1,
+    "Presolve": -1,
+    "Threads": 1,
+    "FeasibilityTol": 1e-06,
+    "OptimalityTol": 1e-06,
+    "IntFeasTol": 1e-06,
+    "MIPGap": 1e-06,
+    "MIPGapAbs": 1e-08,
+    "MIPFocus": 0,
+    "Heuristics": 0.05,
+    "Cuts": -1,
+    "Symmetry": -1,
+    "NumericFocus": 0
+  },
+  "shared_n_base_recovered_from": "scripts/strata/perf_bench.py::_BASE",
+  "consequential_parameters": [
+    "Method",
+    "Presolve",
+    "Threads",
+    "Seed",
+    "FeasibilityTol",
+    "OptimalityTol",
+    "IntFeasTol",
+    "MIPGap",
+    "MIPGapAbs",
+    "MIPFocus",
+    "Heuristics",
+    "Cuts",
+    "Symmetry",
+    "NumericFocus",
+    "ScaleFlag",
+    "ObjScale",
+    "LPWarmStart",
+    "Crossover",
+    "BarConvTol",
+    "TimeLimit",
+    "WorkLimit",
+    "NodeLimit",
+    "IterationLimit",
+    "SolutionLimit",
+    "Cutoff",
+    "BestObjStop",
+    "BestBdStop"
+  ],
+  "consequential_parameters_not_in_profile_are_pinned_to": "the installed backend's factory default, read back off each live model",
+  "audit_allowances": {
+    "row_abs": 1e-06,
+    "row_scale": 1e-09,
+    "int_abs": 1e-06,
+    "atol": 1e-06,
+    "rtol": 1e-06
+  },
+  "seed": 0,
+  "threads_per_arm": 1,
+  "core_slots": 2,
+  "evidence_contract": {
+    "requirement": "one biomass maximisation; status recorded; full primal assignment extracted; objective recomputed from the extracted assignment; row residual and bound violation measured; integrality scope stated",
+    "accepted_optimality": "Gurobi status OPTIMAL (2)",
+    "row_residual_allowance_abs": 1e-06,
+    "bound_violation_allowance_abs": 1e-06,
+    "note": "agreement between two extracted objective values is not evidence of exact arithmetic; it is evidence that two floating-point solves agreed to the stated tolerance"
+  },
+  "numerical_zero_band": {
+    "value": 1e-06,
+    "units": "same units as the objective reaction's flux",
+    "declared_before_outcomes": true,
+    "use": "an objective whose magnitude is below this band is reported as a zero-growth boundary, not as a failed solve and not as a positive-growth arm"
+  },
+  "design": {
+    "blocks": 5,
+    "arms": [
+      "cobra",
+      "strata_compact"
+    ],
+    "supporting_arm": "strata_explicit",
+    "counterbalanced": true,
+    "primary_lp_runs_if_all_three_cases_complete": 30,
+    "timed_boundary": "canonical-input-to-checked-answer",
+    "timed_boundary_note": "source acquisition and the one-time .mat/.xml -> canonical JSON conversion happen once, before timing, and are reported separately. Neither arm is charged for them and neither is spared them."
+  },
+  "caps": {
+    "native_calls": 2500,
+    "diagnostic": 300,
+    "long_qualification": 12,
+    "lp_seconds": 60,
+    "tfa_seconds": 300,
+    "long_qualification_seconds": 600
+  },
+  "amendments": [
+    {
+      "amended_utc": "2026-09-11T13:31:55Z",
+      "case_id": "PUB_SC",
+      "supersedes": {
+        "case_id": "SUB_SC",
+        "was": "superseded by PUB_SC",
+        "previous_sha256": "202645c9ead80ca07f53542116806bb675064d919b4420cf1fd23afffca8a60a"
+      },
+      "canonical_sha256": "377cc14c0868f981baad67886f40bcc063f8c718c8af89fdc40f65d00180651a",
+      "reason": "the source named in the order was acquired after the freeze and replaces the substitute that stood in for it",
+      "note": "only this row was regenerated; every other row and frozen_utc are carried across unchanged"
+    },
+    {
+      "amended_utc": "2026-09-11T13:49:55Z",
+      "what": "numerical profile for the INTEGER arms only",
+      "from": "SHARED_N_BASE (Presolve = -1, the backend's automatic setting)",
+      "to": "N_BASE_CERTIFIED = SHARED_N_BASE with Presolve = 0",
+      "applies_to": [
+        "strata_milp",
+        "strata_tfba",
+        "the pyTFA TFA comparator arm"
+      ],
+      "continuous_arms_unchanged": [
+        "cobra",
+        "strata_no_split",
+        "strata_compact"
+      ],
+      "parameters_that_differ": {
+        "Presolve": {
+          "N_BASE": -1,
+          "N_BASE_CERTIFIED": 0
+        }
+      },
+      "n_parameters_that_differ": 1,
+      "reason": "a two-route parity check found Gurobi's presolve returning a WRONG optimum carrying a matching bound on the PUB_SC thermodynamic MILP: status OPTIMAL, MIPGap exactly 0.0, ObjBound equal to the incumbent, at -0.0, where Presolve=0 proves 0.09911020067418676 on the same model. Nothing in a single run's status, gap or bound distinguishes the two, so the defect is invisible to the evidence contract and can only be caught by solving twice. PUB_EC and PUB_HS agree under both settings; exactly one of the three cases was affected",
+      "applied_symmetrically": "both frameworks take the same profile, so every reported pair remains matched; the change cannot advantage either arm",
+      "cost": "presolve is 2-10x faster when it is right, so the integer timings grow. They are now timings of solves that return the right answer",
+      "evidence": "results/strata/benchmark/publication_panel/registry/presolve_parity.json",
+      "audit_allowances_unchanged": true
+    }
+  ],
+  "n_base_certified_values": {
+    "Method": -1,
+    "Presolve": 0,
+    "Threads": 1,
+    "FeasibilityTol": 1e-06,
+    "OptimalityTol": 1e-06,
+    "IntFeasTol": 1e-06,
+    "MIPGap": 1e-06,
+    "MIPGapAbs": 1e-08,
+    "MIPFocus": 0,
+    "Heuristics": 0.05,
+    "Cuts": -1,
+    "Symmetry": -1,
+    "NumericFocus": 0
+  }
+}

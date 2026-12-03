@@ -186,6 +186,9 @@ def log_extraction(route: str, case_id: str, schema: str, seconds: float,
 
 
 if __name__ == "__main__":
+    import argparse
+    argparse.ArgumentParser(description="Start or resume the benchmark ledger and print its "
+                            "totals, the time left and whether a call may launch.").parse_args()
     print(json.dumps({**start(), **totals(),
                       "seconds_left": round(seconds_left()),
                       "may_launch": may_launch()}, indent=2))

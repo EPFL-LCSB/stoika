@@ -197,7 +197,7 @@ def main():
                     "t_union_complete": un.get("t_complete"),
                     "unresolved_within_run": (0 if un.get("complete") else N_COUNTED - (un.get("inner_size") or 0)),
                     "outer_set_size": len(un["outer"]) if un.get("outer") else None})
-        # Valid outer set from the run's own evidence (added after review round 1). B's FBA enumeration,
+        # Valid outer set from the run's own evidence. B's FBA enumeration,
         # when Q-complete, bounds its TFA union by the union of its FBA supports through verified nesting,
         # although final.json says "no valid outer set beyond the trivial one". Other incomplete runs
         # have only the trivial outer set (all counted reactions).

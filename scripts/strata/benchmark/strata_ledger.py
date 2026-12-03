@@ -353,6 +353,12 @@ def sweep_stale(max_age_s: float = 1800.0) -> int:
 
 
 if __name__ == "__main__":
+    import argparse
+    argparse.ArgumentParser(description="Print this phase's ledger totals and clock. "
+                            "Reads an existing ledger; creates none.").parse_args()
+    if not DB.exists():
+        print(json.dumps({"phase": PHASE_ID, "db": str(DB), "exists": False}, indent=2))
+        raise SystemExit(0)
     print(json.dumps({"phase": PHASE_ID, "order": ORDER_FILE,
                       "order_sha256": ORDER_SHA256,
                       "db": str(DB), "totals": totals(),

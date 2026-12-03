@@ -11,6 +11,8 @@ import json
 from pathlib import Path
 import statistics
 
+import frozen_policy  # a record may be the archive's published copy (path_scrub_map.json)
+
 ROOT = Path(__file__).resolve().parents[4]
 
 
@@ -155,7 +157,7 @@ def main():
                   'memoized_answers', 'zero_optima', 'box_capped_optima']
     for row in rows:
         path = ROOT / row['output']
-        assert sha(path) == row['output_sha256']
+        assert frozen_policy.verified_sha256(path, row['output_sha256']) == row['output_sha256']
         sources[row['output']] = row['output_sha256']
         raw = json.loads(path.read_text())
         if profile is None:

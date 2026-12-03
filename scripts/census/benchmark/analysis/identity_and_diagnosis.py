@@ -87,7 +87,7 @@ def run(rows, detail, done, out: Path, runs: Path):
                    "unresolved_within_run = 75 counted reactions minus confirmed ones when the union is not complete "
                    "(no run has a certified TFA exclusion, so its own outer set is trivial)",
                    "B_tfa_support_count_upper is set only when B's FBA enumeration is certified exhaustive (Q)",
-                   "outer_set_own_valid_size / unresolved_vs_own_valid_outer (added after review round 1): B's own "
+                   "outer_set_own_valid_size / unresolved_vs_own_valid_outer: B's own "
                    "Q-complete FBA enumeration gives a valid outer set (65 at C = 36, 71 at C = 37) through verified "
                    "nesting, although its final.json outer_note says 'no valid outer set beyond the trivial one'",
                    "final.json filter summaries of B report n_not_reached = 0 because supports skipped at the deadline "

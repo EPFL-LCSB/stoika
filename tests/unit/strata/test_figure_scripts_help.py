@@ -14,8 +14,10 @@ SCRIPTS = sorted(p for p in FIGURES.glob("*.py") if not p.name.startswith("_"))
 
 def test_one_script_per_paper_figure():
     names = {p.stem.split("_")[0] for p in SCRIPTS}
-    assert {f"fig{i}" for i in range(1, 7)} <= names
-    assert {f"figS{i}" for i in range(1, 18)} <= names
+    # v3 numbering: four main figures, Figs S1-S19
+    assert {f"fig{i}" for i in range(1, 5)} <= names
+    assert not {f"fig{i}" for i in range(5, 10)} & names
+    assert {f"figS{i}" for i in range(1, 20)} <= names
     assert any(n.startswith("table") for n in names)
 
 

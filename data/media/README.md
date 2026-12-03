@@ -11,5 +11,5 @@ the judgement calls.
 | `human/rpmi1640.json` | Recon3D (`models/human/recon3d/`) | `scripts/strata/benchmark/arch_medium.py` |
 | `diets/manifest.json` | the 100 AGORA2 models of the cohort (Western and high-fibre diets) | `scripts/strata/cohort/acquire_conditions.py` downloads the files it lists into `diets/` and checks each SHA-256; the diet files are not distributed |
 
-The E. coli core model of Listing 1 and the tutorials sets its bounds in code
+The E. coli core model of Listing S1 and the tutorials sets its bounds in code
 (`examples/strata/medium_bounds.py`).

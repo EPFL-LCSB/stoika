@@ -137,14 +137,14 @@ def query_budget(d):
  panel(fig,.025,.895,'A','Complete first use');a=fig.add_axes([.12,.525,.84,.30])
  for arm in ARMS:series(a,budgets,[[by[q,b,arm]['first_use_s']for b in blocks]for q in budgets],arm)
  a.set_ylim(0,max(r['first_use_s']for r in rows)*1.12);a.set_ylabel('Elapsed time (s)',fontsize=9);a.set_xlabel('Objectives per model and medium',fontsize=9);xaxis(a)
- panel(fig,.025,.405,'B','COBRApy / STRATA');panel(fig,.54,.405,'C','Construction share')
+ panel(fig,.025,.405,'B','COBRApy / STRATA');panel(fig,.54,.405,'C','Joint preparation share')
  b=fig.add_axes([.12,.125,.335,.205]);c=fig.add_axes([.64,.125,.32,.205]);best={};savings=[];ratios=[]
  for q in budgets:
   cb=min(['cobra__cache','cobra__union'],key=lambda arm:st.median(by[q,k,arm]['first_use_s']for k in blocks));ss=min(['strata__cache','strata__union'],key=lambda arm:st.median(by[q,k,arm]['first_use_s']for k in blocks));best[q]={'cobra':cb,'strata':ss}
   ratios.append([by[q,k,cb]['first_use_s']/by[q,k,ss]['first_use_s']for k in blocks]);savings.append(st.median(by[q,k,cb]['first_use_s']for k in blocks)-st.median(by[q,k,ss]['first_use_s']for k in blocks))
  series(b,budgets,ratios,'strata__cache');b.axhline(1,color=MUTED,ls=':',lw=.7);b.set_ylabel('Elapsed-time ratio',fontsize=9);b.set_xlabel('Objectives per model and medium',fontsize=9);xaxis(b)
  for arm in ARMS:series(c,budgets,[[100*by[q,k,arm]['construction_fraction_of_firstuse']for k in blocks]for q in budgets],arm)
- c.set_ylim(0,100);c.set_ylabel('Construction / first use (%)',fontsize=9);c.set_xlabel('Objectives per model and medium',fontsize=9);xaxis(c)
+ c.set_ylim(0,100);c.set_ylabel('Preparation / first use (%)',fontsize=9);c.set_xlabel('Objectives per model and medium',fontsize=9);xaxis(c)
  save(fig,'fig4_query_budget',['fig:query_budget'],['A: four matched-arm complete first-use curves','B: within-block best-framework time ratios','C: joint construction share'],{'campaign':d['campaign'],'paired_blocks':3,'full_jobs':48,'statistics':'A/C medians and observed min–max of three actual jobs. B selects one fixed arm per framework/budget by its three-block median, then plots paired within-block ratios; no per-block winner picking. Every raw arm remains visible in A/C.','timing':'All arms use the same single enclosing worker subprocess timer including imports, source checks, source preparation, framework construction, optimization, full-flux audits, witness output and cleanup. No native-file arm or historical row pooled.','operation_encoding':'Totals/ratios use neutral markers and line styles. Color is not repurposed to identify software. Construction fraction is the joint recorded load/formulate/construct field, not pure stage 5.','counts':'Requested budgets include growth; unavailable objectives, nonpositive-growth skips and memoized responses are explicit; actual optimization counts appear in the retained parity receipt.'},{'rows':rows,'selected_best_arms':best,'within_block_ratios':ratios,'median_seconds_saved':savings})
 
 class JointOperationKey:

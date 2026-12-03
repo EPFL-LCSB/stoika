@@ -185,6 +185,12 @@ def sweep_stale(max_age_s: float = 900.0) -> int:
 
 
 if __name__ == "__main__":
+    import argparse
+    argparse.ArgumentParser(description="Print the campaign ledger's totals and time left. "
+                            "Reads an existing ledger; creates none.").parse_args()
+    if not DB.exists():
+        print(f"  no ledger at {DB}")
+        raise SystemExit(0)
     t = totals()
     d = deadline()
     print(f"  attempts {t['total']}/{MAX_NATIVE_CALLS}  "

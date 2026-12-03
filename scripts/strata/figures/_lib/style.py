@@ -40,7 +40,6 @@ PUBLISHED = {
     "benchmark_figures": _choice(L2, L2, L2, L2),
     "yeast_figures": _choice(L1, L2, L2, L1),
     "architecture_figure": _choice(L1, L2, L2, L1),
-    "edit_routes_figure": _choice(L2, L2, L2, L1),
     "workflow_figure": _choice(L2, L2, L1, L2),
     "construction_figure": _choice(L2, L1, L2, L2),
     "cohort_figures": _choice(L2, L1, L1, L2),

@@ -1,23 +1,46 @@
 {
- "_doc": "Contents of the STRATA data archive on Zenodo. 'files' maps each archive file to its SHA-256 and is filled when the archive is published; 'members' lists every file inside, with its size and SHA-256; 'items' says which inputs each figure, table and re-run reads (shipped / archive / download). Read by scripts/strata/fetch_data_archive.py.",
+ "_doc": "Contents of the STRATA data archive on Zenodo. 'record' names the Zenodo record (DOI, page, download URL of a file) and its three files that are not data (the source archive of the release, REPRODUCE.md and SHA256SUMS, which fetch_data_archive.py does not download); 'files' maps each of its seven data files to its SHA-256; 'archive_files' describes the five archives (file count and unpacked size; 'download_bytes' is the compressed size); 'members' lists every file inside the four record archives, with its size and SHA-256 (the code-state archive carries its own MANIFEST.json and SHA256SUMS); 'items' says which inputs each figure, table and re-run of the v3 manuscript reads (shipped / archive / download). Members changed for publication (absolute paths and the host name replaced, two inventories redacted) are listed with their published SHA-256; results/strata/path_scrub_map.json, itself a member, maps each to the SHA-256 the records pin. Read by scripts/strata/fetch_data_archive.py.",
  "archive_files": {
+  "strata_code_states.tar.gz": {
+   "bytes": 20259342,
+   "description": "the historical code states that produced the records: filtered source trees of e3db1c10 and 08e3c157, their change records, a per-file SHA-256 list of both commits and the verification scripts (unpacks to strata_code_states/; see its README.md)",
+   "download_bytes": 4247301,
+   "files": 829
+  },
   "strata_cohort_models.tar.gz": {
-   "bytes": 241519910,
-   "description": "the AGORA2 originals, canonical models and acquisition records of the three cohort registries (data/cohort/{pilot,original,scale}/) and the three cohort model lists (configs/strata/cohort/{pilot,original,scale}/cohort_registry.json)",
-   "files": 948
+   "bytes": 241512058,
+   "description": "the AGORA2 originals, canonical models and acquisition records of the three cohort registries (data/cohort/{pilot,original,scale}/) and the three cohort model lists (configs/strata/cohort/{pilot,original,scale}/cohort_registry.json); the AGORA2 MIT licence notice (licences/strata_cohort_models/)",
+   "download_bytes": 69160147,
+   "files": 950
   },
   "strata_cohort_records.tar.gz": {
    "bytes": 87983,
    "description": "the measurement records the cohort policy names (results/strata/)",
+   "download_bytes": 19291,
    "files": 4
   },
   "strata_figure_records.tar.gz": {
-   "bytes": 975515657,
-   "description": "the measurement records every figure and table script reads (results/strata/)",
-   "files": 1053
+   "bytes": 975039616,
+   "description": "the measurement records every figure and table script reads (results/strata/); third-party notices (licences/strata_figure_records/)",
+   "download_bytes": 269610960,
+   "files": 1054
+  },
+  "strata_supporting_records.tar.gz": {
+   "bytes": 66299446,
+   "description": "the six exported optimization problems (Table S2), the provenance, load samples and source snapshots of the two benchmark runs (including the e3db1c10 change record), the equality-check reports, the three cited independent-review records and the scrub map (results/strata/); the two iJO1366 thermodynamic databases the repository does not ship (data/equilibrator_thermo/iJO1366.json, results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.json) and the third-party notices of the six exported problems (licences/strata_supporting_records/)",
+   "download_bytes": 6640485,
+   "files": 84
   }
  },
- "files": {},
+ "files": {
+  "path_scrub_map.json": "7abc04f2825b17177ddf581590837a50ef1b7ba0431c0a212311ea1bf526ab1a",
+  "strata_code_states.tar.gz": "281bcb81ea6db0048eb1f8088f8c9bacfff8f0e4fbf2353176a368de701ed607",
+  "strata_cohort_models.tar.gz": "68d93cecd00af20acb64cb9dcbbbee1c1a007437104a2f147c7a06374aeeafa7",
+  "strata_cohort_records.tar.gz": "0ae90f3aa0bece6d2be3710e9b4ebca18d2c943158421761dd75d9ea205a4d57",
+  "strata_figure_records.tar.gz": "76e4d178ec4a30e9fcd053e470fefb83de30748d078194f01c4b23df59bd6932",
+  "strata_records_manifest.json": "8a0b8d4ea53665d3ad10e702244a9233101de83ef66b3378b9e7da31b2b20f4e",
+  "strata_supporting_records.tar.gz": "ef2356744be069951a0217de3f2564cbe09dac3d466d3f5171d4aa29ba6f39e6"
+ },
  "items": [
   {
    "archive": [
@@ -32,6 +55,7 @@
   },
   {
    "archive": [
+    "results/strata/benchmark/construction/",
     "results/strata/figure_manifests/construction/",
     "results/strata/figure_manifests/complete/"
    ],
@@ -45,40 +69,21 @@
    "archive": [
     "results/strata/cohort/"
    ],
-   "command": "python scripts/strata/figures/fig3_cohort_design.py --data-root data/archive",
+   "command": "python scripts/strata/figures/fig3_query_budget.py --data-root data/archive",
    "download": [],
    "item": "Fig. 3",
-   "script": "scripts/strata/figures/fig3_cohort_design.py",
+   "script": "scripts/strata/figures/fig3_query_budget.py",
    "shipped": []
   },
   {
    "archive": [
-    "results/strata/cohort/"
+    "results/strata/edit_routes/edit_routes/edit_routes_report.json"
    ],
-   "command": "python scripts/strata/figures/fig4_query_budget.py --data-root data/archive",
+   "command": "python scripts/strata/figures/fig4_editing_routes.py --data-root data/archive",
    "download": [],
    "item": "Fig. 4",
-   "script": "scripts/strata/figures/fig4_query_budget.py",
-   "shipped": []
-  },
-  {
-   "archive": [
-    "results/strata/cohort/"
-   ],
-   "command": "python scripts/strata/figures/fig5_cohort.py --data-root data/archive",
-   "download": [],
-   "item": "Fig. 5",
-   "script": "scripts/strata/figures/fig5_cohort.py",
-   "shipped": []
-  },
-  {
-   "archive": [
-    "results/strata/edit_routes/"
-   ],
-   "command": "python scripts/strata/figures/fig6_edit_routes.py --data-root data/archive",
-   "download": [],
-   "item": "Fig. 6",
-   "script": "scripts/strata/figures/fig6_edit_routes.py",
+   "note": "drawn in Nimbus Sans (fonts-urw-base35), which this repository does not ship",
+   "script": "scripts/strata/figures/fig4_editing_routes.py",
    "shipped": []
   },
   {
@@ -352,43 +357,48 @@
   },
   {
    "archive": [
-    "results/strata/benchmark/solve_and_extraction/"
+    "results/strata/cohort/"
    ],
-   "command": "python scripts/strata/figures/supp_extraction_ratio.py --data-root data/archive",
+   "command": "python scripts/strata/figures/figS18_cohort_design.py --data-root data/archive",
    "download": [],
-   "item": "Supplementary text: extraction ratio (1.72-2.06)",
-   "script": "scripts/strata/figures/supp_extraction_ratio.py",
-   "shipped": []
-  },
-  {
-   "archive": [],
-   "command": "",
-   "download": [],
-   "item": "Tables 2, S1-S3",
-   "note": "not scripted in this release: model and problem dimensions read from the shipped models and the benchmark registries, and the solver settings of each experiment",
-   "script": "",
-   "shipped": []
-  },
-  {
-   "archive": [
-    "results/strata/benchmark/construction/",
-    "results/strata/figure_manifests/construction/",
-    "results/strata/figure_manifests/complete/"
-   ],
-   "command": "python scripts/strata/figures/table3_construction.py --data-root data/archive",
-   "download": [],
-   "item": "Tables 3, S10",
-   "script": "scripts/strata/figures/table3_construction.py",
+   "item": "Fig. S18",
+   "script": "scripts/strata/figures/figS18_cohort_design.py",
    "shipped": []
   },
   {
    "archive": [
     "results/strata/cohort/"
    ],
-   "command": "python scripts/strata/figures/table4_cohort.py --data-root data/archive",
+   "command": "python scripts/strata/figures/figS19_cohort.py --data-root data/archive",
    "download": [],
-   "item": "Tables 4, S4, S5, S11, S12",
-   "script": "scripts/strata/figures/table4_cohort.py",
+   "item": "Fig. S19",
+   "script": "scripts/strata/figures/figS19_cohort.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/strata/cohort/"
+   ],
+   "command": "python scripts/strata/figures/table1_cohort.py --data-root data/archive",
+   "download": [],
+   "item": "Table 1, Tables S4, S5, S11, S12",
+   "script": "scripts/strata/figures/table1_cohort.py",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/strata/benchmark/construction/registry_PUB_EC.json",
+    "results/strata/benchmark/construction/registry_PUB_EC_lp.json",
+    "results/strata/benchmark/construction/registry_PUB_HS.json",
+    "results/strata/benchmark/construction/registry_PUB_HS_lp.json",
+    "results/strata/benchmark/construction/registry_PUB_SC.json",
+    "results/strata/benchmark/construction/registry_PUB_SC_lp.json",
+    "results/strata/benchmark/construction/registry_copies.sha256.v1"
+   ],
+   "command": "python scripts/strata/figures/tableS2_exported_problems.py --data-root data/archive",
+   "download": [],
+   "item": "Table S2",
+   "script": "scripts/strata/figures/tableS2_exported_problems.py",
    "shipped": []
   },
   {
@@ -409,6 +419,37 @@
   },
   {
    "archive": [
+    "results/strata/benchmark/construction/",
+    "results/strata/figure_manifests/construction/",
+    "results/strata/figure_manifests/complete/"
+   ],
+   "command": "python scripts/strata/figures/tableS10_S15_construction.py --data-root data/archive",
+   "download": [],
+   "item": "Tables S10, S15",
+   "script": "scripts/strata/figures/tableS10_S15_construction.py",
+   "shipped": []
+  },
+  {
+   "archive": [],
+   "command": "",
+   "download": [],
+   "item": "Tables S1, S3, S6",
+   "note": "not scripted in this release (see docs/strata/REPRODUCE.md)",
+   "script": "",
+   "shipped": []
+  },
+  {
+   "archive": [
+    "results/strata/benchmark/solve_and_extraction/"
+   ],
+   "command": "python scripts/strata/figures/supp_extraction_ratio.py --data-root data/archive",
+   "download": [],
+   "item": "Supplementary text: extraction ratio (1.72-2.06)",
+   "script": "scripts/strata/figures/supp_extraction_ratio.py",
+   "shipped": []
+  },
+  {
+   "archive": [
     "configs/strata/cohort/pilot/cohort_registry.json",
     "data/cohort/original/",
     "data/cohort/scale/",
@@ -420,7 +461,7 @@
    "download": [
     "data/media/diets/"
    ],
-   "item": "Cohort re-run (records behind Figs 3-5, Table 4)",
+   "item": "Cohort re-run (records behind Fig. 3, Table 1, Figs S2, S15, S16, S18, S19, Tables S4, S5, S11, S12)",
    "script": "scripts/strata/cohort/run_cohort.py",
    "shipped": [
     "configs/strata/cohort/query_budget/pilot_policy.json"
@@ -430,8 +471,31 @@
    "archive": [],
    "command": "see scripts/strata/benchmark/README.md",
    "download": [],
-   "item": "Benchmark re-run (records behind Figs 2, S1-S12, Tables 2, 3)",
+   "item": "Benchmark re-run (records behind Figs 2, S1, S11, Tables S2, S10, S15, the extraction ratio)",
    "script": "scripts/strata/benchmark/arch_campaign.py",
+   "shipped": [
+    "models/e_coli/iJO1366/",
+    "models/yeast/yeast8.3.4/",
+    "models/human/recon3d/",
+    "data/media/"
+   ]
+  },
+  {
+   "archive": [],
+   "command": "python scripts/strata/benchmark/run_edit_routes.py",
+   "download": [],
+   "item": "Editing-route re-run (records behind Fig. 4)",
+   "script": "scripts/strata/benchmark/run_edit_routes.py",
+   "shipped": [
+    "models/e_coli/e_coli_core/model.json"
+   ]
+  },
+  {
+   "archive": [],
+   "command": "see scripts/strata/benchmark/README.md",
+   "download": [],
+   "item": "Publication-panel re-run (records behind Figs S3-S7, Tables S7-S9, Section S2.5)",
+   "script": "scripts/strata/benchmark/strata_run_next_answer.py",
    "shipped": [
     "models/e_coli/iJO1366/",
     "models/yeast/yeast8.3.4/",
@@ -449,15 +513,27 @@
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
-   "bytes": 8440205,
+   "bytes": 8440025,
    "path": "configs/strata/cohort/pilot/cohort_registry.json",
-   "sha256": "4959ec167cff35988c3e4f3d04fc73c8a80226f531014184ed3d90458592ff73"
+   "sha256": "aa9a7936175566913293e19d5153a9275770506dfb2e52cca8b06412e0dfeeff"
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
    "bytes": 8735005,
    "path": "configs/strata/cohort/scale/cohort_registry.json",
    "sha256": "53817ce4acf94cc39e8923f18247678148f848bf0faf98189eddd8c67811fdb7"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1616,
+   "path": "data/equilibrator_thermo/iJO1366.PROVENANCE.json",
+   "sha256": "b7318d1126a08258f042ed7f5f2a42ba02a34b66fd84e376ed1313974b1e121b"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7779115,
+   "path": "data/equilibrator_thermo/iJO1366.json",
+   "sha256": "9babc9469a9b316132a31ef033d4e457188ec988b7e734a1ce74819ae76e1b33"
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
@@ -5999,9 +6075,9 @@
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
-   "bytes": 46368,
+   "bytes": 43578,
    "path": "data/cohort/scale/retry_history/20260930T150303Z/history.json",
-   "sha256": "4223dc6941f68f0090184990c4b3af33247b732ef30360fcf0bb6e1274871f8e"
+   "sha256": "1dcffa1c4b299c3dd196dbe09742500559bb667fd905660b92458d0957d48b9a"
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
@@ -6017,9 +6093,9 @@
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
-   "bytes": 46621,
+   "bytes": 43801,
    "path": "data/cohort/scale/retry_history/20260930T151401Z/history.json",
-   "sha256": "f0a08c1f57cb1667300aafa542af6b5585d90545ae57b391d2402b658f932344"
+   "sha256": "b0ce56f183acd5b3516ddcd3387f1293192c11b5cdce43056a2361327fb64159"
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
@@ -6035,9 +6111,9 @@
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
-   "bytes": 46620,
+   "bytes": 43800,
    "path": "data/cohort/scale/retry_history/20261001T142653Z/history.json",
-   "sha256": "7a547b90769c5a0b8687c2049e1862e26b318eddbddfb396b6044b7b8d4dd406"
+   "sha256": "63596330df9bbd03ac1835d54a130aa782281324bb37bfa657c557f0ac5de5c9"
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
@@ -6125,117 +6201,573 @@
   },
   {
    "archive_file": "strata_cohort_models.tar.gz",
-   "bytes": 47199,
+   "bytes": 44439,
    "path": "data/cohort/scale/retry_history/20261003T151117Z/history.json",
-   "sha256": "8b38d5349e07321d6f47c7cf01beb754ed57e812f1a61af591098a14887213b8"
+   "sha256": "d91178d95778424a678fb0cbd8761e68257f558ba2dd6269d65e10fb89be5e1e"
   },
   {
-   "archive_file": "strata_cohort_records.tar.gz",
-   "bytes": 1550,
-   "path": "results/strata/cohort/confirmation/memory_preflight.json",
-   "sha256": "cd5680bf1aaeaf8385bcbdc05ea6a32a7176aa3e5fd1e1ba48d01f3093d15eb7"
+   "archive_file": "strata_cohort_models.tar.gz",
+   "bytes": 1078,
+   "path": "licences/strata_cohort_models/LICENSE-AGORA2-MIT.txt",
+   "sha256": "4981f58e6586430c835c30c92f1f3f542879e4e8c720e076c87d32a833148275"
   },
   {
-   "archive_file": "strata_cohort_records.tar.gz",
-   "bytes": 420,
-   "path": "results/strata/cohort/query_budget/offline_checks.json",
-   "sha256": "1a72dc8beb81eb8859639e4a3c2fd376941ff5bf52157b97daf1d7509e3bfe93"
-  },
-  {
-   "archive_file": "strata_cohort_records.tar.gz",
-   "bytes": 742,
-   "path": "results/strata/cohort/query_budget/preflight_attempt_2026-10-19.json",
-   "sha256": "1fe6f52c12af3c40ec600c72d18031ddc53dae72a93fb2c89b89b1bf2940255b"
-  },
-  {
-   "archive_file": "strata_cohort_records.tar.gz",
-   "bytes": 85271,
-   "path": "results/strata/cohort/scaling/preflight.json",
-   "sha256": "6daa0b7bf7659c76b093a0005fa582761f7a2078302b7228d39ee1289557d834"
+   "archive_file": "strata_cohort_models.tar.gz",
+   "bytes": 2440,
+   "path": "licences/strata_cohort_models/NOTICE.md",
+   "sha256": "6fc945eb65bd7626edc11c29251bb1c24b7d1af75b741788512c8280cef64e5c"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3060,
+   "bytes": 1078,
+   "path": "licences/strata_figure_records/LICENSE-AGORA2-MIT.txt",
+   "sha256": "4981f58e6586430c835c30c92f1f3f542879e4e8c720e076c87d32a833148275"
+  },
+  {
+   "archive_file": "strata_figure_records.tar.gz",
+   "bytes": 4481,
+   "path": "licences/strata_figure_records/NOTICE.md",
+   "sha256": "a4aaf5789a9c33e1eed2afa604f299f3369d1227708221fc46151d68726d6baf"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 11357,
+   "path": "licences/strata_supporting_records/LICENSE-Apache-2.0.txt",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 3455,
+   "path": "licences/strata_supporting_records/NOTICE.md",
+   "sha256": "13c6fde778fcaa7fe28d21f9dd94658cb7bd58f595efcc24f705354520966d72"
+  },
+  {
+   "archive_file": "strata_figure_records.tar.gz",
+   "bytes": 2960,
    "path": "results/strata/benchmark/solve_and_extraction/PROVENANCE.json",
-   "sha256": "fbca4b3a07ac5ae02fff2768157657ce80272b93190c4bc1d05becc129ccd51d"
+   "sha256": "90090d8262f0ae1634bf073b612c6c52cd647e120beec3a64a79fea8cb07eb35"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 429797,
+   "bytes": 429697,
    "path": "results/strata/benchmark/solve_and_extraction/bench_PUB_EC_lp.json",
-   "sha256": "c17275e5c66ce6681d66dba7ba134b6ae060f96df293e099d79aea87fdeeaa53"
+   "sha256": "48975866e1cca1f9a1d4c77cebffe2c65ed7d9ef6ddf857cd0efb40c1eb357de"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 362699,
+   "bytes": 362599,
    "path": "results/strata/benchmark/solve_and_extraction/bench_PUB_EC_milp.json",
-   "sha256": "9ff1d9e41088b1d83347b994f422b201654f35004da84cc37a100939d3426f00"
+   "sha256": "3b9a8ad358ed2e98e9e8d39269693ca9d42406471e733695c8a31a6ddba2cd0e"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 425476,
+   "bytes": 425376,
    "path": "results/strata/benchmark/solve_and_extraction/bench_PUB_HS_lp.json",
-   "sha256": "9f97451c385c291392f592ce04da0e95ce7099d5109fe3860267930d555415b1"
+   "sha256": "f5508d8bbb8478706b24fcbea0756bda4ecff8dd89305c940f90b69ace92666a"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 362193,
+   "bytes": 362093,
    "path": "results/strata/benchmark/solve_and_extraction/bench_PUB_HS_milp.json",
-   "sha256": "3f2e5a7b68a7a8ab1aac065301dc703a0114bfd393c708055cc7ac521d7c2074"
+   "sha256": "6214e4c5d7ff0a36cffae7fe48a955b8286b587a72297f06b265f3ca4dfe742b"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 426848,
+   "bytes": 426748,
    "path": "results/strata/benchmark/solve_and_extraction/bench_PUB_SC_lp.json",
-   "sha256": "9b3dff1639f03847736154ad73f331d5be6e4465116ad4d2a1fd8b099f373be8"
+   "sha256": "feebeda3468deb2d71d194b33f478531efe9d04ced7f02e92a94d9d0288804c1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 361221,
+   "bytes": 361121,
    "path": "results/strata/benchmark/solve_and_extraction/bench_PUB_SC_milp.json",
-   "sha256": "e4acf4ac5102934b26907a6c036c642bb8bd403cc979398ab520f4cc1de8e7fd"
+   "sha256": "bec864a84d423e04b562f36f705c06378e129d56f52f44e22ba8d16f616b548d"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 62836,
+   "bytes": 62736,
    "path": "results/strata/benchmark/solve_and_extraction/construction_summary.json",
-   "sha256": "e31616650fe77f0c5fa7643b9bfa34839aeaff070b6da9ce0a75b4f008f6d310"
+   "sha256": "13a078c3e7e8dae9f5a9ee310223f1515ebf3c0aba7238d22cb7bcc645868beb"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7754,
+   "path": "results/strata/benchmark/solve_and_extraction/gate_PUB_EC.json",
+   "sha256": "d4ba1a1c31203b089a5ff54ce2418abe061b5b7bb1986cf8a5134819be11bf18"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7739,
+   "path": "results/strata/benchmark/solve_and_extraction/gate_PUB_EC_lp.json",
+   "sha256": "0beec271bbcbc91cdafa952ce0c7654808076a96a76cb2355e20ffa7303ab64b"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7743,
+   "path": "results/strata/benchmark/solve_and_extraction/gate_PUB_HS.json",
+   "sha256": "f9aea396587d1d4ee3e04ab527b48725c5d16c4a402aca1f0fe6918e3f3e776a"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7748,
+   "path": "results/strata/benchmark/solve_and_extraction/gate_PUB_HS_lp.json",
+   "sha256": "1f7d2826a741f168bb8c131546d101228fdf4725bf8d2d9993c27e85f22de63b"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7752,
+   "path": "results/strata/benchmark/solve_and_extraction/gate_PUB_SC.json",
+   "sha256": "7f8a1c657cf14a9ffbbd6463dc9d7726ffa12d6b14a01f1decbc3f5086eb8416"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7736,
+   "path": "results/strata/benchmark/solve_and_extraction/gate_PUB_SC_lp.json",
+   "sha256": "dd6c732543a862a23c1e4e452448e8235de861f2e5545e9145824253c3108778"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2962,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/MANIFEST.json",
+   "sha256": "2b5b2f7524293dd3ef08ffd17d6a3ec933cd2384352576e7e4d7ce17b4b25cf6"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 17303,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/arch_scripts.diff",
+   "sha256": "23539789092750881640018abcea96f051503d9f90ec09ce1b16450b769312c9"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 3615,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/README.md",
+   "sha256": "bdaf567fd47aa63d1e67d16f31f95bec40f85479e745a306ce37115804fe83ad"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 36289,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_bench.py",
+   "sha256": "31b8918cf0384a615f5977366ab378b778def796c29d05fcde728d5ee8e1bfc9"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2227,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_campaign.sh",
+   "sha256": "dc0e96f0a7bd7f58547df7445151c780c02cb43defea013331b2d67fbd2539ea"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2228,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_campaign_v2.sh",
+   "sha256": "1f828e3dd2307a920dec8060ba0eb74e3834088c11834b487c9449e845074d5d"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 6897,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_crossgate.py",
+   "sha256": "e03ac997964776810a5d6fa59ddf419d358263b8d4c12cdfa5212fb40920430e"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 10218,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_equality.py",
+   "sha256": "29f86b56f3de0e5ec2257d285207b52e4031bc5be1c3b799803cf00c61703f9a"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 15284,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_figures.py",
+   "sha256": "587486796162644b5ee597481cc0044aaca698abe1a219ae893b406e4938e90c"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1145,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_framework_campaign.sh",
+   "sha256": "fc307cfa02bafdaa1d5cd5f47809d54aab14ac618a5247cf1a801e96dfe24193"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 25298,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_frameworks.py",
+   "sha256": "89d8281d3bfe088ce4ee6a9c5dd4205976d262fa2ef6fab90882836e8edb172d"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2826,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_gate.py",
+   "sha256": "c2534e2c0f8589268c5d8e2fc93b49483cfadffae94542fdf3d5a28862712c28"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 3827,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_handoff.py",
+   "sha256": "1616c5ba8d4f2a409a06415de9b00907211da441e152b01c098b5220f95c2d1f"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7589,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_ledger.py",
+   "sha256": "4760e92ab4dd25be47bf3103b47d44a5c146b27c14e01bd915a62b3ded5ae6d3"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 12575,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_matrix.py",
+   "sha256": "3a04e1368db741a192e0f5d8165d38c4040e29b1060a770d236b9be9a7853dec"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 13977,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_medium.py",
+   "sha256": "e2afc59ce8b078e14ad3d1c10ba456601b62508984cdbbb11a8e8a70eee56a74"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 6090,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_nothermo.py",
+   "sha256": "af644ce43553a3f6e68ed38ff4e2004c00f569ed5fabef9530565796b02c466e"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 5813,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_provenance.py",
+   "sha256": "e7fd46bd9861ff8936c49e168d59c50bc3dc1ff6cea633ac49fdc660e9c30a4c"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 16524,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_registry.py",
+   "sha256": "13e0a62e0894db57fbbd01196b819e6d949ba4c1710951e186e5dfac90758eca"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 18321,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_report.py",
+   "sha256": "c1c6b465b7986dab5c2090b4548558f8709832cb07d790dfbc28e1c2fd0f1ee9"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 13244,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_routes.py",
+   "sha256": "7fb098456dcc31ad7cf03aa669551b126f0212487f2a7e4a590c199346e981e2"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 5186,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_rowcost.py",
+   "sha256": "fbf2a13ee4338fd509efb9980371db7e724960cf5707697bd5627b17c1577751"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1343,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_run_case.sh",
+   "sha256": "4225d95fba7a66cd01717120286d60efd7c5a8e6fa5b473fcf01808d7cc1b047"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7707,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_settings.py",
+   "sha256": "d681751f84268ecd75a785f815933fb7b19096427f1af6d6b44d6ef7879fa3b5"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 10459,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/scripts_strata_arch/arch_summary_v2.py",
+   "sha256": "d494ff2c9f24ef86b4d423f0f161a1c700bc52a9b55d88588000460b460fa22e"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 43731,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/src_dirty.diff",
+   "sha256": "8ecdff56c44c539da1c7bacf559834fc8ffdfb07a321c8938e6413b41bdace43"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2228,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/untracked/scripts/strata/arch/arch_campaign_v2.sh",
+   "sha256": "1f828e3dd2307a920dec8060ba0eb74e3834088c11834b487c9449e845074d5d"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 5813,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/untracked/scripts/strata/arch/arch_provenance.py",
+   "sha256": "e7fd46bd9861ff8936c49e168d59c50bc3dc1ff6cea633ac49fdc660e9c30a4c"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 5135,
+   "path": "results/strata/benchmark/solve_and_extraction/source_snapshot/untracked/src/pytfa_next/solvers/_sync_contract.py",
+   "sha256": "3ac2eec1be7953c740cece985532d126aeaf67d0c612e725628b12e03fa13136"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2024,
+   "path": "results/strata/benchmark/construction/PROVENANCE.json",
+   "sha256": "22ce43e585a02fdf22d5222a7b2e8b6955e1b83cbe68f9c7b0454635dc7c6101"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 49381,
+   "bytes": 49757,
    "path": "results/strata/benchmark/construction/bench_PUB_EC_lp_construction.json",
-   "sha256": "2735991b82dea20d5fe5ff36d363ea938567ea02b4e7d0ea7ec0a6c27bb22837"
+   "sha256": "ab9a4b06cb2c9053c9a2025d1f52aad6076de229a51a6170282ef9d63707ade1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 56612,
+   "bytes": 57445,
    "path": "results/strata/benchmark/construction/bench_PUB_EC_milp_construction.json",
-   "sha256": "4d1ef1cce417bfcad04f9622cf9fa80645a2a311393908be0c194bbc69f55555"
+   "sha256": "aff027532e394d62abd7af6718ecc3dd400a84a28c41f17d0978c6c1c7c107a1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 57188,
+   "bytes": 58089,
    "path": "results/strata/benchmark/construction/bench_PUB_HS_lp_construction.json",
-   "sha256": "c70275e95d04600e625799af18e9ddb435a89185470ec610744850348f69b80f"
+   "sha256": "d9a4406bf7035402408b983f8fc04dc22dbd82ce5e66cfef564dbad0d33b1398"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 67316,
+   "bytes": 68968,
    "path": "results/strata/benchmark/construction/bench_PUB_HS_milp_construction.json",
-   "sha256": "b288ec7e34386ba4d2e4404d056151ff148b7c26eac1051ef9537c3c6fe74fa9"
+   "sha256": "de5e1c235aba81b07dec3d21cfde24ba8956a91b1bd2a183739818a1f14f61aa"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 53474,
+   "bytes": 54107,
    "path": "results/strata/benchmark/construction/bench_PUB_SC_lp_construction.json",
-   "sha256": "d0240bc19fab65791d56b24e0406619a26835fbb0e64271ab2b60d272e9d717a"
+   "sha256": "7578ee1a88c0c4a4a6d0c659436912c0ef7e463b7c26dfec5cff80f2cfb042ef"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 61334,
+   "bytes": 62475,
    "path": "results/strata/benchmark/construction/bench_PUB_SC_milp_construction.json",
-   "sha256": "26ff1b46bfce9e1e46d9f3fa5b421ccd3923d05c1d12dcb74f0abd129e2dbeec"
+   "sha256": "606974f380c8dd05d330c6d3e05b624cf7d5e1d041eb7502ca1b3390908dc194"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 3263,
+   "path": "results/strata/benchmark/construction/campaign_v4/campaign.json",
+   "sha256": "fc681e30ba3d83bcc48c6a57302d957e0c916940986c0a442468989f3f208389"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 46788,
+   "path": "results/strata/benchmark/construction/campaign_v4/samples.jsonl",
+   "sha256": "2f8bfc84f96ca5601a2f167a2c0ff6a80a9484fe49c00ebc50d51154503a74a6"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 44164,
+   "path": "results/strata/benchmark/construction/comparison_v2_v3_v4.json",
+   "sha256": "868f89e5f9e69602ab1cdb1740676ef9f3506080ab8c52a02d67e8a656780804"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 4703226,
+   "path": "results/strata/benchmark/construction/registry_PUB_EC.json",
+   "sha256": "5a3fa575e872b2bfc515c06af3a43ed6b5876caab076cfa16b073e93f7ff4f94"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1584302,
+   "path": "results/strata/benchmark/construction/registry_PUB_EC_lp.json",
+   "sha256": "6289ec74831464a0fea62fedc3c5720c392ff5d1557a721ad8194ac881078e11"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 19041269,
+   "path": "results/strata/benchmark/construction/registry_PUB_HS.json",
+   "sha256": "5d429247f6a80f231c1065505f5d30b49aa14c50f4ede675706a5e18bf8251f8"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 6454790,
+   "path": "results/strata/benchmark/construction/registry_PUB_HS_lp.json",
+   "sha256": "5e295b39c2456c69190a02a1f7d9c5bf9de82c19442c88c05b74dd7511acbdbf"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7990081,
+   "path": "results/strata/benchmark/construction/registry_PUB_SC.json",
+   "sha256": "7d1157742c81d56faa3596fdfac15c1101a73fbeed5501fd364bd91d9e819451"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2359429,
+   "path": "results/strata/benchmark/construction/registry_PUB_SC_lp.json",
+   "sha256": "b0060f64522a4efe4b49cc5fe28fbd06839e6dc0bf54ef3755a44b0813873581"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 531,
+   "path": "results/strata/benchmark/construction/registry_copies.sha256.v1",
+   "sha256": "0efb94cc22f44bb28287e97661fa8ad3bd3dbe324afef09e83d359b9530e7c6d"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2931,
+   "path": "results/strata/benchmark/construction/source_snapshot/MANIFEST.json",
+   "sha256": "14803d9bbcdeb2dc5ef763b2509a43786175f5bb9b70ec7bccb7265b01ae2c24"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 0,
+   "path": "results/strata/benchmark/construction/source_snapshot/arch_scripts.diff",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 3615,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/README.md",
+   "sha256": "bdaf567fd47aa63d1e67d16f31f95bec40f85479e745a306ce37115804fe83ad"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 43947,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_bench.py",
+   "sha256": "ee8a48b5adc4c47a5a1da94125509b9e9bc3cd70db9f72d4c7e0eea6e5958682"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2227,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_campaign.sh",
+   "sha256": "dc0e96f0a7bd7f58547df7445151c780c02cb43defea013331b2d67fbd2539ea"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2228,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_campaign_v2.sh",
+   "sha256": "1f828e3dd2307a920dec8060ba0eb74e3834088c11834b487c9449e845074d5d"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 10376,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_campaign_v3.py",
+   "sha256": "7358ffa232c6103e1392ff96e826555b5cb1b219f43d93306199d4246a6f6480"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 10839,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_campaign_v4.py",
+   "sha256": "1c8524f6b6107fd92bc2a67432617085dcb352294638eb35289e568bcc1242b1"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 6897,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_crossgate.py",
+   "sha256": "e03ac997964776810a5d6fa59ddf419d358263b8d4c12cdfa5212fb40920430e"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 10218,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_equality.py",
+   "sha256": "29f86b56f3de0e5ec2257d285207b52e4031bc5be1c3b799803cf00c61703f9a"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 15284,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_figures.py",
+   "sha256": "587486796162644b5ee597481cc0044aaca698abe1a219ae893b406e4938e90c"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1145,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_framework_campaign.sh",
+   "sha256": "fc307cfa02bafdaa1d5cd5f47809d54aab14ac618a5247cf1a801e96dfe24193"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 25298,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_frameworks.py",
+   "sha256": "89d8281d3bfe088ce4ee6a9c5dd4205976d262fa2ef6fab90882836e8edb172d"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 2826,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_gate.py",
+   "sha256": "c2534e2c0f8589268c5d8e2fc93b49483cfadffae94542fdf3d5a28862712c28"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 3827,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_handoff.py",
+   "sha256": "1616c5ba8d4f2a409a06415de9b00907211da441e152b01c098b5220f95c2d1f"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7589,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_ledger.py",
+   "sha256": "4760e92ab4dd25be47bf3103b47d44a5c146b27c14e01bd915a62b3ded5ae6d3"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 12575,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_matrix.py",
+   "sha256": "3a04e1368db741a192e0f5d8165d38c4040e29b1060a770d236b9be9a7853dec"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 13977,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_medium.py",
+   "sha256": "e2afc59ce8b078e14ad3d1c10ba456601b62508984cdbbb11a8e8a70eee56a74"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 6090,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_nothermo.py",
+   "sha256": "af644ce43553a3f6e68ed38ff4e2004c00f569ed5fabef9530565796b02c466e"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 5813,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_provenance.py",
+   "sha256": "e7fd46bd9861ff8936c49e168d59c50bc3dc1ff6cea633ac49fdc660e9c30a4c"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 16524,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_registry.py",
+   "sha256": "13e0a62e0894db57fbbd01196b819e6d949ba4c1710951e186e5dfac90758eca"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 18321,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_report.py",
+   "sha256": "c1c6b465b7986dab5c2090b4548558f8709832cb07d790dfbc28e1c2fd0f1ee9"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 13244,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_routes.py",
+   "sha256": "7fb098456dcc31ad7cf03aa669551b126f0212487f2a7e4a590c199346e981e2"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 5186,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_rowcost.py",
+   "sha256": "fbf2a13ee4338fd509efb9980371db7e724960cf5707697bd5627b17c1577751"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1343,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_run_case.sh",
+   "sha256": "4225d95fba7a66cd01717120286d60efd7c5a8e6fa5b473fcf01808d7cc1b047"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7707,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_settings.py",
+   "sha256": "d681751f84268ecd75a785f815933fb7b19096427f1af6d6b44d6ef7879fa3b5"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 10459,
+   "path": "results/strata/benchmark/construction/source_snapshot/scripts_strata_arch/arch_summary_v2.py",
+   "sha256": "d494ff2c9f24ef86b4d423f0f161a1c700bc52a9b55d88588000460b460fa22e"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 0,
+   "path": "results/strata/benchmark/construction/source_snapshot/src_dirty.diff",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6257,15 +6789,15 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 76099,
+   "bytes": 76069,
    "path": "results/strata/figure_manifests/workload/paper_payload.json",
-   "sha256": "98a16ddccc63d7025ceaa96a18af8b30a0b1fd99eab3f3a88c8208ae14c8f411"
+   "sha256": "e6442a9548270474e8b448c4f8a4dc2962bdc35810a4871434c38a3674a728a6"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 264473,
+   "bytes": 50434,
    "path": "results/strata/cohort/confirmation/confirm/analysis/analysis_manifest.json",
-   "sha256": "a3727f57906133c5a08f5596bfc2b211cb6aa8f283b553b7fa20a88279392edb"
+   "sha256": "f6dfd7df3d46dec8629b9403f348604dffb4073b60d2d28183fe21f3978fbc42"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6317,129 +6849,135 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18157543,
+   "bytes": 18157513,
    "path": "results/strata/cohort/confirmation/confirm/cobra__cache__b0.json",
-   "sha256": "aebaf079c4aee20b07bc9f5a9a4173ed02baf7917c41050dacc2e0b74a5c2365"
+   "sha256": "43b7797a6e113a17966e63cbfaf91916d86cde85dbf799c9f61abc47b920376c"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18157078,
+   "bytes": 18157048,
    "path": "results/strata/cohort/confirmation/confirm/cobra__cache__b1.json",
-   "sha256": "b259fa29903c372168db1c0a554a14619716a7fca25e7e20b5e0921e32d896ba"
+   "sha256": "db773ed0f4c6d1793a873757de4fbc56c168b9337f06c090c1033541c2809553"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18156717,
+   "bytes": 18156687,
    "path": "results/strata/cohort/confirmation/confirm/cobra__cache__b2.json",
-   "sha256": "2012a84d8fc49eede42957493272cd2f1f8826a39ac8d5db42d3824ca85d3fd5"
+   "sha256": "28ab608bf975cf2d3fafa15c243512396bab2a6dbec1dad5418579a9a4528799"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18156555,
+   "bytes": 18156525,
    "path": "results/strata/cohort/confirmation/confirm/cobra__cache__b3.json",
-   "sha256": "51da3d21107d1f8fdabf1022437a1c5bfc3f463d660ac29aed3d5a7340697a31"
+   "sha256": "3c2838af8b8f374d2f2b5ba248b264b6ce8c977ac87f1a414cc0940b8762a669"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18159520,
+   "bytes": 18159490,
    "path": "results/strata/cohort/confirmation/confirm/cobra__cache__b4.json",
-   "sha256": "c187f3905e9ff1dad25a12a32482e672e696f10dfcbfce5320ffa91d72ff9026"
+   "sha256": "50729671128c74db276d5ed8d302fabced8ca4f77db61a5bcaa81095da4786b5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18173075,
+   "bytes": 18173045,
    "path": "results/strata/cohort/confirmation/confirm/cobra__union__b0.json",
-   "sha256": "1a722759b462f035341fb29e3db0ad82018700d7b01c1322395bd3eaf0b7b5a4"
+   "sha256": "f64fee556f177c7b8ce91d1cbc81a17442930e6a052a5421802ad132ba7f353b"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18172431,
+   "bytes": 18172401,
    "path": "results/strata/cohort/confirmation/confirm/cobra__union__b1.json",
-   "sha256": "ef881f6813683b4d4cc0bdfaa2522f6fec471137d25e113d6d61e39cb925d14f"
+   "sha256": "b80d4a80aa93741c82bf05a46dc946869f047cde0a98d0dd87a65188ce951ad5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18174910,
+   "bytes": 18174880,
    "path": "results/strata/cohort/confirmation/confirm/cobra__union__b2.json",
-   "sha256": "29a95f3064930c40e0334b56b7c38f3ae2c60e7d81b6d2ff94e22d6f96d5bed2"
+   "sha256": "a2bc480b098cbaa5d3cab93aa6546e5515cadef924ba373bf11f983a75af1e6b"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18174040,
+   "bytes": 18174010,
    "path": "results/strata/cohort/confirmation/confirm/cobra__union__b3.json",
-   "sha256": "a49aaf91f8f8171cae00bf126b5ad88b6f41b53e4a926cd66583d25b3a9734ca"
+   "sha256": "e0258d6dbfd1dcb280289613835f06963f2280359420dd53857ade27fe9e1275"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18172199,
+   "bytes": 18172169,
    "path": "results/strata/cohort/confirmation/confirm/cobra__union__b4.json",
-   "sha256": "4de42dd3ff671282ced62435dee4cd5b1e11324638abb4cde56a2cf151c6e4af"
+   "sha256": "b2717bb4b270db3ee120d296f33a1a4e5e6d192daf0b1d0877cbc307cdec8139"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18209592,
+   "bytes": 18209562,
    "path": "results/strata/cohort/confirmation/confirm/native__artifact_members__b0.json",
-   "sha256": "775c428d004c3f2f33a9f1c29a3abc4db29f07a50dd2f68e0d5985a1c6a91b54"
+   "sha256": "991587cc1ed9e87735721df0e4b0defad082b2d32b57d191c89200f117982c1f"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18205179,
+   "bytes": 18205149,
    "path": "results/strata/cohort/confirmation/confirm/native__artifact_members__b1.json",
-   "sha256": "6d4265dd2aee9c7feeb275106e50cca5e64e5e61ac53cc9f85fb796b91b8d100"
+   "sha256": "f07cc9743aa8b1f1a7548c2cdedc2ef99bce712f7f4f8f14b3d41accc8bf5ff5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18207799,
+   "bytes": 18207769,
    "path": "results/strata/cohort/confirmation/confirm/native__artifact_members__b2.json",
-   "sha256": "5167b3f752b9a9687b6a647b7963f7bfe0d4a94f4b3c0ff8fe60877e13bc014e"
+   "sha256": "043081c6bc07803626254381e88fc119bcc3bd9680f3b203193d33ac5310d4ec"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18206889,
+   "bytes": 18206859,
    "path": "results/strata/cohort/confirmation/confirm/native__artifact_members__b3.json",
-   "sha256": "d7fc2b119a274d0f15edec1aca7ddf0bcea5a78423013c7d87b5b7ca46d05a85"
+   "sha256": "3e92b16b0df7e5cf21dee86ebd8b174ef0eeee4c7772b715fb4c705636605230"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18206417,
+   "bytes": 18206387,
    "path": "results/strata/cohort/confirmation/confirm/native__artifact_members__b4.json",
-   "sha256": "44a716668eba151d88bf5aa2d73af954166e91d2f9be408e3be5337ab64746f5"
+   "sha256": "f83419e6892a47c51331d2ffacd33ccdd417dcd0d9feebfc60ad1444d6a85be6"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18156346,
+   "bytes": 18156316,
    "path": "results/strata/cohort/confirmation/confirm/strata__cache__b0.json",
-   "sha256": "f7ce827cc8c840ba2b6ea9368a4024d75e1728f279643a1edf65f4c4a515187e"
+   "sha256": "23cf7f1827a1eb57985db5232e8f5441bb50f693d7a7463996075f0145e205e4"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18155056,
+   "bytes": 18155026,
    "path": "results/strata/cohort/confirmation/confirm/strata__cache__b1.json",
-   "sha256": "4fa5a9187ec4c19279ddb4362295f6f3f7584c8167d9dba1a854120436f6f4c0"
+   "sha256": "e9b9940c73b7366de3d334a2c15e4478ced55937a67b6a2281430e30f92da210"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18156211,
+   "bytes": 18156181,
    "path": "results/strata/cohort/confirmation/confirm/strata__cache__b2.json",
-   "sha256": "15e8e5c789620527073b596f1da9b25fa82decc40b60eabef6a1028359556920"
+   "sha256": "6cbf4fe29e6335cc92e7adf3e5ed51b3e939a218decb6b4c716bb89cae402e58"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18153519,
+   "bytes": 18153489,
    "path": "results/strata/cohort/confirmation/confirm/strata__cache__b3.json",
-   "sha256": "a73b232c0a23028c869aedfd4ddbf80f29d00cad958ef1b2edd444564a166f90"
+   "sha256": "b4517e3c6bd8b6b9ee0877f6d53ba905e1e6e8f6d7f323dfc014ec72ef5d3f9e"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 18159338,
+   "bytes": 18159308,
    "path": "results/strata/cohort/confirmation/confirm/strata__cache__b4.json",
-   "sha256": "b2aafebda1b1e5515884b3f28b33a2a7c12a51ef54ca6e4727b84fcb50b2ad35"
+   "sha256": "409334a75abf979de7bbea28c7da54da87a2d98898051725221691d531840a9b"
+  },
+  {
+   "archive_file": "strata_cohort_records.tar.gz",
+   "bytes": 1550,
+   "path": "results/strata/cohort/confirmation/memory_preflight.json",
+   "sha256": "cd5680bf1aaeaf8385bcbdc05ea6a32a7176aa3e5fd1e1ba48d01f3093d15eb7"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294458,
+   "bytes": 3294428,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q10__b0.json",
-   "sha256": "37c8275589d0b2ceb949992888c207e4be9687cec8265cabef6818ce9bd0042e"
+   "sha256": "837cfde2aae4d87744e22c4ee56f5f53e6e581be19c6faa1ac9bbaf5c737e5fe"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6449,9 +6987,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294402,
+   "bytes": 3294372,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q10__b1.json",
-   "sha256": "ada411c40649792eb53f848af04c60d14727ba7eb91cb92bf95230a435d0cdff"
+   "sha256": "f893af5b927403f7c47ae51d1101659adb40b63fb65bf24e5deccdf48793d35a"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6461,9 +6999,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3295061,
+   "bytes": 3295031,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q10__b2.json",
-   "sha256": "e9e6295e178008870084d7963052506ad5c8b3d2dad7b967afeda8a80bfd85e3"
+   "sha256": "23a0904fa63ef6e8b29ed7622c02d5f0ec357bfac27c51817cfd38733429651f"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6473,9 +7011,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750253,
+   "bytes": 750223,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q1__b0.json",
-   "sha256": "4dbab53d26ac8d402a4c1d54182404e06a510ebc3ee9b4cbbc5517eac3b6956f"
+   "sha256": "ffea462df6c81cabc10f9026a2a82ecf7c8aa4cd9172fdec11d378b37a83d120"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6485,9 +7023,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750264,
+   "bytes": 750234,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q1__b1.json",
-   "sha256": "c1407a99f8a6a908afb46b1d16d9f037c3d088291831e40f80ce3ed21d1a611b"
+   "sha256": "59c318f17d691a329b2fdd2d93c00b461f727301ab0feaf3be37142109a97cb4"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6497,9 +7035,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750246,
+   "bytes": 750216,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q1__b2.json",
-   "sha256": "d60b6283ed35dc6f54cfb0e4e912e763cf41b4fc249aba6261f3d09f3c16163a"
+   "sha256": "b38f0a3f461c1ea45c73eb8af898c81f295ae9ad20e65979c8577b38f13d1111"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6509,9 +7047,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9016742,
+   "bytes": 9016712,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q30__b0.json",
-   "sha256": "a35bca461b6312708665c8fe01dfc61581769e37879f64e408a4d098a6b8647a"
+   "sha256": "955cc7a4ce1bb03a718a359ed62aac226c960df20d3f68c615c193d41e811994"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6521,9 +7059,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9013203,
+   "bytes": 9013173,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q30__b1.json",
-   "sha256": "1f5c2f73633e7282ee50117ad06cea313c2e48d59039cd2c33697c452ab6b0ce"
+   "sha256": "bdb4d4c689684f60555ac04fb54d8e76ef4bf1ba81fbdd064796f89f48478b59"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6533,9 +7071,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9014334,
+   "bytes": 9014304,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q30__b2.json",
-   "sha256": "aac471929e15c626c29281442754156d9f428fb9d68fe9bfbe92f2e8355bd795"
+   "sha256": "729ade675aa365e09aa6bbfed307fa8e9a81285a0ea773bbb7a3f4acf2a9c553"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6545,9 +7083,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294545,
+   "bytes": 1294515,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q3__b0.json",
-   "sha256": "48686f8a9b566332c3e8a8b891bf8e5f5d270b60c86211aa50027c696d9697aa"
+   "sha256": "a358eb6114e6fbcca8b78e735893afd3bcfd1436f3b21e2d14eb91cd8d1d229a"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6557,9 +7095,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294596,
+   "bytes": 1294566,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q3__b1.json",
-   "sha256": "23cd3d6f7eac9e9838969d0d3424a3cb110a74bcc87a7d47ed23874c351f4de8"
+   "sha256": "5878fe57ff0bce02b47fc6040fd1ea4cbba9aa74fc18e076fc9dde9e95fbc879"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6569,9 +7107,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294565,
+   "bytes": 1294535,
    "path": "results/strata/cohort/query_budget/confirm/cobra__cache__q3__b2.json",
-   "sha256": "707f581e59e10ad328633c87464e033f69266af8e080df1d499d85f0f0e9fdfa"
+   "sha256": "f18fdf50c4e341caf5d45eb7ca1ddfe7cf7e5dbf073af11ed3eb3a21942aef1b"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6581,9 +7119,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289884,
+   "bytes": 3289854,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q10__b0.json",
-   "sha256": "fd3445368214af8a59cf830ed5b2f2a060eb6db92fdff776e0efbe6186e7914d"
+   "sha256": "9186d41bca408e9664f46e6a9a73804ea5aac1679d42dc80fd61366f1927dd75"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6593,9 +7131,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3290341,
+   "bytes": 3290311,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q10__b1.json",
-   "sha256": "256e7572b1718fd96e4d4a6f52898dd92f5171ad796aca404642357c2c517090"
+   "sha256": "2906727242dc8f9809010e74a3aa4cf71251e7a50826f43855d433597a219cd5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6605,9 +7143,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289204,
+   "bytes": 3289174,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q10__b2.json",
-   "sha256": "912fd8c5298cd844b97dad861fa0ad33e23b7f807efd6679733509bd8922facf"
+   "sha256": "ac21a7bbf5ea452e6baac789cb5d4077e3bdabe5ccadb4bc3b5f0f9c14030364"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6617,9 +7155,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746283,
+   "bytes": 746253,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q1__b0.json",
-   "sha256": "a87325d77675862abda58c3c2d98c79561f436dbf7ba87d1a2ea12e073c42e01"
+   "sha256": "f2bac55b8b66ed8d36bf9175407ec4e02683c78d1f63e565ea7576810248b0a7"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6629,9 +7167,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746158,
+   "bytes": 746128,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q1__b1.json",
-   "sha256": "01c7be4fb9ffd1f405aec004fb7ab6fbf1277f28b1e17e62077b9b9b5f27ceb7"
+   "sha256": "0832621c47891b63e7b8301386a3723f9fedc48902160e7b9404f22eb2fc82bc"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6641,9 +7179,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746422,
+   "bytes": 746392,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q1__b2.json",
-   "sha256": "15637d9a8a910abdbc58893767e0e7c625a293a9bbcb28daf5e81d545059f98b"
+   "sha256": "64830ef633d563f82b192b521999943c14864913f89ae8e3219c655187c1913a"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6653,9 +7191,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9009010,
+   "bytes": 9008980,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q30__b0.json",
-   "sha256": "a0b9969ee278e3e764b001548dfcceff7fd83177f66d4ef3e94cb997f4e8f9b6"
+   "sha256": "8e71128b52e74932806a421bbc1c81658b20109de2090cc54e1ca9fdc14593fe"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6665,9 +7203,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9005761,
+   "bytes": 9005731,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q30__b1.json",
-   "sha256": "f65eae0a9778f1d9f24d6ce2b298c25b5609acb1f7d36684d028bb5675966a39"
+   "sha256": "5f86ff6225f6ba5c0f4568583c4355568474c87ef2e6a66ca599554602351a78"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6677,9 +7215,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9007451,
+   "bytes": 9007421,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q30__b2.json",
-   "sha256": "355ce831be17aa41011e597df7bf10547e2ad4386d12d5c7a791b034cac96bcf"
+   "sha256": "27d057afa90aae44ea6059861e4d2b61605b4f02d45127d7aa03de486f898bec"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6689,9 +7227,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290324,
+   "bytes": 1290294,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q3__b0.json",
-   "sha256": "f45333604bbca759dd4781bd1427bb88d383806702f7e58392b27fe531a410b8"
+   "sha256": "4ae33485eabd17e1ccb6a3e0aaa1e9772da0c9a8f57742b0743891f3dd85e3ab"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6701,9 +7239,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290241,
+   "bytes": 1290211,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q3__b1.json",
-   "sha256": "5320ff3ec0399c877ccf0d39e50117e8cc5f02f9bfc938c1748dbf04e4446b1c"
+   "sha256": "05b19b607ce03c26dc7459453387754422f708e82cecd9dbd622e09e7aa6d666"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6713,9 +7251,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1289926,
+   "bytes": 1289896,
    "path": "results/strata/cohort/query_budget/confirm/cobra__union__q3__b2.json",
-   "sha256": "48e4e4d0d9933e7be9c547faf7fef0d14f37be4f0e4b2fd046b38447567245ea"
+   "sha256": "87cf8b44ff4a786264ba1dde4004eef3338667eff16f72f579ad94d38a60f5d5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6737,9 +7275,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3349826,
+   "bytes": 3349796,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q10__b0.json",
-   "sha256": "5d2aeab87f1ea9a88bd6f38748f5f22415ad31148736780f937c5b494d26175a"
+   "sha256": "c059b639ea780ed4845ceb32ff0b0ae17471da9207b89dcb422b15fbf2d6112d"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6749,9 +7287,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3349250,
+   "bytes": 3349220,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q10__b1.json",
-   "sha256": "9ffe82c3269353bc51a73b0afec0c47f7d997054ea84c93692a2d7664dcee68f"
+   "sha256": "61b69d11b2bf9379393791927980fe01e0ea07f91d7220cf01f9ce445cc089a8"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6761,9 +7299,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3349180,
+   "bytes": 3349150,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q10__b2.json",
-   "sha256": "47f4c2942b9ea69742c48624b8488a77e838b9ebbee230eeae7398baeac0c11d"
+   "sha256": "93b4f4514c31f03153770fed25d606c2992162b31a2dcf1e2645650f09333be2"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6773,9 +7311,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 804448,
+   "bytes": 804418,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q1__b0.json",
-   "sha256": "83295558e70ddeac01576b0251d59bac91b21b6e15ab23b3130cb921be42b21e"
+   "sha256": "15e32e4965d1b51b85c5c9f6ca5c24dde818fc56334dcf826c66a4490c9ae7d6"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6785,9 +7323,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 804318,
+   "bytes": 804288,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q1__b1.json",
-   "sha256": "db16b3d0f24a1e55cc64abb987c3306ce1cea762e9c38a313a01beb6677e3bcc"
+   "sha256": "ff8fa7b38e752deb68a030b126ecbd11cecab62c0adc3ad6cbf7fbb567d24908"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6797,9 +7335,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 804442,
+   "bytes": 804412,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q1__b2.json",
-   "sha256": "ed900340a714d74d332825e2f5003ee9ba767bd5d02040e2223e8e63415ff133"
+   "sha256": "ccba50c3689457b5380f80dac037332369ccea17df1976e9bf26272d3cec56f9"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6809,9 +7347,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9073299,
+   "bytes": 9073269,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q30__b0.json",
-   "sha256": "2077b1d7a01e47338fd7d212a9b856f56fd519c23851d62a0c1f7b6f37577989"
+   "sha256": "a1775b00a0675da40316526d29b920dc0208fc97c8c6071bcb3e91d3fd7e23a1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6821,9 +7359,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9073150,
+   "bytes": 9073120,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q30__b1.json",
-   "sha256": "0b5674bc6b3d4f1cba6da2811605f01a15d2452c303cb4d99445c61a064c35dd"
+   "sha256": "77e3c2cc26ee325055ab966db2788f5140c5750904d9c7037ef61bb07c7ea014"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6833,9 +7371,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9074251,
+   "bytes": 9074221,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q30__b2.json",
-   "sha256": "5b434f461083a464878967c455c5bcfdd603f4353d8b4319ba602c610c8492cd"
+   "sha256": "49e231bdbaddade1a1f19254684545a121d74ec3673d6b84f8b7a861f3ef4b06"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6845,9 +7383,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1348728,
+   "bytes": 1348698,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q3__b0.json",
-   "sha256": "89840d0150d5b7b20f001abbf2cefd44d528525f035c683ad24a5b2dfd6db16e"
+   "sha256": "f8b68c13000958d14fe8deaa672f392195a9afa5463a98ada7a04ae46bdd8c0e"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6857,9 +7395,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1348482,
+   "bytes": 1348452,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q3__b1.json",
-   "sha256": "b5e3f85da937d2101b349e25b00252028b7fd77ab5c9e07814ec4b50a8a0ef06"
+   "sha256": "3f885f026b25826c54b85daaf825dca419fb1166c48aa2d033edad98b5393853"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6869,9 +7407,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1348429,
+   "bytes": 1348399,
    "path": "results/strata/cohort/query_budget/confirm/native__artifact_members__q3__b2.json",
-   "sha256": "ad81cb91c188d748822768f72a96c4c8616f9d5531405d8267e2e72ee9cc435a"
+   "sha256": "2816079cdcc828e2b9711952e14b1ebb7c91cb5cc6dbbbcf197468602e60bb06"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6881,9 +7419,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 53822,
+   "bytes": 53792,
    "path": "results/strata/cohort/query_budget/confirm/paper_payload.json",
-   "sha256": "e42a8f28d7c24626567e59923a354947df5db28213f2084a41f9a08b9c33ea36"
+   "sha256": "f478d962d82c0e15bc34dc4484d8b5b28cfdb2e370e675cfda62cbc32cbc1fa7"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6893,9 +7431,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3295637,
+   "bytes": 3295607,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q10__b0.json",
-   "sha256": "fae810ba53f8341b316587798d7485aee8005b457af7cf9e34ce0c594beae8ce"
+   "sha256": "578c3b21bde98c8b587ce315ac48cd8bb693e6e38da223b6f78e5a7396c0f11e"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6905,9 +7443,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294565,
+   "bytes": 3294535,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q10__b1.json",
-   "sha256": "7486ee358215a79ec8a870cb094e63f284f693f3927112cf6ae978abc88f32de"
+   "sha256": "49d25db55ab0644f2afd50793f588febba7add3d98d5583396b72d2b60e03919"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6917,9 +7455,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294415,
+   "bytes": 3294385,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q10__b2.json",
-   "sha256": "56c6b3a9b98535399c71988b53eec8077777300e8416707f3d154e2f6910dec7"
+   "sha256": "eb45fb560ffa2448241b9fe26f9e80ed8102744ea966d39c43937db570914e82"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6929,9 +7467,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750601,
+   "bytes": 750571,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q1__b0.json",
-   "sha256": "455db1f8ab53300b1b8081d583f35b3501516592e0b7eb9279d77db1f671ab55"
+   "sha256": "57148c9e11244f23f7df0ce7c3402820086bf24ad0d046ff10fb46ea83a669f4"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6941,9 +7479,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750649,
+   "bytes": 750619,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q1__b1.json",
-   "sha256": "0232d7c2295d3d8d4671cd3f078e78c95e4c50d8c3844d0a2e140e548e887026"
+   "sha256": "1f16a9878eaa4d5ee4c4911bae2c2bf5546bb055304239b3a80573e03d72fcbd"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6953,9 +7491,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750503,
+   "bytes": 750473,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q1__b2.json",
-   "sha256": "bf3beebbaa052465c51c2e1c3dc159e393c3986f8f7acb91909fbf762646fcfb"
+   "sha256": "af89c6c44bee365d5f0aa187510e132bce1264848444c7cf487739773edff038"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6965,9 +7503,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9016997,
+   "bytes": 9016967,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q30__b0.json",
-   "sha256": "5466de60c7e5d875163335dcc28ddab1d208dc1de46f457c56d98b15f5c5074d"
+   "sha256": "6c6a6f0fae14325362d24ae29fc1cc8c352b4c702964319cedb30399d0f48673"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6977,9 +7515,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9014821,
+   "bytes": 9014791,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q30__b1.json",
-   "sha256": "bcba6e45224fabe4f6847fb4dfeb8e2ba7629c7af0c7f39dbe014ed1c57bd7a9"
+   "sha256": "cc347ef24e6cbb40866a3ec69745be970c2f4688d62c954486275ed258cbc271"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -6989,9 +7527,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9015978,
+   "bytes": 9015948,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q30__b2.json",
-   "sha256": "0e9be08fba86ac29f90fbb67b41f20f0b93effcb0408f72d6d7c9da30120cf5e"
+   "sha256": "5871576806c459db9fc85c61eb2547d10fcbd2acbf3e17882ed2ecc7bce6c2f9"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7001,9 +7539,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294389,
+   "bytes": 1294359,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q3__b0.json",
-   "sha256": "bf03f44d63877a2e193d5df82944e81ece655d2b30d594030793bed8b6e2da87"
+   "sha256": "feb655d501c34f5bcf229abeaa78fff6eeb32595ecacc047434010333a2ed8d9"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7013,9 +7551,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294473,
+   "bytes": 1294443,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q3__b1.json",
-   "sha256": "4ed88301f0595cb8436e2a92c6acb5699b2b6d878e3042505c944737f63fd659"
+   "sha256": "34450294e6291ce1673e13b9c8e0ce1dcb22e45f3d02304da6145625f88a72da"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7025,9 +7563,9 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294602,
+   "bytes": 1294572,
    "path": "results/strata/cohort/query_budget/confirm/strata__cache__q3__b2.json",
-   "sha256": "a8f18f8b1d8de246330e960ce3c14e232fe2bbc8db6aabecf6ef7865e99e3f15"
+   "sha256": "80324621a8464d849583047030726fd167ff6812c14f5965a7ee01d27d4aca62"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7037,9 +7575,27 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 169543,
+   "bytes": 169513,
    "path": "results/strata/cohort/query_budget/confirm/summary.json",
-   "sha256": "15fdee0c9b244e1f23fe51f525bd24edbb3c052b5c1e7fa8a9bd3b716e8b2ba4"
+   "sha256": "039d6df2476b2ce9b67a3c000d36104224104af86f75fbeb2d26fd873d75b91f"
+  },
+  {
+   "archive_file": "strata_cohort_records.tar.gz",
+   "bytes": 420,
+   "path": "results/strata/cohort/query_budget/offline_checks.json",
+   "sha256": "1a72dc8beb81eb8859639e4a3c2fd376941ff5bf52157b97daf1d7509e3bfe93"
+  },
+  {
+   "archive_file": "strata_cohort_records.tar.gz",
+   "bytes": 742,
+   "path": "results/strata/cohort/query_budget/preflight_attempt_2026-10-19.json",
+   "sha256": "1fe6f52c12af3c40ec600c72d18031ddc53dae72a93fb2c89b89b1bf2940255b"
+  },
+  {
+   "archive_file": "strata_cohort_records.tar.gz",
+   "bytes": 85271,
+   "path": "results/strata/cohort/scaling/preflight.json",
+   "sha256": "6daa0b7bf7659c76b093a0005fa582761f7a2078302b7228d39ee1289557d834"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7058,6 +7614,18 @@
    "bytes": 16625,
    "path": "results/strata/cohort/scaling/screen/trial_metrics.csv",
    "sha256": "edb651d23adadd3ba4eef56f5076aea6be0293ae15697b7f5227319921a57357"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 1367,
+   "path": "results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.PROVENANCE.json",
+   "sha256": "108e8f466e510d73591e4fff68efe3fcca96c02a3fc640853eeb781678010622"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 15464581,
+   "path": "results/strata/compact_fba_and_native_tfa/DB_AlbertyUpdate.json",
+   "sha256": "4c4b8c9dab5d41e9234cfac794da17d807915e9a673d9fdb83c546bbd9f6e41d"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7096,154 +7664,160 @@
    "sha256": "306bc44945826ffa82dec00a27397e3c4848e14548cb7932c024271b969c8102"
   },
   {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 110417,
+   "path": "results/strata/path_scrub_map.json",
+   "sha256": "7abc04f2825b17177ddf581590837a50ef1b7ba0431c0a212311ea1bf526ab1a"
+  },
+  {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 2082182,
+   "bytes": 2039152,
    "path": "results/strata/cohort/cohort/config/pilot_policy.json",
-   "sha256": "b691d5d148e7f8b0c88d9bd3199dc14ebb6e22aa682800db30063de22982c3f1"
+   "sha256": "9f23fbbeb515c3f9ee9fbd9c616fcc78d94977cc80861d8f94d4b980fb097058"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3295283,
+   "bytes": 3295253,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q10__b0__attempt0.json",
-   "sha256": "67d1b17c3d1b7cd8a51391c10b7e1c1cbd82ca9fc3d7639378e610b5d961aed8"
+   "sha256": "402fb523a10588b177a8d1ad1de18b705ba3719efec369a1ffd116c175203718"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294577,
+   "bytes": 3294547,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q10__b1__attempt0.json",
-   "sha256": "0799fc0a806cef83f82bb72aaaf91b3b299e5c96328e5f78e201456aedec18ed"
+   "sha256": "51380450569e983e650ec8474edf6503a889e6ca73a602fea25540378f6259c2"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3295100,
+   "bytes": 3295070,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q10__b2__attempt0.json",
-   "sha256": "c618dbba487c6f95e77fd975bfc1610d8ff3bf39cb6bb1f28ee0c03323cc8b7a"
+   "sha256": "4da6c1079bd689ee18e87a642028c4734e9bf3041d091b71e55ac0bf1a859d36"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750424,
+   "bytes": 750394,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q1__b0__attempt0.json",
-   "sha256": "db3c50dffa34ceee643fae2e5b72484deb0efff9ac7187fb9dbec2774942591e"
+   "sha256": "961169a93b2ac9bfc09eda6ec1803ba8f7ce72b2ece5a272c8f274d0c50d2af6"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750375,
+   "bytes": 750345,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q1__b1__attempt0.json",
-   "sha256": "8b4ea27dbc2382fe76a73bd8f8af672e3f496598ceb6c38a84d0d9264835baf8"
+   "sha256": "2ca1f37c87c0756df4e8c494341330c8ef20ec62f59fdb6e649fe46b4fff8da5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750174,
+   "bytes": 750144,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q1__b2__attempt0.json",
-   "sha256": "8159fe0f0272ad59b2a9e9b50f506d49a88925dfdd6e711e6cd9667b7d482b37"
+   "sha256": "2548639547a4b0945eac1bad916dc7126311d6dafcecdfac72e9541108be9f0a"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9014693,
+   "bytes": 9014663,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q30__b0__attempt0.json",
-   "sha256": "94fbcccf15688b3c0b01207a44c5635933fd043af533785767c1b1ccbc287ed3"
+   "sha256": "9aeae5e2255889ea7e40486ff06e52e22ad006b2e6fabab1531bca33d97d95bd"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9013574,
+   "bytes": 9013544,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q30__b1__attempt0.json",
-   "sha256": "25019b4b7401efa6510a78c38aee0292a2333e68660a1a1561ac80aea2590e0e"
+   "sha256": "4f8c3b1b4bd56164bb02d9f5b5190dac575d824ac4821ccc54bde2cc9f1ddffc"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9014967,
+   "bytes": 9014937,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q30__b2__attempt0.json",
-   "sha256": "bda0dec5103bf162a851323487a1f7f1ec95ef80d1848919e812645730248263"
+   "sha256": "e2734ad71c12b30a24124ce670787c86114dc9111669a27345591fe466635bc4"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294809,
+   "bytes": 1294779,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q3__b0__attempt0.json",
-   "sha256": "5ad7adc8dcdb2790f261778bcef68dc49e36c1c543b243002e954f78e412e5c1"
+   "sha256": "1aac3b6537581b732f982a953dc8eb1b02d624b4dac2954c66cc660f68b06bbc"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294729,
+   "bytes": 1294699,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q3__b1__attempt0.json",
-   "sha256": "52437aa62af71643debb56b5c24302002aeba8237d6764cde6776d7cf28b4849"
+   "sha256": "758fb68a760e62da5989e7c762874f2e9e12fff9c20a80029c8beb1381b25859"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294449,
+   "bytes": 1294419,
    "path": "results/strata/cohort/cohort/confirm/cobra__cache__q3__b2__attempt0.json",
-   "sha256": "e7e26dbf7de4b4b1e92180dae1a3314766cc649207153bab7b958afc044c3507"
+   "sha256": "35740f2c7e63364e68f73033db8e32cfa14790c89b6e69acf8da8ac7327f28bc"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289737,
+   "bytes": 3289707,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q10__b0__attempt0.json",
-   "sha256": "f61edfaf93a9831e7874560884aca8665a7d66fc29748fc44aacd34e9cdfc8eb"
+   "sha256": "a5f732761ac2b538d454b07cfd245080cff4d1e8168378cd59d11cc58ee25596"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289642,
+   "bytes": 3289612,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q10__b1__attempt0.json",
-   "sha256": "0523fbe9e3e833e5161e3c452bec4c9477f90c8c2a14a4873d69d310b3601c2c"
+   "sha256": "8575f2fd29a7da9d5496a1f5db49afca40fda933141317029eb5a9e00ef93658"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289443,
+   "bytes": 3289413,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q10__b2__attempt0.json",
-   "sha256": "6e33de40b1e0a9527fde961bab9868d012eaaa9a4272fbbf067d453d74601bdc"
+   "sha256": "c6789ad6e7b389b3cec03e212dede0f28b5be91f4b3a8e5bfdbca862f15f4582"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746534,
+   "bytes": 746504,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q1__b0__attempt0.json",
-   "sha256": "271712f763d88956ca93dccd5f19891988312d73d281a8602e97bbe3880daa5c"
+   "sha256": "5c8dec935d600a44bf94b3576a60651de063d14da4a6b255573e511336df2d6b"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746528,
+   "bytes": 746498,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q1__b1__attempt0.json",
-   "sha256": "550eee2c29212a3ea1238bc6519421db56812d1192b1529aca981e9495a8aebc"
+   "sha256": "9b5fa4dfb484dbd57848e91121145eff20d1ec470359c695c9f4d9feb7ff7525"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746177,
+   "bytes": 746147,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q1__b2__attempt0.json",
-   "sha256": "f7b3718f568d8d0e0e636e2a5df10bf477665b1d0bbb867898f0383b3bad1b8c"
+   "sha256": "a8851a0a418d157964ac660ca95e51fcb53c5a69da9215c065b76e7d7911d0b1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9009577,
+   "bytes": 9009547,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q30__b0__attempt0.json",
-   "sha256": "61006ffb76bca78785dfea276040ef7250bc73be5dc2da6718f30c7323995c7e"
+   "sha256": "251b7bedc133b242dc355e7460b0429a011e4cc87f6f5c3ec64afbab2b0cbe4d"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9009990,
+   "bytes": 9009960,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q30__b1__attempt0.json",
-   "sha256": "601fe511ff8898d687203a0909db283051a4c78a01fdac76dd5a8011d4ed3ea5"
+   "sha256": "b412c0e7add96c6ed9b34a82a009f98e9ea0013f47425e45d80e34a10fa086e6"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9009051,
+   "bytes": 9009021,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q30__b2__attempt0.json",
-   "sha256": "1a49ecb2a2f920a3d9ba57dc4396a4f09bca840bc46b8c11811c3168db8e4612"
+   "sha256": "81ded6097e6b66335da64cc27c7130b087f271dd8a2fb85bd319de7103598323"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290186,
+   "bytes": 1290156,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q3__b0__attempt0.json",
-   "sha256": "858e1c6737b1ae84207b43becd08f5bb106692624aff69f3bfba40e29d49dbd5"
+   "sha256": "f44f307787260f53046d38ddc9898a84b3b969da48a96d50a8b47b5aac1732f1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290454,
+   "bytes": 1290424,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q3__b1__attempt0.json",
-   "sha256": "8837cd8bfa7ecb1da70800c0cc6ea4b1ade8bae9758bbf2923037251fda84466"
+   "sha256": "322770f0540b9c9256a3820e02859192ff8a3371fbb2d75cb58f1096fc375a70"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290531,
+   "bytes": 1290501,
    "path": "results/strata/cohort/cohort/confirm/cobra__union__q3__b2__attempt0.json",
-   "sha256": "033248ff3cf65a7cd7ce05e883b51be6429490ac25468d36b740b9978da13f33"
+   "sha256": "a8153af8202a1382812adab83f3bfa0febefb938749682a0464b29eca6397f1e"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -7253,147 +7827,147 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294616,
+   "bytes": 3294586,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q10__b0__attempt0.json",
-   "sha256": "fb2b79e67e7b1659581d217d89bab3632c08111468a541c7ae224f97294ca748"
+   "sha256": "0edc9973c869abf1331c15729f927901d3da7b8ca55cee1dd4d9577f1f1c96eb"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294499,
+   "bytes": 3294469,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q10__b1__attempt0.json",
-   "sha256": "7b2d64deda62d60bb433445a80068d5745a57bf8e4011e07528757b3f0c6e45c"
+   "sha256": "aac210bd5f2e8e2abe7c9e0bfc688196c53b5266c4c22bd0eba22b61e0fef43b"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3294393,
+   "bytes": 3294363,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q10__b2__attempt0.json",
-   "sha256": "13c6f9391402abc6490d417a0e4b2c722411c3835932186b91622bf13ebe99e1"
+   "sha256": "b7c2c02bef99ad2af260de4da149dac87998fda7179d572451a9aaa5a26f5160"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750598,
+   "bytes": 750568,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q1__b0__attempt0.json",
-   "sha256": "3de10087b5c6742ac79920461dbccd7a21a5987a4b5ed5c86f8bb057b82a6aca"
+   "sha256": "39863efe46131e5f0a53ce06604ab82b704959e2448ba600bd2e3a3116029772"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750739,
+   "bytes": 750709,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q1__b1__attempt0.json",
-   "sha256": "968b9cf8141b2bee8be961c86d0437e08c3592c4097e1bdb3ddc8172b331e9d3"
+   "sha256": "a97ceb2334e8fb8e69b184c8cb7ce8b4445a39648cb25082f645713a84b5d280"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 750703,
+   "bytes": 750673,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q1__b2__attempt0.json",
-   "sha256": "8234521f8e559516915fc6299ea54d2c93733be7cf004fa6104b26143d4aeaf0"
+   "sha256": "8e0d9191659d0b7a18be3aa66784b82b351644fbe2105fb6d236fe8643d4c6b3"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9016312,
+   "bytes": 9016282,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q30__b0__attempt0.json",
-   "sha256": "c9b4286c9ec541092f3b8994b8ca08981586105c0de89358e3ae80a449be1fe1"
+   "sha256": "d172a51bdd71b33588b0e08c790b3a4bd9cf212a5e3bd01b88ceec60b3279412"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9015280,
+   "bytes": 9015250,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q30__b1__attempt0.json",
-   "sha256": "515861358abdea45775c2150db205079b9c4430ccd57c06205bc8b283f8c9512"
+   "sha256": "e86a90e10ea12dc42df34754b8daa46a1c643b03deb67e1847639a99ba8868b2"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9015427,
+   "bytes": 9015397,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q30__b2__attempt0.json",
-   "sha256": "2e64fef9762daa27696a35c0ce441ed333c84306f93e200aed93a03f9c3c65e1"
+   "sha256": "b53f7dae201187ddd0c29ae9c2eb7acbe2da34c8509f7537bc37031ccc0eab6c"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294861,
+   "bytes": 1294831,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q3__b0__attempt0.json",
-   "sha256": "9cf6b320137deb1ce3bb5cee43e1ec256fe398a00cdfb2dd88aa3bd6362545e9"
+   "sha256": "5a7ca1c70e12000d1ca84355771a3fcaac717e90d1a3c63df70ec2e6aae54fad"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294795,
+   "bytes": 1294765,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q3__b1__attempt0.json",
-   "sha256": "5af3df227afdf438bd1e8f6fd00314e16847c3ef8fed8f21fb3725d4ef7970e1"
+   "sha256": "eeeed53a850bcccafb684958c458df645befc9b9810e9ccf504ef80083b85c4f"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1294616,
+   "bytes": 1294586,
    "path": "results/strata/cohort/cohort/confirm/strata__cache__q3__b2__attempt0.json",
-   "sha256": "ee7fc0fa4504c1883c17bbaabf3d973710f82f3ab301b15f2edfffd555faf786"
+   "sha256": "90f63ab0b201ff04f97e0ae545145d56d956006728199c37c8f0c0688d84a484"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3290228,
+   "bytes": 3290198,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q10__b0__attempt0.json",
-   "sha256": "ed58fc2a4be8c6148d75a58f057beb64223d466d1be91c3ba5587bb98bc4b6f5"
+   "sha256": "56b49e9e71bf614b4c50bca45869b3e20719095ba0b79f804bf4555b74f6de4f"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289647,
+   "bytes": 3289617,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q10__b1__attempt0.json",
-   "sha256": "2a27aece75e19ae0f588da0db0eeada6452c3bced2fe3483e32f8321a0e2c422"
+   "sha256": "1629862227a3fb78dc86b01fde61e261a5399422c412f8600e77ae2f0544a1c0"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 3289195,
+   "bytes": 3289165,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q10__b2__attempt0.json",
-   "sha256": "1e1e24f6965384f17be6c3babe6e68468d43e5af0d2c929e551b80fe8f447e53"
+   "sha256": "f8a7473691446e2ade5026b6e7958612207d5ed2d8d7f5c93a7373b48065972e"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746454,
+   "bytes": 746424,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q1__b0__attempt0.json",
-   "sha256": "3d39446217b794cef0f056aa1526f0810e9f36d35293c600ecf7884bfe04c7fc"
+   "sha256": "2de0c45fe57001d66ae6b2d5ace78527c070b3a40e62be971ecb8e0a63777ce1"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746343,
+   "bytes": 746313,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q1__b1__attempt0.json",
-   "sha256": "065dda41c45be9d79ce46847be0f687a9d90ccbe97d33329a1b6a6310867f23e"
+   "sha256": "ec7a7aea0ba10b59684d2f1603caf06301aed7c585d92d8e1b10b28c4edc4426"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 746488,
+   "bytes": 746458,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q1__b2__attempt0.json",
-   "sha256": "5982080c97e2cb7d6215ab09b6f87cd67813cecd2d74e3d73562556da69973a0"
+   "sha256": "f53f866264d58adb1fc12f1f440cf3fd9d62cf9714c367729306e13776ebe7b4"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9009302,
+   "bytes": 9009272,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q30__b0__attempt0.json",
-   "sha256": "62f48b2404e79a36462bb63e79869bd9b4bb59279f61177e6b5f33b38370ac50"
+   "sha256": "cfa48a4a3a1a31bd3d4d83820ae0f321c0a1b413c70fdde1086b2b6b7a88b3b4"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9007364,
+   "bytes": 9007334,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q30__b1__attempt0.json",
-   "sha256": "f0a0a098429f964c5fb67ddf6c6cabce37cf92b792cf707a70ec6fe8338bb559"
+   "sha256": "2a7dd2ef485955b4f3fb2c4518961ead5064f76e0eb44e6654afcb1e2775e1b2"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 9008747,
+   "bytes": 9008717,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q30__b2__attempt0.json",
-   "sha256": "d9f27131e01ac319ca1b810bd6f51a8ee9413e5065716f39cd99367fcf1b94b6"
+   "sha256": "8a5dea3327f02fcca587557de3c3c6e1406b5c0b8116b0b80b8b77eff3d22996"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290568,
+   "bytes": 1290538,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q3__b0__attempt0.json",
-   "sha256": "b959701ff13be3cb1ef6f9dacd984526c5aeb8038597e8e59efb89074a5bef87"
+   "sha256": "f9e688a242f2d8213bb6cc72db2303686c45e61433cf901ed5d6b50700c69f06"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290295,
+   "bytes": 1290265,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q3__b1__attempt0.json",
-   "sha256": "23c4006db03bd942ce52ee56efbe9ecc0813b23033eb95d7c1d7def1f1728d81"
+   "sha256": "fc751eae33a392c66e5fe2a83791e7d4f954d4bc6f123afdfcf75b6ccc74280c"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 1290382,
+   "bytes": 1290352,
    "path": "results/strata/cohort/cohort/confirm/strata__union__q3__b2__attempt0.json",
-   "sha256": "7830aa2bf6994f163b64a1e3d75f0a2589bdaf98372bb28fc515c44b38a2f425"
+   "sha256": "5e2b5dbf6cb733d9673d22d1969803c81a91bb2d9d68eaa1c16a43ce446c6724"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -8458,6 +9032,12 @@
    "sha256": "fe6ec872300d2c2809170778910f7c9d846044980af23db01d7070a69e992482"
   },
   {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 7659,
+   "path": "results/strata/cohort/respiratory_independent_review.json",
+   "sha256": "5e220bbd6fc5e4585556e6e0fdef0cdb93957ea2832bb6a86b64c2293d35467c"
+  },
+  {
    "archive_file": "strata_figure_records.tar.gz",
    "bytes": 4422,
    "path": "results/strata/cohort/respiratory_protocol.json",
@@ -8492,6 +9072,12 @@
    "bytes": 55383,
    "path": "results/strata/edit_routes/edit_routes/edit_routes_report.json",
    "sha256": "2cd6a5cf86125fefb011cb6841a4feb62c1ea115796c50c548c405ddc4ba4737"
+  },
+  {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 23688,
+   "path": "results/strata/edit_routes/edit_routes_independent_review.json",
+   "sha256": "56c156afb5318bdd8cfaef000a01a2338fa42b0b2d23f27d07036bae1a9bab01"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -8620,6 +9206,12 @@
    "sha256": "0723501c6e5544dae60f474d9695b949c81461d518ff20a743b31d6162a4d3af"
   },
   {
+   "archive_file": "strata_supporting_records.tar.gz",
+   "bytes": 53512,
+   "path": "results/strata/edit_routes/physiology_independent_review.json",
+   "sha256": "e2598f20288f685633db6d5d590740c6a375b4f7608c9d0f3f966c9b04dfdf92"
+  },
+  {
    "archive_file": "strata_figure_records.tar.gz",
    "bytes": 6586,
    "path": "results/strata/edit_routes/physiology_protocol.json",
@@ -8630,12 +9222,6 @@
    "bytes": 16498,
    "path": "results/strata/edit_routes/physiology_sources.json",
    "sha256": "a8361f8b4718733bd189cc8e24df5f695539dd451326a1c8c1c87c329ce59b8a"
-  },
-  {
-   "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 225247,
-   "path": "results/strata/edit_routes/published_inputs/perrenoud_2005_primary.html",
-   "sha256": "2ae741322e5939a9d7745d71914a740726cbd3392a2e982ab22dd588664b86cf"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -12353,33 +12939,33 @@
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 27681,
+   "bytes": 27591,
    "path": "results/strata/benchmark/publication_panel/tfa/reps/matched_strata_r0.json",
-   "sha256": "1006db465200ca1edd2a0e3342229aaee2eb9dc7eb923ad8ee9b629269e82260"
+   "sha256": "305cc22dd7b1bd75873001cda333f813e143fbb3cf7c788e71f44feb8cce7ee5"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 27678,
+   "bytes": 27588,
    "path": "results/strata/benchmark/publication_panel/tfa/reps/matched_strata_r1.json",
-   "sha256": "8bb4feab2846d89d57910739133e5b35a8ebb903badc3748ef44d91bb07d3d94"
+   "sha256": "d1a0ebf83d97328ec0c3e48e6c552ebcc63d50784dd3776487ccd85d05a4c5f9"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 27677,
+   "bytes": 27587,
    "path": "results/strata/benchmark/publication_panel/tfa/reps/matched_strata_r2.json",
-   "sha256": "2adb962e6d7ae566a4f7009b90aa779e8cf60a2b179ad2cf15ea023814a1ecd2"
+   "sha256": "e6a4393988ae2dea3fcedc4451bddbf852ba99dd065c08f0ab90ea77c1219708"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 27681,
+   "bytes": 27591,
    "path": "results/strata/benchmark/publication_panel/tfa/reps/matched_strata_r3.json",
-   "sha256": "646a881f1d1164878e4909216bfe542820061200675a61b91a93950896c0c1f6"
+   "sha256": "f11e1160139a828cb6a5f274eb80d26d1a626c13b58ba02b3888e30dcac0e59c"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
-   "bytes": 27678,
+   "bytes": 27588,
    "path": "results/strata/benchmark/publication_panel/tfa/reps/matched_strata_r4.json",
-   "sha256": "0fcc2d4fd82fe19a4519c0a6b2d7daffdbce521842e40c1f39f33f6b7cda1b1b"
+   "sha256": "58ef8900e61ea4b7abda0a3d3b975f6274f4074a07073a8f460ce2412cca6efb"
   },
   {
    "archive_file": "strata_figure_records.tar.gz",
@@ -12472,5 +13058,18 @@
    "sha256": "bc936162f2ae23d93434f6dc5bcfb3843b0fc924bea996723fac7614353d0561"
   }
  ],
- "record": "[Zenodo DOI pending]"
+ "record": {
+  "doi": "10.5281/zenodo.24800068",
+  "doi_url": "https://doi.org/10.5281/zenodo.24800068",
+  "file_url": "https://zenodo.org/records/24800068/files/{name}?download=1",
+  "id": "24800068",
+  "other_files": {
+   "REPRODUCE.md": "docs/strata/REPRODUCE.md of release v0.2.0",
+   "SHA256SUMS": "SHA-256 of the other nine files of the record",
+   "stoika-v0.2.0-source.tar.gz": "git archive of tag v0.2.0 of https://github.com/EPFL-LCSB/stoika"
+  },
+  "release": "v0.2.0",
+  "title": "STRATA software and reproducibility materials (v0.2.0)",
+  "url": "https://zenodo.org/records/24800068"
+ }
 }
