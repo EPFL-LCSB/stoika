@@ -13069,7 +13069,7 @@
    "stoika-v0.2.0-source.tar.gz": "git archive of tag v0.2.0 of https://github.com/EPFL-LCSB/stoika"
   },
   "release": "v0.2.0",
-  "title": "STRATA software and reproducibility materials (v0.2.0)",
+  "title": "STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)",
   "url": "https://zenodo.org/records/24800068"
  }
 }

@@ -223,10 +223,14 @@ prints the growth rate (0.369765 h^-1), checking it against the paper's value.
 
 ### How to cite and reproducibility materials
 
-Release `v0.2.0` (2026-12-03) is archived on Zenodo as *STRATA software and reproducibility materials (v0.2.0)*,
+Release `v0.2.0` (2026-12-03) is published on Zenodo as
+*STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)*,
 version-specific DOI [10.5281/zenodo.24800068](https://doi.org/10.5281/zenodo.24800068). To cite
 this release, cite that DOI; to cite the method, cite the paper above
-([CITATION.cff](CITATION.cff) gives both).
+([CITATION.cff](CITATION.cff) gives both). The concept DOI
+[10.5281/zenodo.24800067](https://doi.org/10.5281/zenodo.24800067) names all versions
+of the record and resolves to the latest one; it is a general link to the
+archive, not the citation of this release.
 
 The record (https://zenodo.org/records/24800068) holds the source archive of tag `v0.2.0`
 and the materials behind the paper's figures and tables: the recorded
@@ -238,8 +242,7 @@ files into `data/archive/` and checks them;
 state, command and expected output of every figure, table and quantitative
 statement. The software is under the Apache License 2.0; the authors' records
 and documentation in the record are under CC BY 4.0, and third-party files
-keep their own licences. Zenodo assigns a concept DOI, which resolves to the
-latest version, when the record is published; it will be added here.
+keep their own licences.
 
 ## CENSUS
 

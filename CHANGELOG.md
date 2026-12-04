@@ -2,10 +2,25 @@
 
 All notable changes to stoika are documented in this file.
 
+## Unreleased
+
+Post-release notes: documentation and metadata only. The package version
+stays 0.2.0 and tag `v0.2.0` is unchanged.
+
+- The Zenodo record of `v0.2.0` is published. The README, CITATION.cff,
+  `docs/strata/REPRODUCE.md`, `data/archive/README.md` and the STRATA data
+  archive manifest name it by its registered title:
+  *STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)*.
+- CITATION.cff and the README's STRATA "How to cite" part add the concept
+  DOI 10.5281/zenodo.24800067 (all versions) as a general link. The
+  version-specific DOI 10.5281/zenodo.24800068 remains the citation of this release.
+- Removed the wording that said the concept DOI would follow publication.
+
 ## 0.2.0 - 2026-12-03
 
 First public release, with STRATA and CENSUS. Archived on Zenodo with the
-STRATA paper's reproducibility materials: STRATA software and reproducibility materials (v0.2.0),
+STRATA paper's reproducibility materials:
+STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials),
 https://doi.org/10.5281/zenodo.24800068 (tag `v0.2.0`).
 
 ### STRATA

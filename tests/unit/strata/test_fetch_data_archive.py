@@ -130,6 +130,9 @@ def test_strata_names_its_record_and_census_stays_pending():
     strata = json.loads((root / "scripts/strata/data_archive_manifest.json").read_text())
     assert strata["record"]["doi"] == "10.5281/zenodo.24800068"
     assert strata["record"]["url"] == "https://zenodo.org/records/24800068"
+    assert strata["record"]["title"] == (
+        "STRATA: explicit formulation and efficient solver model construction for "
+        "genome-scale metabolic modelling (software and reproducibility materials)")
     assert len(strata["files"]) + len(strata["record"]["other_files"]) == 10
     census = json.loads((root / "scripts/census/data_archive_manifest.json").read_text())
     assert "pending" in census["record"] and not census.get("files")

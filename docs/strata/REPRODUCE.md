@@ -19,11 +19,14 @@ produces new records, not the recorded ones. The historical code states are
 deposited with the data archive (see "Historical code states").
 
 **Release and record.** This page belongs to release `v0.2.0` of
-https://github.com/EPFL-LCSB/stoika (2026-12-03). The release is archived on
-Zenodo as *STRATA software and reproducibility materials (v0.2.0)*,
+https://github.com/EPFL-LCSB/stoika (2026-12-03). The release is published on
+Zenodo as *STRATA: explicit formulation and efficient solver model construction
+for genome-scale metabolic modelling (software and reproducibility materials)*,
 version-specific DOI 10.5281/zenodo.24800068
 (https://doi.org/10.5281/zenodo.24800068, record
-https://zenodo.org/records/24800068). The software is under the Apache
+https://zenodo.org/records/24800068), which the paper cites. The concept DOI
+10.5281/zenodo.24800067 (https://doi.org/10.5281/zenodo.24800067) names all
+versions of the record and resolves to the latest one. The software is under the Apache
 License 2.0; the authors' records and documentation are under CC BY 4.0;
 third-party files keep their own licences (`licences/<archive>/NOTICE.md`).
 

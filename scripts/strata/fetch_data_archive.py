@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Download a chapter's data archive (STRATA or CENSUS) from Zenodo into data/archive/.
 
-STRATA's data files are in the Zenodo record *STRATA software and
-reproducibility materials (v0.2.0)*, DOI 10.5281/zenodo.24800068
+STRATA's data files are in the Zenodo record *STRATA: explicit formulation
+and efficient solver model construction for genome-scale metabolic modelling
+(software and reproducibility materials)*, DOI 10.5281/zenodo.24800068
 (https://zenodo.org/records/24800068), which the manifest names, so no URL is
 needed. That record also holds the source archive of release v0.2.0,
 REPRODUCE.md and SHA256SUMS; this script downloads only the data files the

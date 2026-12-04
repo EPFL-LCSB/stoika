@@ -1,7 +1,8 @@
 # Data archive
 
 This folder is the download target of the STRATA data archive: the data files
-of the Zenodo record *STRATA software and reproducibility materials (v0.2.0)*, DOI
+of the Zenodo record
+*STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)*, DOI
 [10.5281/zenodo.24800068](https://doi.org/10.5281/zenodo.24800068) (https://zenodo.org/records/24800068). It is not tracked: only
 this README is part of the repository.
 
