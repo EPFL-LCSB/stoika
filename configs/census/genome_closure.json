@@ -60,7 +60,7 @@
   "scip": {
     "time_limit_sec": 7200,
     "presolve": "off (SCIP_PARAMSETTING.OFF applied at model construction)",
-    "deps": "/tmp/census-scip-deps"
+    "deps": "scip-deps"
   },
   "negative_policy": "Exact closure only with z3 UNSAT + cvc5 UNSAT on the same saved Boolean-counter query plus a complete Ethos check of the cvc5 CPC refutation bound to that query. A Gurobi INFEASIBLE residual is a numerical closure only (Presolve=0), optionally cross-checked by SCIP with presolve disabled; it is never reported as exact.",
   "positive_policy": "A Gurobi point counts as an exact positive only after a numerical audit, an exact z3/cvc5 rational point with support inside the Gurobi support that still contains an unseen reaction, and checked_point audits against the zero-eliminated, untightened and native rows.",

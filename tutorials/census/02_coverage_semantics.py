@@ -29,7 +29,7 @@
 # a bounded answer still says something true about every reaction.
 #
 # The toy is the one of tutorial 1 with one more product, so k* = 5 and the
-# union has 10 members. It needs Gurobi (restricted licence is enough).
+# union has 10 members. It needs Gurobi and a Gurobi licence (see README).
 
 # %%
 import gurobipy as gp

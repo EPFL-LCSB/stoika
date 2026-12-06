@@ -1,4 +1,4 @@
-"""Figure A of Additional file 1: Exact references expose classification errors and incomplete coverage.
+"""S1 Appendix, Fig A: Exact references expose classification errors and incomplete coverage.
 
 Registry key ``fig2`` in ``_lib/figures.yaml``; drawing code ``_lib/exact_closure.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

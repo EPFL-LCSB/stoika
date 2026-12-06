@@ -7,10 +7,46 @@ The CENSUS paper's exact checks run outside Gurobi, on two independent routes:
 * **SMT route**: Z3 and cvc5 decide the saved query, and Ethos checks cvc5's CPC
   proof against that saved query.
 
+## Python, Gurobi and what runs without commercial software
+
+CENSUS runs on Python 3.11 with the stoika engine (install as in the
+README). The exact checkers are open source; Gurobi is used only by the
+floating-point search. Every workflow marked "yes" below needs a Gurobi
+licence, a free academic licence
+(https://www.gurobi.com/academia/academic-program-and-licenses/) or a
+commercial one. The size-limited licence bundled with `gurobipy` 12.0.3, the
+version this release pins (`gurobipy<13`), expired on 23 November 2026, so it
+no longer runs even the example and the tutorials on the E. coli core model.
+
+| workflow | Gurobi | other requirements |
+|---|---|---|
+| figure and table scripts (`scripts/census/figures/`) | no solver call | plotting extra; the records of the data archive |
+| numerical reliability reanalysis, S1 Appendix Section 5.9 (`scripts/census/analyze_numerical_reliability.py`) | no | standard library only; the 392 recorded evidence files it reads |
+| benchmark analysis, table and figure scripts (`scripts/census/benchmark/analysis/`) | no solver call | the benchmark record; `october_exact_exclusions.py` also needs cvc5 (its SMT-LIB printer only) and the pinned Ethos |
+| re-checking a saved CPC proof | no | Ethos at the commit below and the CPC signatures |
+| tutorial 03 (`tutorials/census/03_certificate_check.py`) | no | exact rational arithmetic only |
+| example and tutorials 01, 02 (E. coli core model) | yes, a Gurobi licence (the size-limited licence bundled with `gurobipy` 12.0.3 expired on 23 November 2026) | none |
+| method runs, direct unions, curation pilot, validation campaigns (`scripts/census/method/`, `exact/`, `curation/` READMEs) | yes, a Gurobi licence without size limit for the genome-scale models | the exact toolchain below for the exact stages |
+| controlled FBA/TFA benchmark campaigns (`scripts/census/benchmark/`) | the arms decide with Z3, cvc5 and Ethos; the modules import `gurobipy` (the package must be installed) | the exact toolchain below; NumPy 2.3.3 for the bit-exact family rebuild |
+
+Tested versions of the exact SMT route used for the paper's certified
+exclusions: Z3 4.15.8, cvc5 1.4.1, Ethos 0.2.5 at commit `08e4aa40` (binary
+SHA-256 `4b229782…`, see Checksums). The Gurobi runs of the paper used
+Gurobi 12.0.3.
+
 No binary is distributed with this repository. This page gives the versions,
 the build or install steps and the checksums of the exact toolchain the paper's
 numbers were produced with, so that the toolchain can be rebuilt and compared.
-The scripts locate it through the paths given below; nothing else is assumed.
+The scripts find its Python packages by one rule
+(`scripts/census/census_toolchain.py`, also used by the configuration files):
+a toolchain folder `exact-deps`, `lpx-deps` or `scip-deps` is
+`$CENSUS_TOOLCHAIN/<folder>`, where `CENSUS_TOOLCHAIN` defaults to
+`~/.local/share/census-toolchain`, the prefix used below; `CENSUS_EXACT_DEPS`,
+`CENSUS_LPX_DEPS` and `CENSUS_SCIP_DEPS` override one folder each. Installed
+as below with the default prefix, nothing needs to be set. The Ethos binary and
+the CPC signatures that the proof re-checks use are the copies deposited with
+the records (`proof_tools/` folders of the data archive); the rational MILP
+tools are found on `PATH`.
 
 ## Versions
 
@@ -42,7 +78,11 @@ a3ce79672f8686cb118c2f2f394c94042980877f47562d4d8e0b856350bcc9ff  bin/scip
 ```
 
 Ethos binary as built here (g++ 11.4.0, CMake 3.22.1, `CMAKE_BUILD_TYPE=Release`):
-`4b229782327b26b6343762b8406cbc1f3625194aedbe5220c3d300caf90d566c`. The Ethos
+`4b229782327b26b6343762b8406cbc1f3625194aedbe5220c3d300caf90d566c`. The copy
+deposited in the data archive is this binary: an x86-64 Linux (ELF) executable
+linked dynamically to `libgmp.so.10`, `libstdc++.so.6`, `libgcc_s.so.1` and
+`libc.so.6` (Debian/Ubuntu: `apt install libgmp10`). On another platform,
+build Ethos at the pinned commit as below. The Ethos
 binary's digest depends on the compiler and the build path, so it is recorded,
 not enforced; the source commit is enforced.
 
@@ -60,10 +100,16 @@ Build requirements: git, CMake >= 3.12, a C++17 compiler, GMP headers, Boost
 (Debian/Ubuntu: `apt install git cmake g++ libgmp-dev libboost-dev`).
 
 ```bash
-PREFIX=$HOME/.local/share/census-toolchain        # any folder
+PREFIX=$HOME/.local/share/census-toolchain        # the default prefix
+# any other folder works too; then also: export CENSUS_TOOLCHAIN="$PREFIX"
 
 # Z3 and cvc5 (into their own folder, not the project environment)
 python -m pip install --target "$PREFIX/exact-deps" --require-hashes -r docs/census/toolchain-requirements.txt
+
+# optional, not hash-pinned: the brave-reasoning comparison (clingo, clingo-lpx)
+# and the floating-point SCIP cross-checks (PySCIPOpt)
+python -m pip install --target "$PREFIX/lpx-deps" clingo==5.8.0 clingo-lpx==1.3.0.post1
+python -m pip install --target "$PREFIX/scip-deps" PySCIPOpt==6.2.1
 
 # Ethos at the pinned commit
 git clone https://github.com/cvc5/ethos.git "$PREFIX/ethos-source"

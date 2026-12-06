@@ -50,13 +50,13 @@ Keep pip 24.0 in that environment: a newer pip's `pip check` reports that it
 cannot parse pyTFA's metadata.
 
 **Gurobi.** STRATA solves with Gurobi through `gurobipy` (Gurobi 9.5 to 12;
-the paper used 12.0.3). Gurobi is commercial software and each user needs
-their own installation and licence. The `gurobipy` wheel from PyPI carries a
-size-limited licence that solves the examples and the E. coli core
-tutorials; genome-scale models need a full licence, which Gurobi gives free
-of charge to academic users
-(https://www.gurobi.com/academia/academic-program-and-licenses/). Without a
-licence you can read models, build the metabolic model and the stored FBA and
+the paper used 12.0.3). Gurobi is commercial software, and every step that
+calls the solver needs a Gurobi licence: a free academic licence
+(https://www.gurobi.com/academia/academic-program-and-licenses/) or a
+commercial one. This includes the examples and the tutorials on the E. coli
+core model: the size-limited licence bundled with `gurobipy` 12.0.3, the
+version this release pins, expired on 23 November 2026 and no longer solves
+them. Without a licence you can read models, build the metabolic model and the stored FBA and
 TFA problems (`python examples/strata/fba_layers.py --build-only`) and redraw
 every figure and table of the paper (the figure scripts never call a solver).
 An optional CPLEX interface (`cplex` extra) exists; the paper's results were
@@ -206,7 +206,7 @@ script prints its options with `--help`.
 | `stoika-convert-thermodb` | converts a pyTFA `.thermodb` file to the stoika JSON format | `INPUT.thermodb OUTPUT.json` |
 
 **Examples** (`examples/strata/`): `medium_bounds.py` (Listing S1, needs
-Gurobi; the size-limited licence suffices) and `fba_layers.py` (the three
+Gurobi and a Gurobi licence) and `fba_layers.py` (the three
 layers on a model built in code; `--build-only` stops before the solver).
 The measurements themselves are re-run with `scripts/strata/benchmark/` and
 `scripts/strata/cohort/` (their READMEs give the commands); a re-run writes

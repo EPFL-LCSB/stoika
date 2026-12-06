@@ -650,7 +650,8 @@ _BUNDLE = None
 
 def _init_worker(bundle_path, deps):
     global _BUNDLE
-    for d in reversed(deps):
+    from census_toolchain import folder  # docs/census/TOOLCHAIN.md
+    for d in reversed([str(folder(d)) for d in deps]):
         if Path(d).is_dir() and any(Path(d).iterdir()):
             sys.path.insert(0, d)
     if str(HERE) not in sys.path:
@@ -839,7 +840,8 @@ def run_audit(cfg, family, ceiling, workers):
 
 # ------------------------------------------------- exact Z3 enumeration
 def _z3_setup(deps):
-    for d in reversed(deps):
+    from census_toolchain import folder  # docs/census/TOOLCHAIN.md
+    for d in reversed([str(folder(d)) for d in deps]):
         if Path(d).is_dir() and any(Path(d).iterdir()):
             sys.path.insert(0, d)
 

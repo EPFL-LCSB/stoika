@@ -151,7 +151,8 @@ def freeze(phase: Path, config: Path, plan: dict, *, amend: bool = False) -> dic
     inputs |= {REPO / 'scripts/census' / p for p in REUSED_MODULES + OWN_SCRIPTS
                if (REPO / 'scripts/census' / p).exists()}
     inputs |= {p for p in tools.rglob('*') if p.is_file()}
-    deps = Path('/tmp/census-exact-deps')
+    from census_toolchain import exact_deps  # docs/census/TOOLCHAIN.md
+    deps = exact_deps()
     toolchain = {'exact_deps_path': str(deps),
                  'distributions': sorted(p.name for p in deps.glob('*.dist-info')),
                  'python': sys.version}

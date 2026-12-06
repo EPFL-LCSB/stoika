@@ -1,10 +1,12 @@
-"""Figure O of Additional file 1: the controlled FBA/TFA benchmark, frozen (primary) family.
+"""S1 Appendix, Fig O: the controlled FBA/TFA benchmark, frozen (primary) family.
 
 Four panels, each one image of the Word master: (a) completion status of every planned run,
 (b) union sizes, (c) cost decomposition, (d) support counts. Drawn by
-``scripts/census/benchmark/analysis/make_figures.py`` (see an unpublished measurement script)
+``scripts/census/benchmark/analysis/make_figures.py`` (see ``scripts/census/benchmark/README.md``)
 from the benchmark's recorded analysis tables under ``results/census/``:
-``fba_tfa_benchmark/analysis/{run_table,identity_comparisons,review_round1_checks}.json``.
+``fba_tfa_benchmark/analysis/{run_table,identity_comparisons,review_round1_checks}.json`` and, for
+panels b and d, ``fba_tfa_benchmark/final/october_exact_exclusions.json`` (erratum of 2026-12-04:
+FRD7 and SUCDi certified excluded at C = 36 and 37 by earlier direct exact queries).
 
     python scripts/census/figures/figO_fba_tfa_benchmark.py [--data-root DIR] [--out-dir DIR]
 

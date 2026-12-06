@@ -2,7 +2,8 @@
 
 Run from the repository root after analyse_campaign.py:
     python scripts/census/benchmark/analysis/make_figures.py [--data-root DIR] [--out-dir DIR]
-Writes report/figures/fig{a,b,c,d}_*.{png,pdf}.
+Writes report/figures/fig{a,b,c,d}_*.{png,pdf}. Panels b and d also read final/october_exact_exclusions.json
+(erratum of 2026-12-04, final/ERRATUM_20261204.md; written by october_exact_exclusions.py).
 """
 from __future__ import annotations
 
@@ -21,9 +22,15 @@ FIG = _paths.OUT / "report" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 RT = json.load(open(HERE / "run_table.json"))["runs"]
 ID = json.load(open(HERE / "identity_comparisons.json"))
-# The single stuck z3 query per C/D run (killed or returned unknown), one encoding in Fig. c
+# review round 1: the single stuck z3 query per C/D run (killed or returned unknown), one encoding in Fig. c
 STUCK = json.load(open(HERE / "review_round1_checks.json"))["stuck_query_per_run"]
+OEX = json.load(open(_paths.EXP / "final" / "october_exact_exclusions.json"))
 BY = {r["run_id"]: r for r in RT}
+# erratum 2026-12-04: FRD7 and SUCDi certified excluded (Q) in this family at C <= 37 by the earlier direct
+# exact queries (validation_targeted); evidence and corrected bounds in final/october_exact_exclusions.json
+EXCL = {int(C): sorted(v) for C, v in OEX["excluded_by_size_limit"].items()}
+OB = OEX["corrected_primary_bounds"]
+XC = "#3A3A3A"  # certified excluded (Q)
 
 # Okabe-Ito
 OI = {"orange": "#E69F00", "sky": "#56B4E9", "green": "#009E73", "yellow": "#F0E442", "blue": "#0072B2",
@@ -102,12 +109,17 @@ def fig_b():
             if kind == "complete":
                 ax.text(v + 0.8, k, f"{v}  complete", va="center", fontsize=6)
             else:
-                ax.barh(k, max(fba_u - v, 0), left=v, color="white", edgecolor=c, hatch="////", height=0.7, lw=0.6)
-                note = f"{v} confirmed + {fba_u - v} unresolved"
+                tfa_bar = kind == "inner" and lab.startswith(("B", "C", "D", "TFA"))
+                ex = len(EXCL[C]) if tfa_bar else 0
+                outer = fba_u - ex  # valid outer set: certified FBA union minus certified TFA exclusions
+                ax.barh(k, max(outer - v, 0), left=v, color="white", edgecolor=c, hatch="////", height=0.7, lw=0.6)
+                if ex:
+                    ax.barh(k, ex, left=outer, color=XC, height=0.7, lw=0)
+                note = f"{v} confirmed + {outer - v} unresolved" + (f" + {ex} excluded (Q)" if ex else "")
                 if lab.startswith("B"):
-                    note += " (outer set: B's own Q-complete FBA enumeration)"
+                    note += " (FBA union: B's own Q-complete enumeration)"
                 elif lab.startswith(("C", "D", "TFA")):
-                    note += " (outer set: A/E union, cross-arm)"
+                    note += " (FBA union: A/E, cross-arm)"
                 if kind == "filter not started":
                     note = "filter not started (budget used by FBA enumeration)"
                 elif C == 39 and lab.startswith("A"):
@@ -120,8 +132,15 @@ def fig_b():
         ax.set_title(f"C = {C}", loc="left", fontsize=8)
         ax.set_xlim(0, 118)
     axes[-1].set_xlabel("counted reactions (|J| = 75, dotted line)")
+    exl = ", ".join(EXCL[36])
+    axes[-1].legend(handles=[Patch(color=OI["grey"], label="confirmed under TFA (W; colour of the arm)"),
+                             Patch(facecolor="white", edgecolor=OI["grey"], hatch="////",
+                                   label="unresolved: inside the valid outer set, not confirmed (U)"),
+                             Patch(color=XC, label=f"certified excluded ({exl}; earlier direct queries, Q)")],
+                    loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=1, frameon=False, fontsize=6.5)
     fig.suptitle("b  Reaction unions: complete FBA unions and TFA inner sets\n"
-                 "    (hatched: not yet confirmed under TFA, inside a valid FBA outer set via verified nesting; no certified TFA exclusion)",
+                 "    (hatched: not yet confirmed under TFA, inside a valid outer set via verified nesting;\n"
+                 f"    dark: {exl} certified excluded at C = 36 and 37 by earlier direct exact queries, Q)",
                  x=0.01, ha="left", fontsize=8.5, fontweight="bold")
     fig.tight_layout()
     save(fig, "figb_union_sizes")
@@ -207,8 +226,12 @@ def fig_d():
                 ax.text(x + dx + 0.03, v, f"≥{v}", fontsize=5.5, va="center", color=c)
         b = ph.get("tfa_support_count_bounds")
         if b:
-            ax.vlines(x + 0.22, b["lower_W"], b["upper"], color=OI["grey"], lw=1.0, ls="--", zorder=2)
-            ax.scatter(x + 0.22, b["upper"], marker="_", s=60, color=OI["grey"])
+            up = OB[str(C)]["tfa_support_upper_corrected"]  # certified FBA count minus supports with FRD7 or SUCDi
+            ax.vlines(x + 0.22, b["lower_W"], up, color=OI["grey"], lw=1.0, ls="--", zorder=2)
+            ax.scatter(x + 0.22, up, marker="_", s=60, color=OI["grey"])
+            ob = OB[str(C)]
+            ax.text(x + 0.3, up, f"≤{up:,}\n({ob['tfa_support_upper_reported']:,} FBA − {ob['fba_supports_containing_excluded']}"
+                    f" with {' or '.join(ob['excluded'])})", fontsize=5.5, va="center", color=OI["grey"])
     ax.set_yscale("log")
     ax.set_xticks(list(xs.values()))
     ax.set_xticklabels([f"C = {C}" for C in xs])

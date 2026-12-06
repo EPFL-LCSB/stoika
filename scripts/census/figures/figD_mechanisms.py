@@ -1,4 +1,4 @@
-"""Figure D of Additional file 1: Diagnostics separate demonstrated defects from unsupported explanations.
+"""S1 Appendix, Fig D: Diagnostics separate demonstrated defects from unsupported explanations.
 
 Registry key ``fig5`` in ``_lib/figures.yaml``; drawing code ``_lib/mechanisms.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

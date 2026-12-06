@@ -190,11 +190,13 @@ comparator (`pytfa-comparator`) needs pip 24.0 for its install step.
 ### Gurobi
 
 STRATA solves with Gurobi through `gurobipy` (Gurobi 9.5 to 12; the paper used
-12.0.3). Gurobi is commercial software: you need your own installation and
-licence. The `gurobipy` package from PyPI comes with a size-limited licence
-that is enough for the quick start below and the tutorials on the E. coli core
-model; genome-scale models need a full licence. Gurobi offers free academic
-licences ([Gurobi academic program](https://www.gurobi.com/academia/academic-program-and-licenses/)).
+12.0.3). Gurobi is commercial software: every step that calls the solver,
+including the quick start below and the tutorials on the small E. coli core
+model, needs a Gurobi licence, either a free academic licence
+([Gurobi academic program](https://www.gurobi.com/academia/academic-program-and-licenses/))
+or a commercial one. The size-limited licence bundled with `gurobipy` 12.0.3,
+the version this release pins, expired on 23 November 2026 and is no longer
+enough for any of them.
 Without a Gurobi licence you can still read models and build the metabolic
 model and the stored FBA/TFA problems (`python examples/strata/fba_layers.py
 --build-only`), and redraw every figure and table of the paper from the
@@ -246,10 +248,13 @@ keep their own licences.
 
 ## CENSUS
 
-CENSUS (Joly and Hatzimanikatis, in preparation) counts the alternative
-supports of a flux-analysis question (the minimum size k* and the union of
-the reactions that can take part) and says for every reaction whether its
-status is exact, bounded or unresolved. It runs on the same engine as STRATA.
+CENSUS (Joly and Hatzimanikatis, in preparation) asks which reactions can
+take part in the smallest (and near-smallest) subnetworks that perform a
+metabolic task. Instead of enumerating the alternative subnetworks, it
+searches directly for feasible ones that use reactions not seen yet, and
+reports every reaction as confirmed, excluded or unresolved; an optional
+exact procedure checks each solution and the completeness claims. It runs on
+the same engine as STRATA.
 
 ```bash
 python -m pip install ".[gurobi]"
@@ -257,6 +262,14 @@ python examples/census/direct_union_e_coli_core.py
 ```
 
 * Guide, figure-to-script map and reproduction notes: [docs/census/README.md](docs/census/README.md)
+* Reproducing the paper (inputs, command, verification level and reproduction route for every figure, table and quantitative statement; historical code states): [docs/census/REPRODUCE.md](docs/census/REPRODUCE.md)
 * Tutorials: [tutorials/census/](tutorials/census/)
 * Examples: [examples/census/](examples/census/)
 * Data archive: [docs/census/DATA.md](docs/census/DATA.md); exact toolchain: [docs/census/TOOLCHAIN.md](docs/census/TOOLCHAIN.md)
+
+The figure and table scripts, the reanalysis of S1 Appendix Section 5.9 and
+the proof re-checks run without commercial software. The example, tutorials
+01 and 02 and every new enumeration or union run call Gurobi and need a Gurobi
+licence, a free academic or a commercial one: the size-limited licence bundled
+with `gurobipy` 12.0.3, the version this release pins, expired on 23 November
+2026 (docs/census/TOOLCHAIN.md).

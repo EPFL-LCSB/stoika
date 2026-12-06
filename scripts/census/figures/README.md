@@ -1,6 +1,6 @@
 # CENSUS paper figures and tables
 
-One script per figure of the article (Figs 1–7) and of Additional file 1 (Figs A–P), and one per
+One script per figure of the article (Figs 1–7) and of the S1 Appendix (Figs A–P), and one per
 regenerated table. They redraw from recorded results under `results/census/` and never solve
 anything. All drawing code is in `_lib/` (one module per topic, composed by `_lib/kit.py`; the
 layouts, panel letters and captions are in `_lib/figures.yaml`); `_common.py` is the runner.
@@ -57,10 +57,15 @@ The commands that produced those results are in `../method/README.md`, `../exact
 
 | table | script | recorded results |
 |---|---|---|
-| Table A (Additional file 1) | `tableA_maintenance_unions.py` | `maintenance_summary/summary.json` |
+| Table A (S1 Appendix) | `tableA_maintenance_unions.py` | `maintenance_summary/summary.json` |
 
-The other tables (Tables 1–2 of the article, Tables B–K and the task-context table of Additional file 1)
+The other tables (Tables 1–2 of the article, Tables B–K and the task-context table of the S1 Appendix)
 were written by hand in the manuscript from the recorded summaries named in their captions; no script
-regenerates them yet. Tables L–Q of Additional file 1 (the benchmark) were written from the products
+regenerates them yet. Table 3 of the article compares related methods from the literature and reads
+no record. Tables L–Q of the S1 Appendix (the benchmark) were written from the products
 of `../benchmark/analysis/` (Tables M, O and P) and from the benchmark reports (Tables L, N and Q);
-see `../benchmark/README.md`.
+see `../benchmark/README.md`. The † cells of Table N (FRD7 and SUCDi certified excluded at C = 36
+and 37 by earlier direct exact queries) rest on `final/october_exact_exclusions.json`, written by
+`../benchmark/analysis/october_exact_exclusions.py` from the records of `validation_targeted/`.
+The counts of S1 Appendix Section 5.9 come from `../analyze_numerical_reliability.py`
+(`../exact/README.md`).

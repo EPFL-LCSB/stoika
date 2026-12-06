@@ -1,4 +1,4 @@
-"""Figure L of Additional file 1: Task qualification reports what the computation establishes.
+"""S1 Appendix, Fig L: Task qualification reports what the computation establishes.
 
 Registry key ``fig13`` in ``_lib/figures.yaml``; drawing code ``_lib/participation_study.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

@@ -101,6 +101,18 @@ each measured state, a per-file SHA-256 list of both commits, and the scripts
 that verify them. Its own `README.md` and `docs/strata/REPRODUCE.md` explain
 what was withheld and how to check the rest.
 
+**CENSUS.** The CENSUS data archive unpacks into this folder too
+(`results/census/...`):
+
+```bash
+python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+```
+
+It is a separate Zenodo record ([Zenodo DOI pending]) with its own manifest,
+`scripts/census/data_archive_manifest.json`; `docs/census/DATA.md` lists its
+five archive files, says which of them the scripts read, what was changed for
+publication and what is withheld (`docs/census/WITHHELD.md`).
+
 ## CENSUS
 
 The CENSUS records unpack into the same folder (`results/census/...`):

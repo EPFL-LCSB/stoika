@@ -16,6 +16,57 @@ stays 0.2.0 and tag `v0.2.0` is unchanged.
   version-specific DOI 10.5281/zenodo.24800068 remains the citation of this release.
 - Removed the wording that said the concept DOI would follow publication.
 
+Gurobi licence (STRATA and CENSUS documentation): the size-limited licence
+bundled with `gurobipy` 12.0.3, the version this release pins (`gurobipy<13`),
+expired on 23 November 2026. The README, the STRATA and CENSUS guides, the
+examples and the tutorials now say that every step that calls Gurobi, the
+examples and tutorials on the E. coli core model included, needs a Gurobi
+licence (a free academic or a commercial one). No code or pin changes.
+
+`scripts/strata/fetch_data_archive.py` downloads files that a manifest marks
+as optional (`optional_files`) only with `--include NAME` or `--all`; STRATA's
+manifest has none, so its download is unchanged.
+
+CENSUS release candidate (no version or tag yet; STRATA code unchanged except
+`scripts/strata/fetch_data_archive.py`, which gains optional files and the
+`--include`/`--all` options; STRATA's manifest has no optional files):
+
+- The CENSUS scripts and configuration files find the exact toolchain by one
+  rule (`scripts/census/census_toolchain.py`): `$CENSUS_TOOLCHAIN/<folder>`,
+  by default `~/.local/share/census-toolchain`, the install prefix of
+  `docs/census/TOOLCHAIN.md`; `CENSUS_EXACT_DEPS`, `CENSUS_LPX_DEPS` and
+  `CENSUS_SCIP_DEPS` override one folder each. No path of the authors'
+  machine remains in a shipped script or configuration file.
+- `scripts/census/summarise_numerical_reliability.py` and
+  `analyze_numerical_reliability.py --questions` script the S1 Appendix
+  Section 5.9 populations (722 and 771) and the table of the 26 genome-scale
+  questions from the records.
+- `docs/census/CLAIM_TO_EVIDENCE.tsv` (every figure and claim with its archive
+  members and their SHA-256) and `docs/census/WITHHELD.md` (every file of the
+  records not deposited, with size, SHA-256 and reason) ship.
+- The CENSUS figure scripts accept a deposited copy that the archive's
+  `results/census/path_scrub_map.json` links to a pinned digest.
+
+- `scripts/census/analyze_numerical_reliability.py`: the solver-free
+  reanalysis behind S1 Appendix Section 5.9, with `--data-root` and
+  `--out-dir`; it reproduces the recorded table from the records.
+- Controlled FBA/TFA benchmark erratum: `october_exact_exclusions.py`
+  re-checks the two earlier FRD7 and SUCDi proofs (Ethos, no solver) and
+  writes the corrected primary-family bounds; Figs O b, O d and P b read
+  them; Fig P b has larger labels. Fig I panel a labels the archived
+  floating-point analysis as such, and its panel letters use the bold face
+  of the published image.
+- `docs/census/REPRODUCE.md` maps every figure, table and quantitative
+  statement of the paper and its S1 Appendix to its inputs, command or
+  documented assembly, verification level and reproduction route.
+- The CENSUS data archive manifest lists the five archives as packed (sizes,
+  SHA-256, member counts and folders; members of the three archives the
+  scripts read; the full member list by its SHA-256); the record DOI is
+  pending. `docs/census/DATA.md` explains partial download, the changes made
+  for publication and what is not deposited.
+- CENSUS documentation cites the PLOS Computational Biology S1 Appendix
+  numbering and lists which workflows need Gurobi.
+
 ## 0.2.0 - 2026-12-03
 
 First public release, with STRATA and CENSUS. Archived on Zenodo with the

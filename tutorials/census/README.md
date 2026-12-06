@@ -2,8 +2,10 @@
 
 Three short tutorials for users who know flux balance analysis but not
 CENSUS. They work on toy networks written out in the tutorial itself, so
-every problem is tiny and runs with the restricted licence that comes with
-`pip install gurobipy`; the third tutorial needs no solver at all.
+every problem is tiny; the third tutorial needs no solver at all. The first
+two call Gurobi and need a Gurobi licence (free for academic users, or
+commercial): the size-limited licence bundled with `gurobipy` 12.0.3 expired
+on 23 November 2026.
 
 CENSUS asks which reactions *can* take part in a task when the active part
 of the network is kept small. A **support** is the set of reactions that

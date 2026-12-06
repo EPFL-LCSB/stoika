@@ -39,10 +39,14 @@ def core_union(ax, ctx: PanelContext):
                             textcoords="offset points", fontsize=6, color=COLORS[arm])
             ctx.src.src(ctx.panel, arm, g["slack"], size, "certified_union_size", rel(REPORT),
                         absolute_ceiling=g["absolute_ceiling"], k_star=g["k_star"])
-    ax.text(.97, .16, "Excluded by TFA at m=3:\nFRD7, FUM, SUCDi", transform=ax.transAxes,
+    # Phase-1 relabel (2026-12-04): this panel plots the archived floating-point analysis
+    # (threshold 1e-5), not exact certificates. Exact queries at 1e-6 later certified FRD7 and
+    # SUCDi excluded; FUM is unresolved (S1 Appendix, Sections 6.3 and 10.11). Data unchanged.
+    ax.text(.97, .16, "Archived floating-point analysis\n(threshold $10^{-5}$): FRD7, FUM, SUCDi\n"
+            "reported excluded at $m$ = 3", transform=ax.transAxes,
             ha="right", va="bottom", fontsize=6)
     ax.set_xticks([0, 1, 3])
-    ax.set(xlabel="Extra-reaction allowance, $m$", ylabel="Certified reaction-union size",
+    ax.set(xlabel="Extra-reaction allowance, $m$", ylabel="Reaction-union size",
            xlim=(-.15, 3.5), ylim=(29, 79))
     ax.legend(frameon=False, fontsize=6, loc="upper left")
     style(ax, "Thermodynamics narrows the relaxed union")

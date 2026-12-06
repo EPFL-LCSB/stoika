@@ -1,4 +1,4 @@
-"""Figure G of Additional file 1: Feasibility and numerical soundness precede biological interpretation.
+"""S1 Appendix, Fig G: Feasibility and numerical soundness precede biological interpretation.
 
 Registry key ``fig8`` in ``_lib/figures.yaml``; drawing code ``_lib/numerical_diagnostics.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

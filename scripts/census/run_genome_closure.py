@@ -136,7 +136,8 @@ def freeze(plan):
     inputs += [mixed / 'protocol.json', mixed / 'verification.json']
     inputs += [REPO / 'scripts/census' / name for name in MODULES]
     inputs += sorted(p for p in (OUT / 'proof_tools').rglob('*') if p.is_file())
-    sys.path.insert(0, '/tmp/census-exact-deps')
+    from census_toolchain import exact_deps  # docs/census/TOOLCHAIN.md
+    sys.path.insert(0, str(exact_deps()))
     import z3, cvc5
     protocol = {'plan': plan, 'source_sha256': {str(p.relative_to(REPO)): sha(p) for p in sorted(set(inputs))},
                 'toolchain': {'z3': z3.get_version_string(), 'cvc5': cvc5.__version__,
@@ -814,7 +815,8 @@ def numerical_minimum_stage(plan, pool, ledger, threads=12):
 
 # ---------------------------------------------------------------- SCIP cross-check
 def scip_stage(plan, pool, ledger):
-    sys.path.insert(0, plan['scip']['deps'])
+    from census_toolchain import folder  # docs/census/TOOLCHAIN.md
+    sys.path.insert(0, str(folder(plan['scip']['deps'])))
     import pyscipopt
     from pyscipopt import SCIP_PARAMSETTING
     base_model = pyscipopt.Model

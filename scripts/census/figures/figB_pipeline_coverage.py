@@ -1,4 +1,4 @@
-"""Figure B of Additional file 1: Coverage depends on the pipeline and certification pass.
+"""S1 Appendix, Fig B: Coverage depends on the pipeline and certification pass.
 
 Registry key ``fig3`` in ``_lib/figures.yaml``; drawing code ``_lib/pipeline_coverage.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

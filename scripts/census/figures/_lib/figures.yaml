@@ -546,8 +546,10 @@ main:
     builder: union_thermo
     title: Thermodynamic union qualification and the genome-scale boundary
     caption_tex: \textbf{Direct queries transfer to frozen thermodynamic families.} \textbf{a}, Matched
-      core-model unions under aerobic glucose, with $k^\star=34$ in both arms. TFA excludes FRD7, FUM
-      and SUCDi at $m=3$. \textbf{b}, Core TFA query wall times and calls, excluding shared conditioning.
+      core-model unions under aerobic glucose, with $k^\star=34$ in both arms. The archived floating-point
+      analysis (threshold $10^{-5}$) reports FRD7, FUM and SUCDi as excluded at $m=3$; exact queries at
+      $10^{-6}$ later certified FRD7 and SUCDi, and FUM remains unresolved (S1 Appendix, Section 10.11).
+      \textbf{b}, Core TFA query wall times and calls, excluding shared conditioning.
       Green cells certify the union; grey cells remain open. All policies have 30\,s per target and 8\,s
       per query. \textbf{c}, Inner--outer union-size brackets at $m=1$ for 14 counted TCA reactions in
       the full iML1515 background. Both arms certify a four-reaction strict union under each medium. Batch

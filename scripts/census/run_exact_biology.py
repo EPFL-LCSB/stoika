@@ -214,7 +214,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stage', required=True, choices=['minimum', 'union', 'energy'])
     args = parser.parse_args()
-    sys.path.insert(0, '/tmp/census-exact-deps')
+    from census_toolchain import exact_deps  # docs/census/TOOLCHAIN.md
+    sys.path.insert(0, str(exact_deps()))
     plan = load(CONFIG)
     freeze(plan)
     ledger = CensusLedger.open(OUT / 'native_calls.jsonl', phase_id=plan['phase_id'],

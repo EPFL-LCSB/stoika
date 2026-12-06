@@ -8,8 +8,9 @@ that every witness satisfies steady state, and that the union is never empty.
 
     python examples/census/direct_union_e_coli_core.py [--size-limit C]
 
-Needs Gurobi; each MILP has about 400 variables and 600 constraints, inside the
-restricted licence.
+Needs Gurobi and a Gurobi licence (the size-limited licence bundled with
+``gurobipy`` 12.0.3 expired on 23 November 2026); each MILP has about 400
+variables and 600 constraints.
 """
 
 from __future__ import annotations

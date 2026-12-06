@@ -94,7 +94,9 @@ DESIGN_SOURCES = ['docs/census/curation_pilot_protocol.md',
 
 PROOF_TOOLS_SOURCE = 'results/census/boolean_validation_qualification/proof_tools'
 QUALIFICATION_PHASES = ['results/census/boolean_validation_qualification/verification.json']
-TOOLCHAIN_PATHS = ['/tmp/census-exact-deps', str(Path.home() / '.local/share/census-toolchain-20261008/census-exact-deps')]
+from census_toolchain import exact_deps  # docs/census/TOOLCHAIN.md
+
+TOOLCHAIN_PATHS = [str(exact_deps())]
 
 ORGANISMS = {
     'ecoli': {

@@ -1,4 +1,4 @@
-"""Figure M of Additional file 1: Numerical negatives and direct-union precedents require separate checks.
+"""S1 Appendix, Fig M: Numerical negatives and direct-union precedents require separate checks.
 
 Registry key ``fig14`` in ``_lib/figures.yaml``; drawing code ``_lib/followup_checks.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

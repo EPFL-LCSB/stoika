@@ -30,8 +30,9 @@
 # This tutorial does both for flux balance analysis (FBA) on the E. coli core
 # model (95 reactions, 72 metabolites).
 #
-# You need `stoika` with the Gurobi extra. The restricted licence that
-# comes with `pip install gurobipy` is enough: every problem in these
+# You need `stoika` with the Gurobi extra and a Gurobi licence (free for
+# academic users, or commercial); the size-limited licence bundled with
+# `gurobipy` 12.0.3 expired on 23 November 2026. Every problem in these
 # tutorials stays below 2000 variables and 2000 constraints.
 
 # %%

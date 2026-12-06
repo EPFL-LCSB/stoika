@@ -1,4 +1,4 @@
-"""Figure J of Additional file 1: Participation certificates depend on the declared numerical and biochemical family.
+"""S1 Appendix, Fig J: Participation certificates depend on the declared numerical and biochemical family.
 
 Registry key ``fig11`` in ``_lib/figures.yaml``; drawing code ``_lib/participation_study.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

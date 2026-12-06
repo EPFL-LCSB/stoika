@@ -22,7 +22,7 @@ from matplotlib.ticker import FuncFormatter, NullFormatter
 
 from _lib.kit import (CENSUS_COLORS, CENSUS_STATES, INK, OUTLINE, PT,
                          QUALIFICATION_GREY, UNRESOLVED_FILL, draw_bound,
-                         evidence, load_json, rel, state_cell, style_axes)
+                         evidence, load_json, matches_pin, rel, state_cell, style_axes)
 
 CAMPAIGN = evidence('validation_campaign', 'summary.json')
 REPORT = evidence('validation_summary', 'summary.json')
@@ -75,7 +75,7 @@ def _closed_parent_c16(report):
 
     plan = load_json(GLCD_PROTOCOL)['plan']
     raw = PARENT_FAMILY.read_bytes()
-    assert hashlib.sha256(raw).hexdigest() == plan['frozen_family_sha256']
+    assert matches_pin(PARENT_FAMILY, plan['frozen_family_sha256'])  # or its published copy
     from _lib.kit import recorded_rel
     assert plan['frozen_family'] == recorded_rel(PARENT_FAMILY)
     parent = json.loads(gzip.decompress(raw))

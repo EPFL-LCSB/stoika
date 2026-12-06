@@ -29,8 +29,8 @@
 # Enumerating F(C) answers the question but can be astronomically large. CENSUS
 # instead asks one *direct* question per reaction j: "is there a support of
 # size at most C that uses j?". This tutorial builds the smallest CENSUS
-# fixture and shows both routes. It needs Gurobi; the model has 9 binary and
-# 9 continuous variables, far inside the restricted licence.
+# fixture and shows both routes. It needs Gurobi and a Gurobi licence (see
+# README); the model has 9 binary and 9 continuous variables.
 
 # %%
 import gurobipy as gp

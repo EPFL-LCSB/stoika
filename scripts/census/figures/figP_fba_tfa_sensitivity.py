@@ -1,10 +1,12 @@
-"""Figure P of Additional file 1: the controlled FBA/TFA benchmark, declared sensitivity family (debris0).
+"""S1 Appendix, Fig P: the controlled FBA/TFA benchmark, declared sensitivity family (debris0).
 
 Four panels, each one image of the Word master: (a) run status with witness and reaction counts,
 (b) confirmed reactions, (c) time and cost, (d) water and oxygen transport in the witnesses. Drawn by
-``scripts/census/benchmark/analysis/make_figures_debris0.py`` (see an unpublished measurement script)
+``scripts/census/benchmark/analysis/make_figures_debris0.py`` (see ``scripts/census/benchmark/README.md``)
 from the benchmark's recorded analysis tables under ``results/census/``:
-``fba_tfa_benchmark/sensitivity_debris0/analysis/*_debris0.json`` and the primary ``analysis/`` tables.
+``fba_tfa_benchmark/sensitivity_debris0/analysis/*_debris0.json``, the primary ``analysis/`` tables and,
+for the certified exclusions in panel b, ``fba_tfa_benchmark/final/{october_exact_exclusions,final_checks}.json``
+(erratum of 2026-12-04).
 
     python scripts/census/figures/figP_fba_tfa_sensitivity.py [--data-root DIR] [--out-dir DIR]
 

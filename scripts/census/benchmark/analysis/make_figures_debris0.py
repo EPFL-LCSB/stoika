@@ -3,7 +3,8 @@
 Same palette and conventions as the primary ``../../analysis/make_figures.py`` (Okabe-Ito; censored runs
 marked). Run from the repository root after analyse_debris0.py:
   python scripts/census/benchmark/analysis/make_figures_debris0.py [--data-root DIR] [--out-dir DIR]
-Writes ../report/figures/fig{a,b,c,d}_debris0_*.{png,pdf}.
+Writes ../report/figures/fig{a,b,c,d}_debris0_*.{png,pdf}. Panel b also reads final/october_exact_exclusions.json
+and final/final_checks.json (erratum of 2026-12-04, final/ERRATUM_20261204.md).
 """
 from __future__ import annotations
 
@@ -30,7 +31,16 @@ WM = json.load(open(HERE / "witness_markers_debris0.json"))
 QT = json.load(open(HERE / "query_times_debris0.json"))["runs"]
 SQ = json.load(open(HERE / "stuck_queries_debris0.json"))
 PID = json.load(open(PA / "identity_comparisons.json"))
+OEX = json.load(open(_paths.EXP / "final" / "october_exact_exclusions.json"))
+FCK = json.load(open(_paths.EXP / "final" / "final_checks.json"))
 FBA_UNION = {C: set(PID["fba"]["fba_union_by_C"][str(C)]) for C in (36, 37, 39)}
+# erratum 2026-12-04: certified reaction-level exclusions (Q) per (family, C). Primary: FRD7 and SUCDi at C <= 37,
+# earlier direct exact queries (final/october_exact_exclusions.json). debris0: FRD7 and SUCDi at C = 36 only, the
+# fixed-support diagnostic with Q-complete FBA coverage (final/final_checks.json). Different families, different certificates.
+EXCL = {("primary", int(C)): set(v) for C, v in OEX["excluded_by_size_limit"].items()}
+EXCL.update({("debris0", C): set() for C in (36, 37, 39)})
+EXCL[("debris0", 36)] = {r for r, d in FCK["reaction_exclusion_debris0_C36"].items() if d["reaction_level_exclusion_debris0_C36"]}
+XC = "#3A3A3A"  # certified excluded (Q)
 
 OI = {"orange": "#E69F00", "sky": "#56B4E9", "green": "#009E73", "yellow": "#F0E442", "blue": "#0072B2",
       "verm": "#D55E00", "purple": "#CC79A7", "grey": "#999999", "black": "#000000"}
@@ -104,7 +114,9 @@ def fig_b():
         cols.append(("pooled", C, "primary", pp, ""))
         cols.append(("pooled", C, "debris0", vp, ""))
     rows = H3_ALL + sorted(FBA_UNION[39] - set(H3_ALL))
-    fig, ax = plt.subplots(figsize=(7.4, 10.2))
+    # phase 1 (2026-12-04): taller rows and larger text so the reaction labels are legible at print size;
+    # same cells, rows, columns, colours and legend as before.
+    fig, ax = plt.subplots(figsize=(7.4, 11.6))
     x, xs, prevC = 0, [], None
     for lab, C, fam, ids, note in cols:
         if prevC is not None and C != prevC:
@@ -113,19 +125,22 @@ def fig_b():
         for i, rx in enumerate(rows):
             if rx not in FBA_UNION[C]:
                 ax.add_patch(plt.Rectangle((x, i), 0.92, 0.86, fc="#E4E4E4", ec="#9A9A9A", hatch="////", lw=0))
+            elif rx in EXCL[(fam, C)]:
+                assert rx not in ids, (lab, C, fam, rx)
+                ax.add_patch(plt.Rectangle((x, i), 0.92, 0.86, fc=XC, ec="none"))
             elif rx in ids:
                 ax.add_patch(plt.Rectangle((x, i), 0.92, 0.86, fc=FAMC[fam], ec="none",
                                            alpha=1.0 if lab != "pooled" else 0.75))
             else:
                 ax.add_patch(plt.Rectangle((x, i), 0.92, 0.86, fc="white", ec="#CCCCCC", lw=0.3))
         n_in = len(ids & FBA_UNION[C])
-        ax.text(x + 0.46, len(rows) + 0.9, f"{n_in}", ha="center", va="top", fontsize=5.5, rotation=90)
+        ax.text(x + 0.46, len(rows) + 0.9, f"{n_in}", ha="center", va="top", fontsize=6.5, rotation=90)
         prevC = C
         x += 1
     ax.set_xlim(-0.2, x)
     ax.set_ylim(len(rows) + 3.2, -6.5)
     ax.set_yticks([i + 0.43 for i in range(len(rows))])
-    ax.set_yticklabels(rows, fontsize=5.6)
+    ax.set_yticklabels(rows, fontsize=8)
     for t, rx in zip(ax.get_yticklabels(), rows):
         if rx in H3_ALL:
             t.set_color(OI["verm"] if rx in OXY else OI["black"])
@@ -133,20 +148,22 @@ def fig_b():
     ax.axhline(len(H3_ALL) - 0.07, color=OI["black"], lw=0.6)
     ax.set_xticks([xx + 0.46 for xx in xs])
     ax.set_xticklabels([f"{c[0]} {'P' if c[2] == 'primary' else 'V'}" + {"no W": " *", "unpaired": " '"}.get(c[4], "") for c in cols],
-                       rotation=90, fontsize=5.6)
+                       rotation=90, fontsize=7)
     for C in (36, 37, 39):
         idx = [k for k, c in enumerate(cols) if c[1] == C]
         mid = (xs[idx[0]] + xs[idx[-1]] + 0.92) / 2
         ax.text(mid, -2.0, f"C = {C}\n(FBA union {len(FBA_UNION[C])})", ha="center", fontsize=7,
                 fontweight="bold")
-    ax.text(-0.2, len(rows) + 2.6, "confirmed (W) inside the FBA union, per column", fontsize=5.5, va="top")
+    ax.text(-0.2, len(rows) + 2.6, "confirmed (W) inside the FBA union, per column", fontsize=6.5, va="top")
     ax.tick_params(length=0)
     for sp in ax.spines.values():
         sp.set_visible(False)
     ax.legend(handles=[Patch(color=FAMC["primary"], label="confirmed (W), primary TFA (δ = 0)"),
                        Patch(color=FAMC["debris0"], label="confirmed (W), debris0"),
                        Patch(fc="white", ec="#CCCCCC", label="in the certified FBA union, not confirmed (U, not excluded)"),
-                       Patch(fc="#DDDDDD", hatch="////", label="outside the certified FBA union at this C (Q, FBA)")],
+                       Patch(fc="#DDDDDD", hatch="////", label="outside the certified FBA union at this C (Q, FBA)"),
+                       Patch(color=XC, label="certified excluded (Q) at this C: P by earlier direct queries (C = 36, 37);\n"
+                                             "V by the fixed-support diagnostic (C = 36)")],
               loc="upper center", bbox_to_anchor=(0.45, -0.085), ncol=2, frameon=False, fontsize=6.5,
               title="* run with no W witness (censored); ' unpaired debris0 run (C36_s1_B)", title_fontsize=6.5)
     ax.set_title("b  Reactions confirmed under TFA (δ = 0) per run (all runs censored: inner sets only)\n"

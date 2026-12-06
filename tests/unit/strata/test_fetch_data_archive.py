@@ -136,3 +136,34 @@ def test_strata_names_its_record_and_census_stays_pending():
     assert len(strata["files"]) + len(strata["record"]["other_files"]) == 10
     census = json.loads((root / "scripts/census/data_archive_manifest.json").read_text())
     assert "pending" in census["record"] and not census.get("files")
+
+
+def test_optional_files_are_downloaded_only_when_asked(tmp_path, monkeypatch):
+    mod = _load()
+    tar_path, man = _archive(tmp_path)
+    _with_record(man)
+    manifest = json.loads(man.read_text())
+    manifest["files"]["proofs.tar.gz"] = "0" * 64
+    manifest["optional_files"] = {"proofs.tar.gz": "proof files"}
+    man.write_text(json.dumps(manifest))
+    payload = tar_path.read_bytes()
+    listing = {"files": [{"key": k} for k in ("records.tar.gz", "proofs.tar.gz", "REPRODUCE.md")]}
+    asked = []
+
+    def fake(url, timeout=None):
+        asked.append(url)
+        if url == "https://zenodo.org/api/records/7":
+            return io.BytesIO(json.dumps(listing).encode())
+        assert url == "https://zenodo.org/records/7/files/records.tar.gz?download=1", url
+        return io.BytesIO(payload)
+
+    monkeypatch.setattr(mod.urllib.request, "urlopen", fake)
+    dest = tmp_path / "out"
+    assert mod.main(["--manifest", str(man), "--dest", str(dest), "--extract"]) == 0
+    assert len(asked) == 2 and not (dest / "proofs.tar.gz").exists()
+    try:
+        mod.main(["--manifest", str(man), "--dest", str(dest), "--include", "other.tar.gz"])
+    except SystemExit as exc:
+        assert "not an optional file" in str(exc)
+    else:
+        raise AssertionError("an unknown --include name must be refused")

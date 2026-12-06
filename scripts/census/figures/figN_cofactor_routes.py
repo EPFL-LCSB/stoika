@@ -1,4 +1,4 @@
-"""Figure N of Additional file 1: Cofactor-sensitive witnesses do not establish a minimum or closed union.
+"""S1 Appendix, Fig N: Cofactor-sensitive witnesses do not establish a minimum or closed union.
 
 Registry key ``fig15`` in ``_lib/figures.yaml``; drawing code ``_lib/followup_checks.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

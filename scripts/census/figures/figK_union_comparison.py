@@ -1,4 +1,4 @@
-"""Figure K of Additional file 1: The benchmark compares the same participation target.
+"""S1 Appendix, Fig K: The benchmark compares the same participation target.
 
 Registry key ``fig12`` in ``_lib/figures.yaml``; drawing code ``_lib/participation_study.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

@@ -35,6 +35,11 @@ size and SHA-256 that the manifest's ``members`` list gives for it.
 (exit status 1) when a listed member is missing or differs. Archives that are
 already present with the right checksum are unpacked again by ``--extract``;
 when every listed file is present, Zenodo is not contacted.
+
+A manifest may mark large files as optional (``optional_files``, file name ->
+what it holds): they are downloaded only when asked for, by name with
+``--include NAME`` or all of them with ``--all`` (for CENSUS, the proof
+archive census_proof_artifacts.tar.gz, 6.8 GB).
 """
 from __future__ import annotations
 
@@ -143,6 +148,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--extract", action="store_true", help="unpack downloaded archives")
     ap.add_argument("--verify-only", action="store_true",
                     help="only check the unpacked members in --dest against the manifest")
+    ap.add_argument("--include", action="append", default=[], metavar="NAME",
+                    help="also download this optional file of the manifest (repeatable)")
+    ap.add_argument("--all", action="store_true",
+                    help="also download every optional file of the manifest")
     args = ap.parse_args(argv)
     if args.manifest is None:
         args.manifest = MANIFESTS[args.chapter]
@@ -150,10 +159,20 @@ def main(argv: list[str] | None = None) -> int:
     manifest = json.loads(args.manifest.read_text())
     if args.verify_only:
         return verify_members(manifest, args.dest)
-    expected = manifest.get("files", {})
-    if not expected:
+    listed = manifest.get("files", {})
+    if not listed:
         raise SystemExit(f"{args.manifest} lists no files yet (the archive is not published); "
                          "nothing can be verified, so nothing is downloaded")
+    optional = manifest.get("optional_files", {})
+    unknown = sorted(set(args.include) - set(optional))
+    if unknown:
+        raise SystemExit(f"--include {', '.join(unknown)}: not an optional file of {args.manifest.name} "
+                         f"(optional: {', '.join(sorted(optional)) or 'none'})")
+    expected = {name: digest for name, digest in listed.items()
+                if name not in optional or args.all or name in args.include}
+    for name in sorted(set(listed) - set(expected)):
+        print(f"{name}: optional ({optional[name]}); not downloaded "
+              f"(--include {name} or --all downloads it)")
     args.dest.mkdir(parents=True, exist_ok=True)
     local = {name: args.dest / name for name in expected}
     if all(path.is_file() and sha256(path) == expected[name] for name, path in local.items()):
@@ -169,13 +188,15 @@ def main(argv: list[str] | None = None) -> int:
     with open_url(f"https://zenodo.org/api/records/{rid}", f"record {rid}") as response:
         names = record_files(json.load(response))
     for name in names:
-        if name not in expected and name not in other:
+        if name not in listed and name not in other:
             raise SystemExit(f"{name}: not listed in {args.manifest.name}; refused")
     lacking = sorted(set(expected) - set(names))
     if lacking:
         raise SystemExit(f"record {rid} lacks {', '.join(lacking)}; nothing is downloaded")
     for name in sorted(set(names) & set(other)):
         print(f"{name}: not a data file; not downloaded")
+    for name in sorted((set(names) & set(listed)) - set(expected)):
+        print(f"{name}: optional; not downloaded")
     for name in sorted(expected):
         target = args.dest / name
         if target.exists():

@@ -1,4 +1,4 @@
-"""Figure C of Additional file 1: The requested object determines which computation is paid for.
+"""S1 Appendix, Fig C: The requested object determines which computation is paid for.
 
 Registry key ``fig4`` in ``_lib/figures.yaml``; drawing code ``_lib/cost_object.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

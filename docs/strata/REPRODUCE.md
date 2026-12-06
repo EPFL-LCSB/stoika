@@ -190,7 +190,7 @@ SHA-256 of every file in a folder is in the archive manifest.
 | Tables S10, S15 | `python scripts/strata/figures/tableS10_S15_construction.py --data-root data/archive` | `results/strata/benchmark/construction/bench_*_construction.json` (6 files), `results/strata/figure_manifests/construction/` | **E** | `tableS10_S15_construction_values.json` |
 | Tables S1, S3, S6 | not scripted in this release | S1: solver-model dimensions from the benchmark records; S3: solver settings collated from the campaigns' settings; S6: Gurobi parameter access routes (`results/strata/benchmark/publication_panel/solver_config_reachability.json`, `3d4bb3ca6e0f549dc9f0a77043d9e0b3d4c83489d30cb99e4faef6559028ef48`) | not recorded | - |
 | Tables S13, S14, S16 | descriptive | S14: `models/*/PROVENANCE.json` (shipped) | - | - |
-| Listing S1 | `python examples/strata/medium_bounds.py` | `models/e_coli/e_coli_core/model.json` (shipped) | this release (needs Gurobi; the size-limited licence suffices) | growth 0.369765 h^-1, acetate secretion 2 |
+| Listing S1 | `python examples/strata/medium_bounds.py` | `models/e_coli/e_coli_core/model.json` (shipped) | this release (needs Gurobi and a Gurobi licence) | growth 0.369765 h^-1, acetate secretion 2 |
 
 ## 5. Quantitative statements
 

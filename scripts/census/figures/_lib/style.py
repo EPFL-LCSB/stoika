@@ -37,11 +37,15 @@ def _choice(regular: str, bold: str, italic: str, bold_italic: str) -> dict[str,
 
 _BOLD_2 = _choice(L1, L2, L2, L1)
 _ALL_1 = _choice(L1, L1, L1, L1)
+#: S1 Fig I (fig10) was redrawn on 4 December 2026 for its relabelled panel a;
+#: that session's cache drew the bold face (the panel letters) from liberation2.
+_BOLD_ONLY_2 = _choice(L1, L2, L1, L1)
 
 #: Release per face used for the published images, by registry key.
 PUBLISHED = {
     **{f"fig{i}": _BOLD_2 for i in (1, 2, 3, 4, 5, 8, 14, 15, 16, 17, 18, 19, 20, 21)},
-    **{f"fig{i}": _ALL_1 for i in (6, 7, 9, 10, 11, 12, 13)},
+    **{f"fig{i}": _ALL_1 for i in (6, 7, 9, 11, 12, 13)},
+    "fig10": _BOLD_ONLY_2,
 }
 
 

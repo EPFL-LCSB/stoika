@@ -218,7 +218,8 @@ def union(b, prep, plan, slack, ledger, solve_scip_linear):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage", required=True, choices=["minimum", "union"])
-    parser.add_argument("--scip-path", type=Path, default=Path("/tmp/census-scip-deps"))
+    from census_toolchain import scip_deps  # docs/census/TOOLCHAIN.md
+    parser.add_argument("--scip-path", type=Path, default=scip_deps())
     args = parser.parse_args()
     sys.path.insert(0, str(args.scip_path))
     from census_scip_linear import solve_scip_linear

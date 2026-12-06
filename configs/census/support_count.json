@@ -115,8 +115,7 @@
     "z3_seed": 0,
     "query": "census_boolean_cardinality.prepare(data, counted, epsilon, fixed_support=S) plus one ['boolvar', j] assertion per j in S; Z3 QF_LRA in a spawn worker; the rational point is checked by census_maintenance_application.checked_point(bundle, point, epsilon, ceiling=|S|, fixed_support=S) on data, untightened_data and original_data and its support must equal S.",
     "deps": [
-      "/tmp/census-exact-deps",
-      "<PREFIX>/census-exact-deps"
+      "exact-deps"
     ]
   },
   "spectrum": {

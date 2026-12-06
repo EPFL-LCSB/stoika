@@ -11,7 +11,8 @@ Install the package with its Gurobi extra, then run, for example:
 python examples/strata/medium_bounds.py
 ```
 
-The restricted licence that comes with `pip install gurobipy` is enough.
+It needs a Gurobi licence (free for academic users, or commercial): the
+size-limited licence bundled with `gurobipy` 12.0.3 expired on 23 November 2026.
 
 | Example | What it shows | Paper |
 |---|---|---|

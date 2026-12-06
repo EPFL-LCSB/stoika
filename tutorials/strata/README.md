@@ -2,8 +2,9 @@
 
 Five short tutorials for users who know genome-scale models and COBRApy but
 not STRATA. They all use the small E. coli core model, so every problem stays
-below 2000 variables and 2000 constraints and runs with the restricted
-licence that comes with `pip install gurobipy`.
+below 2000 variables and 2000 constraints. They call Gurobi and need a
+Gurobi licence (free for academic users, or commercial): the size-limited
+licence bundled with `gurobipy` 12.0.3 expired on 23 November 2026.
 
 STRATA keeps three objects apart: the **metabolic model** (reactions,
 metabolites, bounds, objective), the **stored optimization problem**

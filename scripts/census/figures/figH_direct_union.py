@@ -1,4 +1,4 @@
-"""Figure H of Additional file 1: Direct union queries separate reaction coverage from network enumeration.
+"""S1 Appendix, Fig H: Direct union queries separate reaction coverage from network enumeration.
 
 Registry key ``fig9`` in ``_lib/figures.yaml``; drawing code ``_lib/direct_union.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

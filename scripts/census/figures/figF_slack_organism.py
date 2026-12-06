@@ -1,4 +1,4 @@
-"""Figure F of Additional file 1: Near-minimal slack and organism identity test different limits.
+"""S1 Appendix, Fig F: Near-minimal slack and organism identity test different limits.
 
 Registry key ``fig7`` in ``_lib/figures.yaml``; drawing code ``_lib/slack_organism.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

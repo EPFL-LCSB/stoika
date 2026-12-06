@@ -4,8 +4,10 @@ Every module of the benchmark imports this first. It puts three folders on
 ``sys.path``: this folder (the benchmark modules), ``scripts/census`` (the
 CENSUS machinery that is reused) and ``scripts/census/fba_tfa_benchmark``
 (the preparation-stage independent validator). The exact solvers z3 4.15.8
-and cvc5 1.4.1 live in ``/tmp/census-exact-deps``, as for the archived
-CENSUS workers.
+and cvc5 1.4.1 are found as for every CENSUS script
+(``scripts/census/census_toolchain.py``, ``docs/census/TOOLCHAIN.md``):
+``$CENSUS_EXACT_DEPS``, else ``$CENSUS_TOOLCHAIN/exact-deps``, else
+``~/.local/share/census-toolchain/exact-deps``.
 """
 from __future__ import annotations
 
@@ -22,7 +24,9 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[3]
 CENSUS = REPO / "scripts" / "census"
 PREP = CENSUS / "fba_tfa_benchmark"
-EXACT_DEPS = Path("/tmp/census-exact-deps")
+# the rule of scripts/census/census_toolchain.py, restated so that sys.path keeps its order
+EXACT_DEPS = Path(os.environ.get("CENSUS_EXACT_DEPS") or Path(
+    os.environ.get("CENSUS_TOOLCHAIN") or "~/.local/share/census-toolchain") / "exact-deps").expanduser()
 EXPERIMENT = REPO / "results" / "census" / "fba_tfa_benchmark"
 FROZEN = REPO / "results" / "census" / "validation_campaign" / "frozen"
 PROOF_TOOLS_SOURCE = REPO / "results" / "census" / "soundness_followup" / "C_brave_vs_expansion" / "proof_tools"

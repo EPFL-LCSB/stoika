@@ -6,7 +6,8 @@ FBA problem is formulated. No additional constraint is needed. Expected
 result: growth 0.369765 /h with acetate secretion 2 mmol/gDW/h.
 
 Run with ``python examples/strata/medium_bounds.py`` after installing the
-package with its Gurobi extra; the restricted pip licence is sufficient.
+package with its Gurobi extra and a Gurobi licence (the size-limited licence
+bundled with ``gurobipy`` 12.0.3 expired on 23 November 2026).
 """
 from pathlib import Path
 import json

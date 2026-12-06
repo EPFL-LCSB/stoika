@@ -1,4 +1,4 @@
-"""Table A of Additional file 1: maintenance unions in the predeclared P. putida family.
+"""S1 Appendix, Table A: maintenance unions in the predeclared P. putida family.
 
 Builder ``_lib/tables.py:maintenance_unions``; recorded input
 ``results/census/maintenance_summary/summary.json`` <- run_maintenance_application.py,

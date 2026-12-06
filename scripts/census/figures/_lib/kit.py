@@ -454,6 +454,40 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+#: The data archive's scrub map (a member of census_records.tar.gz): the text
+#: members changed for publication (author paths replaced, Gurobi licence lines
+#: removed), each with the SHA-256 of the deposited bytes and the one the records pin.
+SCRUB_MAP = RESULTS / "path_scrub_map.json"
+_SCRUBBED: dict[str, dict] | None = None
+
+
+def published_copy_of(path: Path) -> str | None:
+    """The SHA-256 the records pin for ``path`` when ``path`` is the deposited copy
+    that the archive's path_scrub_map.json links to it; otherwise None."""
+    global _SCRUBBED
+    if _SCRUBBED is None:
+        try:
+            _SCRUBBED = {m["path"]: m for m in json.loads(SCRUB_MAP.read_bytes()).get("members", [])}
+        except FileNotFoundError:
+            _SCRUBBED = {}
+    entry = _SCRUBBED.get(rel(path))
+    if entry and sha256(path) == entry["deposited_sha256"]:
+        return entry["original_sha256"]
+    return None
+
+
+def matches_pin(path: Path, pinned: str) -> bool:
+    """True when ``path`` has the pinned SHA-256, or is the deposited copy of the
+    pinned file (path_scrub_map.json); prints one line in the second case."""
+    if sha256(path) == pinned:
+        return True
+    if published_copy_of(path) == pinned:
+        print(f"{rel(path)}: published copy of the pinned file sha256={pinned} "
+              "(results/census/path_scrub_map.json)", flush=True)
+        return True
+    return False
+
+
 def rel(path: Path) -> str:
     """Data-root-relative, for anything that goes into a record.
 

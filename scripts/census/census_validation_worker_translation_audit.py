@@ -10,7 +10,9 @@ import re
 import sys
 import time
 
-for dependency in ['/tmp/census-exact-deps', '/tmp/census-lpx-deps']:
+from census_toolchain import exact_deps, lpx_deps  # docs/census/TOOLCHAIN.md
+
+for dependency in [str(exact_deps()), str(lpx_deps())]:
     sys.path.insert(0, dependency)
 
 from census_mixed_exact import audit_point

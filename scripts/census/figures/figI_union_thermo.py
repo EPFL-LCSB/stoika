@@ -1,4 +1,4 @@
-"""Figure I of Additional file 1: Direct queries transfer to frozen thermodynamic families.
+"""S1 Appendix, Fig I: Direct queries transfer to frozen thermodynamic families.
 
 Registry key ``fig10`` in ``_lib/figures.yaml``; drawing code ``_lib/union_thermo.py``
 (composed by ``_lib/kit.py``). Recorded inputs under ``results/census/``:

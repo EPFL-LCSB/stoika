@@ -96,7 +96,8 @@ def freeze(plan):
     inputs += [REPO / path for path in plan['archived_qualified_refutations'].values()]
     inputs += [REPO / 'scripts/census' / name for name in MODULES]
     inputs += sorted(p for p in (OUT / 'proof_tools').rglob('*') if p.is_file())
-    sys.path.insert(0, '/tmp/census-exact-deps')
+    from census_toolchain import exact_deps  # docs/census/TOOLCHAIN.md
+    sys.path.insert(0, str(exact_deps()))
     import z3, cvc5
     protocol = {'plan': plan, 'source_sha256': {str(p.relative_to(REPO)): sha(p) for p in sorted(set(inputs))},
                 'toolchain': {'z3': z3.get_version_string(), 'cvc5': cvc5.__version__,
