@@ -273,3 +273,33 @@ the proof re-checks run without commercial software. The example, tutorials
 licence, a free academic or a commercial one: the size-limited licence bundled
 with `gurobipy` 12.0.3, the version this release pins, expired on 23 November
 2026 (docs/census/TOOLCHAIN.md).
+
+### How to cite and reproducibility materials
+
+Release `v0.3.0` (2026-12-06) is archived on Zenodo as
+*CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)*,
+version-specific DOI [10.5281/zenodo.24893663](https://doi.org/10.5281/zenodo.24893663). To cite
+the CENSUS software and its reproducibility materials, cite that DOI; to cite
+the method, cite the CENSUS paper ([CITATION.cff](CITATION.cff) gives both).
+STRATA's release `v0.2.0` keeps its own record and DOI (see the STRATA section).
+
+The record (https://zenodo.org/records/24893663) holds the source archive of tag
+`v0.3.0`, the records behind the paper's figures, tables and
+quantitative statements (five archives with their licence notices, the full
+member list and the scrub map), `REPRODUCE.md` and `SHA256SUMS`.
+
+```bash
+python scripts/strata/fetch_data_archive.py --chapter census --extract
+python scripts/strata/fetch_data_archive.py --chapter census --extract --include census_proof_artifacts.tar.gz
+```
+
+The first command downloads the data and support files into `data/archive/`,
+checks them against `scripts/census/data_archive_manifest.json` and unpacks
+them; the proof archive `census_proof_artifacts.tar.gz` (6.8 GB, saved queries,
+proofs and certificates that no figure or table script reads) is downloaded
+only with the second command (or `--all`).
+[docs/census/REPRODUCE.md](docs/census/REPRODUCE.md) gives the inputs,
+command, verification level and reproduction route of every figure, table and
+quantitative statement. The software is under the Apache License 2.0; the
+authors' records and documentation in the record are under CC BY 4.0, and
+third-party files keep their own licences.

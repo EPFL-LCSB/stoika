@@ -1,19 +1,23 @@
 # CENSUS data archive
 
 The CENSUS figure and table scripts read recorded results, which are not
-tracked in this repository. They are in the CENSUS data archive on Zenodo
-([Zenodo DOI pending]). Until the record is
-published, `files` in `scripts/census/data_archive_manifest.json` stays empty
-and the download below refuses to start; the archive files, their SHA-256 and
-their members are already listed. Once the record is published,
+tracked in this repository. They are in the CENSUS data archive, the Zenodo
+record of release `v0.3.0`:
+*CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)*,
+DOI [10.5281/zenodo.24893663](https://doi.org/10.5281/zenodo.24893663) (https://zenodo.org/records/24893663). The record holds
+15 files: the 5 archives below and, under "Other files of the
+record", 7 further data and support files and the 3 files that are not data
+(the source archive of the tag, `REPRODUCE.md` and `SHA256SUMS`).
 
 ```bash
-python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+python scripts/strata/fetch_data_archive.py --chapter census --extract
 ```
 
-downloads the archive files into `data/archive/`, checks each against its
-SHA-256, unpacks it there and checks every member listed in the manifest
-against its size and SHA-256. `census_proof_artifacts.tar.gz` (6.8 GB of saved SMT-LIB queries, CPC proofs, Ethos outputs and VIPR certificates of the supporting records; no figure or table script reads it) is downloaded only when asked for, with `--include census_proof_artifacts.tar.gz` or `--all`.
+downloads the data and support files into `data/archive/` from
+`https://zenodo.org/records/24893663/files/<name>?download=1`, checks each against the size and SHA-256 in
+`scripts/census/data_archive_manifest.json`, unpacks the archives there and
+checks every member listed in the manifest against its size and SHA-256. `census_proof_artifacts.tar.gz` (6.8 GB of saved SMT-LIB queries, CPC proofs, Ethos outputs and VIPR certificates of the supporting records; no figure or table script reads it) is downloaded only when asked for, with `--include census_proof_artifacts.tar.gz` or `--all`.
+It stops without writing anything if the record cannot be reached.
 
 ## Which archive files you need
 
@@ -55,7 +59,6 @@ rests on.
 
 | file | role | size | SHA-256 |
 |---|---|---|---|
-| `SHA256SUMS` | SHA-256 of every other file of the record | 1,160 B | `ed7c4451c6f99dc5…` |
 | `census_fba_tfa_benchmark.NOTICE.md` | licence and attribution notice of census_fba_tfa_benchmark.tar.gz (also packed inside it) | 4,767 B | `8718eff503f2ee2b…` |
 | `census_proof_artifacts.NOTICE.md` | licence and attribution notice of census_proof_artifacts.tar.gz (also packed inside it) | 6,001 B | `bad848c5a708f8a5…` |
 | `census_records.NOTICE.md` | licence and attribution notice of census_records.tar.gz (also packed inside it) | 5,795 B | `723063ee7a9dd61e…` |
@@ -63,6 +66,9 @@ rests on.
 | `census_supporting_records.NOTICE.md` | licence and attribution notice of census_supporting_records.tar.gz (also packed inside it) | 8,679 B | `6704316fcda6b34c…` |
 | `census_validation_and_audit.NOTICE.md` | licence and attribution notice of census_validation_and_audit.tar.gz (also packed inside it) | 5,776 B | `11d5eb65916ae04e…` |
 | `path_scrub_map.json` | for every member changed by the documented substitutions: recorded path, recorded and deposited SHA-256 and sizes, substitution counts (also the member results/census/path_scrub_map.json of census_records.tar.gz) | 5,048,637 B | `74dc85af66401420…` |
+| `REPRODUCE.md` | docs/census/REPRODUCE.md of release v0.3.0 | - | in `SHA256SUMS` |
+| `SHA256SUMS` | SHA-256 of the other fourteen files of the record | - | - |
+| `stoika-v0.3.0-source.tar.gz` | git archive of tag v0.3.0 of https://github.com/EPFL-LCSB/stoika | - | in `SHA256SUMS` |
 
 ## Changes made for publication
 

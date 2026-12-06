@@ -17,6 +17,8 @@ their combinations or frequencies. The exact checks are described in
 
 Paper: Joly D, Hatzimanikatis V. *CENSUS* (manuscript in preparation; its
 supplement is the S1 Appendix, whose section numbers this page cites).
+Software and reproducibility materials: release `v0.3.0`, Zenodo DOI
+[10.5281/zenodo.24893663](https://doi.org/10.5281/zenodo.24893663) (https://zenodo.org/records/24893663).
 
 ## Install
 
@@ -42,10 +44,11 @@ The figure and table scripts redraw from recorded results and never solve;
 they need `python -m pip install ".[gurobi,plot]"` (add
 `-c scripts/strata/figures/constraints.txt` for byte-identical images, see
 below). The records they read are in the CENSUS data archive
-(`docs/census/DATA.md`):
+(`docs/census/DATA.md`), the Zenodo record of release `v0.3.0`, DOI
+[10.5281/zenodo.24893663](https://doi.org/10.5281/zenodo.24893663):
 
 ```bash
-python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+python scripts/strata/fetch_data_archive.py --chapter census --extract
 ```
 
 The figure and table scripts, the Section 5.9 reanalysis and the Table N

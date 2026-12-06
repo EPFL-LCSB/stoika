@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use STRATA or CENSUS (stoika), please cite them as below."
-title: "STRATA (stoika)"
+message: "If you use stoika, cite the paper of the component you use and the release you used. CENSUS: the CENSUS paper (in preparation) and this release, v0.3.0 (doi:10.5281/zenodo.24893663). STRATA: the STRATA preprint (doi:10.64898/2026.12.03.771225) and release v0.2.0 (doi:10.5281/zenodo.24800068)."
+title: "CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)"
 type: software
 authors:
   - family-names: Joly
@@ -13,30 +13,41 @@ authors:
     affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
 license: Apache-2.0
 repository-code: "https://github.com/EPFL-LCSB/stoika"
-version: "0.2.0"
-date-released: "2026-12-03"
-doi: "10.5281/zenodo.24800068"
+version: "0.3.0"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24893663"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.24893663"
+    description: "Version-specific DOI of release v0.3.0 on Zenodo: CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)"
+  - type: url
+    value: "https://zenodo.org/records/24893663"
+    description: "Zenodo record of release v0.3.0: source archive, data and support files of the CENSUS paper, REPRODUCE.md and SHA256SUMS"
+  - type: doi
     value: "10.5281/zenodo.24800068"
-    description: "Version-specific DOI of release v0.2.0 on Zenodo: STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)"
+    description: "Version-specific DOI of release v0.2.0 on Zenodo (STRATA): STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)"
   - type: doi
     value: "10.5281/zenodo.24800067"
-    description: "Concept DOI of the Zenodo record (all versions); it resolves to the latest version"
-  - type: url
-    value: "https://zenodo.org/records/24800068"
-    description: "Zenodo record of release v0.2.0: source archive, data files of the STRATA paper, REPRODUCE.md and SHA256SUMS"
+    description: "Concept DOI of the STRATA Zenodo record (all its versions); it resolves to the latest version of that record"
 keywords:
   - flux balance analysis
   - thermodynamics-based flux analysis
   - genome-scale metabolic models
-# The paper's DOI is added when it exists; until then the manuscript is cited
-# without one. The top-level DOI is that of this version; the concept DOI
-# under identifiers names all versions.
+  - support families
+  - coverage semantics
+  - exact certification
+# The title and DOI above are those of the Zenodo record of this release (CENSUS).
+# The CENSUS paper's DOI is added when it exists; the STRATA paper is cited by its
+# preprint DOI. The top-level DOI is that of release v0.3.0 (the
+# CENSUS record); release v0.2.0 (STRATA) keeps its own record and DOI.
 preferred-citation:
   type: article
   title: "STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling"
-  status: in-preparation
+  status: preprint
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.12.03.771225"
+  url: "https://doi.org/10.64898/2026.12.03.771225"
   authors:
     - family-names: Joly
       given-names: Denis
@@ -48,8 +59,42 @@ preferred-citation:
       affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
   repository-code: "https://github.com/EPFL-LCSB/stoika"
 references:
+  - type: article
+    title: "CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks"
+    status: in-preparation
+    authors:
+      - family-names: Joly
+        given-names: Denis
+        orcid: "https://orcid.org/0000-0003-1954-9637"
+        affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
+      - family-names: Hatzimanikatis
+        given-names: Vassily
+        orcid: "https://orcid.org/0000-0001-6432-4694"
+        affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
+    repository-code: "https://github.com/EPFL-LCSB/stoika"
+    keywords:
+      - support families
+      - coverage semantics
+      - exact certification
+  - type: article
+    title: "STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling"
+    status: preprint
+    journal: "bioRxiv"
+    year: 2026
+    doi: "10.64898/2026.12.03.771225"
+    url: "https://doi.org/10.64898/2026.12.03.771225"
+    authors:
+      - family-names: Joly
+        given-names: Denis
+        orcid: "https://orcid.org/0000-0003-1954-9637"
+        affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
+      - family-names: Hatzimanikatis
+        given-names: Vassily
+        orcid: "https://orcid.org/0000-0001-6432-4694"
+        affiliation: "Laboratory of Computational Systems Biotechnology (LCSB), EPFL"
+    repository-code: "https://github.com/EPFL-LCSB/stoika"
   - type: software
-    title: "CENSUS (stoika)"
+    title: "STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling (software and reproducibility materials)"
     authors:
       - family-names: Joly
         given-names: Denis
@@ -62,7 +107,6 @@ references:
     license: Apache-2.0
     repository-code: "https://github.com/EPFL-LCSB/stoika"
     version: "0.2.0"
-    keywords:
-      - support families
-      - coverage semantics
-      - exact certification
+    date-released: "2026-12-03"
+    doi: "10.5281/zenodo.24800068"
+    url: "https://zenodo.org/records/24800068"

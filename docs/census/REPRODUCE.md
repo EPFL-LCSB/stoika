@@ -11,6 +11,16 @@ cited archive member and its deposited SHA-256, is `docs/census/CLAIM_TO_EVIDENC
 the files of the records that were not deposited are listed, with size,
 SHA-256 and reason, in `docs/census/WITHHELD.md`.
 
+**Release and record.** This page belongs to release `v0.3.0` of
+https://github.com/EPFL-LCSB/stoika (2026-12-06). The release is archived on
+Zenodo as *CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)*,
+version-specific DOI 10.5281/zenodo.24893663
+(https://doi.org/10.5281/zenodo.24893663, record
+https://zenodo.org/records/24893663), which the paper cites. STRATA's release `v0.2.0` has its own
+record (`docs/strata/REPRODUCE.md`). The software is under the Apache License
+2.0; the authors' records and documentation are under CC BY 4.0; third-party
+files keep their own licences (the `NOTICE.md` of each archive).
+
 ## Terms used on this page
 
 **Verification level** (the paper's levels; S1 Appendix, Sections 6.2-6.4 and
@@ -43,24 +53,63 @@ levels ("historical" below); no main-text conclusion depends on Figs A-G.
 ## 1. Install and fetch the records
 
 ```bash
+git clone --branch v0.3.0 https://github.com/EPFL-LCSB/stoika.git && cd stoika
+python3.11 -m venv .venv && source .venv/bin/activate
+python -m pip install --upgrade pip
 python -m pip install ".[gurobi,plot]" -c scripts/strata/figures/constraints.txt
-python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+python scripts/strata/fetch_data_archive.py --chapter census --extract
 ```
+
+Instead of the clone, the source archive of the record can be used: download
+`stoika-v0.3.0-source.tar.gz`, then `tar -xzf stoika-v0.3.0-source.tar.gz && cd stoika-v0.3.0`
+and continue with the second line. `fetch_data_archive.py --chapter census`
+downloads the data and support files of record 24893663
+(`https://zenodo.org/records/24893663/files/<name>?download=1`) into `data/archive/`,
+checks each against the size and SHA-256 in
+`scripts/census/data_archive_manifest.json`, unpacks the archives and checks
+the members the manifest lists; it does not download the source archive,
+`REPRODUCE.md` or `SHA256SUMS`, and stops without writing anything if the
+record is not reachable. The proof archive `census_proof_artifacts.tar.gz`
+(6.8 GB) is optional: no figure or table script reads it, and the command
+above leaves it out unless it is asked for with
+`--include census_proof_artifacts.tar.gz` (or `--all`). Files downloaded by
+hand into one folder are checked with `sha256sum -c --ignore-missing SHA256SUMS`
+(it skips record files you did not download).
 
 Python 3.11. The figure scripts, the S1 Appendix Section 5.9 reanalysis, the
 benchmark analysis and the proof re-checks need no solver licence; `gurobipy` is
 imported by the engine but no solver is called. Proof re-checks need the pinned
 Ethos (`docs/census/TOOLCHAIN.md`; the archive holds the binary used, under
 `results/census/validation_targeted/proof_tools/` and
-`results/census/fba_tfa_benchmark/proof_tools/`). The data archive record is not
-published yet ([Zenodo DOI pending]); `docs/census/DATA.md` lists its five
-files with their SHA-256 and explains how to fetch only the three that the
-scripts read (`census_records.tar.gz`, `census_fba_tfa_benchmark.tar.gz`,
+`results/census/fba_tfa_benchmark/proof_tools/`). `docs/census/DATA.md`
+explains how to fetch only the three archives that the scripts read
+(`census_records.tar.gz`, `census_fba_tfa_benchmark.tar.gz`,
 `census_validation_and_audit.tar.gz`, about 2.1 GB unpacked). The other two
 (`census_supporting_records.tar.gz`, `census_proof_artifacts.tar.gz`) hold the
-records behind the manually assembled tables and their proof files; the fetch
-command above leaves out the proof archive (6.8 GB) unless it is asked for
-with `--include census_proof_artifacts.tar.gz` or `--all`. The benchmark tests
+records behind the manually assembled tables and their proof files.
+
+Files of the Zenodo record (fifteen; `SHA256SUMS` lists the SHA-256 of the
+other fourteen):
+
+| file | content | bytes | SHA-256 |
+|---|---|---|---|
+| `census_records.tar.gz` | the records every figure and table script reads | 3,907,348 | `a062711b62d58fdf7a38592ba221afd74f90761478233575b842374892bdf43c` |
+| `census_fba_tfa_benchmark.tar.gz` | the controlled FBA/TFA benchmark (S1 Appendix, Section 6) | 187,484,226 | `95065c379ba2421cf5c9c108726d7fdf6ed0aa93fee5d802154421de2ccf31de` |
+| `census_validation_and_audit.tar.gz` | the targeted exact queries behind the Table N † cells (S1 Appendix Sections 6.3 and 10.11), proof-verification logs and the Section 5.9 reanalysis records | 149,734,687 | `f1a16ed69d58cad832b31fcb47c0a238523ad3ea1a87a3b9c81aa54ca648532a` |
+| `census_supporting_records.tar.gz` | the records behind Tables 1 and 2 of the article and the manually assembled S1 Appendix tables | 1,593,911,575 | `31ca8cb41c0403dbebec88535a9198a8682b0a7ce422d8e985161fc08b78e223` |
+| `census_proof_artifacts.tar.gz` | optional (6.8 GB): saved queries, proofs and certificates of the supporting records; no figure or table script reads it | 6,828,705,558 | `33fac7cc2d97efe77e43bae98c55457cafe11e9013ace24c0a02393a8d04c340` |
+| `census_records.NOTICE.md` | licence and attribution notice of `census_records.tar.gz` | 5,795 | `723063ee7a9dd61e9bdecd733d0cb02867be036dad6ad330ad19803d3821a974` |
+| `census_fba_tfa_benchmark.NOTICE.md` | licence and attribution notice of `census_fba_tfa_benchmark.tar.gz` | 4,767 | `8718eff503f2ee2bcaf0556c69c4b0dab989e60b6d2ab0478db1e4d831bab23c` |
+| `census_validation_and_audit.NOTICE.md` | licence and attribution notice of `census_validation_and_audit.tar.gz` | 5,776 | `11d5eb65916ae04e7a5f3a13a696ba97eec5aa7619bf0a757cd501ab2715900d` |
+| `census_supporting_records.NOTICE.md` | licence and attribution notice of `census_supporting_records.tar.gz` | 8,679 | `6704316fcda6b34c090b0a3934101d494bebf8a8adf0ad3e872b1afec865534e` |
+| `census_proof_artifacts.NOTICE.md` | licence and attribution notice of `census_proof_artifacts.tar.gz` | 6,001 | `bad848c5a708f8a526e679c30645a033a7fa4eb5b292baf68db89925d8c4d9b9` |
+| `census_records_manifest.json` | every member of the five archives with size, SHA-256 and recorded path | 19,872,923 | `8ad5d5ed661f3157e30a44fb43463e270a40f3be7d04675d7de1b6a3841c0f7c` |
+| `path_scrub_map.json` | the members changed for publication, with the SHA-256 the records pin | 5,048,637 | `74dc85af664014207ccc25be87b3264061d9437ab6a671c0a52564a32fd5815b` |
+| `stoika-v0.3.0-source.tar.gz` | source archive of tag `v0.3.0` (`git archive`) | - | in `SHA256SUMS` |
+| `REPRODUCE.md` | this page as of `v0.3.0` | - | in `SHA256SUMS` |
+| `SHA256SUMS` | SHA-256 of the other fourteen files | - | - |
+
+The benchmark tests
 (`tests/census/test_fba_tfa_*.py`) read the records from `results/census/` of
 the checkout, not from `data/archive/`: copy the unpacked folder there
 (`mkdir -p results && cp -a data/archive/results/census results/`) to run them
@@ -98,8 +147,8 @@ Word masters; the SHA-256 of the expected image is given.
 | Fig L (S1) | `python scripts/census/figures/figL_whole_network_tasks.py --data-root data/archive --out-dir <new folder>` | historical | FigL.png `2c0b0bc6b361cbfc…` | task qualification |
 | Fig M (S1) | `python scripts/census/figures/figM_counterexample.py --data-root data/archive --out-dir <new folder>` | W | FigM.png `67d01ab170a8c6c7…` | exact substitution verified the cytochrome bd alternative |
 | Fig N (S1) | `python scripts/census/figures/figN_cofactor_routes.py --data-root data/archive --out-dir <new folder>` | W | FigN.png `3f83c4f218778ee1…` | cofactor-sensitive witnesses; no minimum or closed union |
-| Fig O (S1) | `python scripts/census/figures/figO_fba_tfa_benchmark.py --data-root data/archive --out-dir <new folder>` | W+Q (FBA), W+U (TFA) | figa_completion_status.png `882026060e1154d1…`; figb_union_sizes.png `4994090d6e921acc…`; figc_cost_decomposition.png `e36def648f59db7e…`; figd_support_counts.png `d3689512601b2db0…` | PRIMARY (frozen) family only; panels b and d include the October Q exclusions of FRD7 and SUCDi (erratum of 4 Dec 2026) |
-| Fig P (S1) | `python scripts/census/figures/figP_fba_tfa_sensitivity.py --data-root data/archive --out-dir <new folder>` | W+U (+Q at C = 36) | figa_debris0_status.png `253902d7ec928f84…`; figb_debris0_confirmed_reactions.png `142a1fee5cbb71fc…`; figc_debris0_time_and_cost.png `17f9ace74f54cdf6…`; figd_debris0_water_oxygen.png `0ffa122e66e0b420…` | SENSITIVITY family core_glucose_floor_1e-06_debris0 only; matched pairs compare it with the primary family |
+| Fig O (S1) | `python scripts/census/figures/figO_fba_tfa_benchmark.py --data-root data/archive --out-dir <new folder>` | W+Q (FBA); W+Q+U (TFA: Q only for the primary-family FRD7 and SUCDi exclusions at C = 36 and 37) | figa_completion_status.png `882026060e1154d1…`; figb_union_sizes.png `4994090d6e921acc…`; figc_cost_decomposition.png `e36def648f59db7e…`; figd_support_counts.png `d3689512601b2db0…` | PRIMARY (frozen) family only; panels b and d include the October Q exclusions of FRD7 and SUCDi (erratum of 4 Dec 2026) |
+| Fig P (S1) | `python scripts/census/figures/figP_fba_tfa_sensitivity.py --data-root data/archive --out-dir <new folder>` | W+Q+U (Q: FRD7 and SUCDi in the primary family at C = 36 and 37, and in the sensitivity family at C = 36) | figa_debris0_status.png `253902d7ec928f84…`; figb_debris0_confirmed_reactions.png `142a1fee5cbb71fc…`; figc_debris0_time_and_cost.png `17f9ace74f54cdf6…`; figd_debris0_water_oxygen.png `0ffa122e66e0b420…` | SENSITIVITY family core_glucose_floor_1e-06_debris0 only; matched pairs compare it with the primary family |
 
 S1 Table A: `python scripts/census/figures/tableA_maintenance_unions.py --data-root data/archive --out-dir <new folder>`
 writes the twelve rows of the table, which match the S1 Appendix row by row.

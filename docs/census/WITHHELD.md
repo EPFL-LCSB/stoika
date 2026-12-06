@@ -2,11 +2,13 @@
 
 The CENSUS data archive deposits the measurement records as measured (with the substitutions listed in
 `docs/census/DATA.md`). The files below were not deposited. None of them is an input of a claim, figure or
-table of the paper; the reason is given per group. Each file is listed with its size in bytes and its SHA-256,
-so that a copy can be matched to the record that names it. Paths use the folder names of this repository
+table of the paper; the reason is given per group. Paths use the folder names of this repository
 (`scripts/census/recorded_names.json` maps them to the names inside the records).
 
-In all: 13,498 files (28.5 GB), the locally built SCIP/SoPlex/VIPR tree counted file by file.
+In all: 13,498 files (28.5 GB). 6,131 of them are listed individually, each with its size in bytes and its
+SHA-256, so that a copy can be matched to the record that names it. The other 7,367 files form the locally
+built SCIP/SoPlex/VIPR tree, which is represented by one aggregate tree digest (last section) rather than file
+by file.
 
 | group | files | bytes | reason |
 |---|---|---|---|

@@ -73506,8 +73506,8 @@
  "return_contract": "Status/scalar optimum/full member flux; source matrix, all native bounds, objective and growth floor checked; lossless gzip witnesses charged inside every job.",
  "schema_version": 2,
  "script_sha256": {
-  "pyproject.toml": "143d9f3828c831f513c4a8ba6d9ee14c76b32c84653d34f0341b501aa3bdbea3",
-  "src/stoika/__init__.py": "75fe72cbbbbe78894dd9c8b87be7513888c512c74e110b498efff8697b8c3f71",
+  "pyproject.toml": "1ade7fb32ef1d91b161d56a2798a93b74bb699aa025bdeb60fdbba3828c6fec6",
+  "src/stoika/__init__.py": "c6ac65fea018d9b5947be3d5e56e91e92a54e59386d3cd6d01f62f9f34390cfa",
   "src/stoika/analysis/__init__.py": "8ac573c384cc6082949dce3bf02a2359715b3ddd2a3ef11d39e3c084854e62a5",
   "src/stoika/analysis/activity_certification.py": "2f9ce416fb1ae4083c7053a18e2655974982cfd6111c9455c84921c18dcd95c5",
   "src/stoika/analysis/classification_provenance.py": "f10d4566379a73c7ed54a941681b4e89c2daa930c7c17a48ecafe7c17089e731",

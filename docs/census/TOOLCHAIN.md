@@ -11,12 +11,19 @@ The CENSUS paper's exact checks run outside Gurobi, on two independent routes:
 
 CENSUS runs on Python 3.11 with the stoika engine (install as in the
 README). The exact checkers are open source; Gurobi is used only by the
-floating-point search. Every workflow marked "yes" below needs a Gurobi
-licence, a free academic licence
+floating-point search. A Gurobi licence is needed only by the workflows that
+solve with Gurobi, the rows marked "yes" below: a free academic licence
 (https://www.gurobi.com/academia/academic-program-and-licenses/) or a
-commercial one. The size-limited licence bundled with `gurobipy` 12.0.3, the
-version this release pins (`gurobipy<13`), expired on 23 November 2026, so it
-no longer runs even the example and the tutorials on the E. coli core model.
+commercial one. Importing `gurobipy`, as the benchmark modules do, needs no
+licence, and neither do the exact checks, the figure and table scripts, the
+Section 5.9 reanalysis or the proof re-checks. The size-limited licence bundled
+with `gurobipy` 12.0.3, the version this release pins (`gurobipy<13`), expired
+on 23 November 2026, so it no longer runs even the example and the tutorials on
+the E. coli core model. To install the exact Gurobi version of the paper's runs
+(`gurobipy==12.0.3`) and the rest of the measured stack, use the measured
+constraints file `constraints/strata-measured.txt` (it records the environment
+of the STRATA measurements; the CENSUS Gurobi runs used the same gurobipy
+12.0.3): add `-c constraints/strata-measured.txt` to the README install command.
 
 | workflow | Gurobi | other requirements |
 |---|---|---|
@@ -81,8 +88,12 @@ Ethos binary as built here (g++ 11.4.0, CMake 3.22.1, `CMAKE_BUILD_TYPE=Release`
 `4b229782327b26b6343762b8406cbc1f3625194aedbe5220c3d300caf90d566c`. The copy
 deposited in the data archive is this binary: an x86-64 Linux (ELF) executable
 linked dynamically to `libgmp.so.10`, `libstdc++.so.6`, `libgcc_s.so.1` and
-`libc.so.6` (Debian/Ubuntu: `apt install libgmp10`). On another platform,
-build Ethos at the pinned commit as below. The Ethos
+`libc.so.6` (Debian/Ubuntu: `apt install libgmp10`). Tested boundary: the
+archived Ethos executable and the current proof re-check scripts
+(`scripts/census/benchmark/analysis/october_exact_exclusions.py` and the saved
+CPC proof checks) were tested on x86-64 Linux only (Ubuntu 22.04, glibc 2.35).
+They were not tested on macOS, Windows or ARM; there, build Ethos at the pinned
+commit as below and expect a different binary digest. The Ethos
 binary's digest depends on the compiler and the build path, so it is recorded,
 not enforced; the source commit is enforced.
 

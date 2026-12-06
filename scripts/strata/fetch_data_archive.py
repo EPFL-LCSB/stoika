@@ -8,9 +8,19 @@ and efficient solver model construction for genome-scale metabolic modelling
 needed. That record also holds the source archive of release v0.2.0,
 REPRODUCE.md and SHA256SUMS; this script downloads only the data files the
 manifest lists (the recorded results, the cohort models and the historical
-code states that the figure, benchmark and cohort scripts read). The CENSUS
-archive is not published yet ([Zenodo DOI pending]): ``--chapter census``
-needs its record URL.
+code states that the figure, benchmark and cohort scripts read).
+
+CENSUS's data files are in the Zenodo record *CENSUS: Identifying reactions
+across alternative minimal and near-minimal metabolic networks (software and
+reproducibility materials)*, DOI 10.5281/zenodo.24893663
+(https://zenodo.org/records/24893663), which
+``scripts/census/data_archive_manifest.json`` names: ``--chapter census``
+downloads its data and support files, but not the source archive of release
+v0.3.0, REPRODUCE.md and SHA256SUMS, and not the optional proof archive (see
+below).
+
+Each manifest's ``record`` block gives the record page (``url``) and the
+download URL of a file (``file_url``); the files are downloaded from there.
 
 Every downloaded file is checked against the SHA-256 listed in the chapter's
 ``data_archive_manifest.json`` (``scripts/strata/`` or, with ``--chapter census``,
@@ -25,7 +35,8 @@ Usage::
 
     python scripts/strata/fetch_data_archive.py
     python scripts/strata/fetch_data_archive.py --extract
-    python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+    python scripts/strata/fetch_data_archive.py --chapter census --extract
+    python scripts/strata/fetch_data_archive.py --chapter census --extract --include census_proof_artifacts.tar.gz
 
 ``--extract`` unpacks downloaded ``.zip`` / ``.tar.gz`` files into the folder
 (``--dest``, default ``data/archive``), so that it can be passed to the figure
@@ -61,8 +72,29 @@ ROOT = HERE.parents[1]
 MANIFEST = HERE / "data_archive_manifest.json"
 #: Each chapter's archive manifest; both archives unpack into the same folder.
 MANIFESTS = {"strata": MANIFEST, "census": ROOT / "scripts/census/data_archive_manifest.json"}
-#: Download URL of one file of a published Zenodo record.
+#: Download URL of one file of a published Zenodo record, for a record URL given
+#: on the command line; the manifest's record block gives its own (``file_url``).
 FILE_URL = "https://zenodo.org/records/{id}/files/{name}?download=1"
+
+
+def digest_of(entry) -> str:
+    """SHA-256 of a manifest 'files' entry: a digest, or {"sha256": ..., "bytes": ...}."""
+    return entry if isinstance(entry, str) else entry["sha256"]
+
+
+def has_digest(path: Path, entry) -> bool:
+    """Is ``path`` a file with the size (when the entry gives one) and SHA-256 of ``entry``?"""
+    if not path.is_file():
+        return False
+    if isinstance(entry, dict) and "bytes" in entry and path.stat().st_size != entry["bytes"]:
+        return False
+    return sha256(path) == digest_of(entry)
+
+
+def file_url(rid: str, record: dict, name: str) -> str:
+    """Download URL of ``name``: the record block's ``file_url`` for its own record."""
+    template = record.get("file_url") if str(record.get("id")) == rid else None
+    return (template or FILE_URL).format(id=rid, name=urllib.parse.quote(name))
 
 
 def record_id(url: str) -> str:
@@ -141,8 +173,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--chapter", choices=sorted(MANIFESTS), default="strata",
                     help="whose data archive: strata (default) or census")
     ap.add_argument("--manifest", type=Path, default=None,
-                    help="JSON file mapping each archive file name to its SHA-256 "
-                         "(default: the --chapter manifest)")
+                    help="JSON file mapping each archive file name to its SHA-256 (or to its "
+                         "size and SHA-256) (default: the --chapter manifest)")
     ap.add_argument("--replace", action="store_true",
                     help="replace a present file whose checksum differs from the manifest")
     ap.add_argument("--extract", action="store_true", help="unpack downloaded archives")
@@ -168,14 +200,14 @@ def main(argv: list[str] | None = None) -> int:
     if unknown:
         raise SystemExit(f"--include {', '.join(unknown)}: not an optional file of {args.manifest.name} "
                          f"(optional: {', '.join(sorted(optional)) or 'none'})")
-    expected = {name: digest for name, digest in listed.items()
+    expected = {name: entry for name, entry in listed.items()
                 if name not in optional or args.all or name in args.include}
     for name in sorted(set(listed) - set(expected)):
         print(f"{name}: optional ({optional[name]}); not downloaded "
               f"(--include {name} or --all downloads it)")
     args.dest.mkdir(parents=True, exist_ok=True)
     local = {name: args.dest / name for name in expected}
-    if all(path.is_file() and sha256(path) == expected[name] for name, path in local.items()):
+    if all(has_digest(path, expected[name]) for name, path in local.items()):
         print(f"all {len(local)} files present with the right checksum; Zenodo not contacted")
         if args.extract:
             for name, path in sorted(local.items()):
@@ -200,7 +232,7 @@ def main(argv: list[str] | None = None) -> int:
     for name in sorted(expected):
         target = args.dest / name
         if target.exists():
-            if sha256(target) == expected[name]:
+            if has_digest(target, expected[name]):
                 print(f"{name}: present, checksum ok")
                 if args.extract:
                     safe_extract(target, args.dest)
@@ -208,11 +240,11 @@ def main(argv: list[str] | None = None) -> int:
             if not args.replace:
                 raise SystemExit(f"{name}: present with a different checksum; "
                                  "rerun with --replace to download it again")
-        url = FILE_URL.format(id=rid, name=urllib.parse.quote(name))
+        url = file_url(rid, record, name)
         partial = target.with_name(target.name + ".part")
         with open_url(url, name) as response, partial.open("wb") as out:
             shutil.copyfileobj(response, out)
-        if sha256(partial) != expected[name]:
+        if not has_digest(partial, expected[name]):
             partial.unlink()
             raise SystemExit(f"{name}: checksum differs from {args.manifest.name}; removed")
         partial.replace(target)

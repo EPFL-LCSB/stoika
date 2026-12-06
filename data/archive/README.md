@@ -105,21 +105,29 @@ what was withheld and how to check the rest.
 (`results/census/...`):
 
 ```bash
-python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+python scripts/strata/fetch_data_archive.py --chapter census --extract
 ```
 
-It is a separate Zenodo record ([Zenodo DOI pending]) with its own manifest,
+It is a separate Zenodo record, that of CENSUS's release `v0.3.0`
+(DOI 10.5281/zenodo.24893663, https://zenodo.org/records/24893663), with its own manifest,
 `scripts/census/data_archive_manifest.json`; `docs/census/DATA.md` lists its
 five archive files, says which of them the scripts read, what was changed for
 publication and what is withheld (`docs/census/WITHHELD.md`).
 
 ## CENSUS
 
-The CENSUS records unpack into the same folder (`results/census/...`):
+The CENSUS records unpack into the same folder (`results/census/...`). They
+are in the Zenodo record of CENSUS's release `v0.3.0`,
+*CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)*,
+DOI [10.5281/zenodo.24893663](https://doi.org/10.5281/zenodo.24893663) (https://zenodo.org/records/24893663):
 
 ```bash
-python scripts/strata/fetch_data_archive.py https://zenodo.org/records/<id> --extract --chapter census
+python scripts/strata/fetch_data_archive.py --chapter census --extract
 ```
 
-Its manifest is `scripts/census/data_archive_manifest.json`; what it holds,
-and the folder names the records use inside, are in `docs/census/DATA.md`.
+downloads its data and support files; it leaves out the source archive,
+`REPRODUCE.md` and `SHA256SUMS`, and downloads the proof archive
+`census_proof_artifacts.tar.gz` only with `--include census_proof_artifacts.tar.gz`
+or `--all`. Its manifest is `scripts/census/data_archive_manifest.json`; what
+it holds, and the folder names the records use inside, are in
+`docs/census/DATA.md`.

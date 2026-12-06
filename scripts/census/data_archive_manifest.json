@@ -1,5 +1,5 @@
 {
- "_doc": "Contents of the CENSUS data archive on Zenodo (record not yet published: 'record' is pending and 'files', which scripts/strata/fetch_data_archive.py --chapter census downloads and checks, stays empty until the record exists; it is then filled from 'archive_files' and 'record_files'). 'archive_files' describes the five archives as packed on 5 December 2026: unpacked size ('bytes'), compressed size ('download_bytes'), SHA-256, member count and the record folders each holds. 'record_files' lists the other files of the record. 'members' lists every file inside the three archives the shipped scripts read (census_records, census_fba_tfa_benchmark, census_validation_and_audit) with its size and the SHA-256 of the deposited bytes; the members of all five archives are in census_records_manifest.json ('full_member_list'), which fetch_data_archive.py --verify-only --manifest checks the same way. Members changed for publication (home, repository, worktree and temporary paths, Gurobi licence lines, two other-process names and one first name in working notes; 'publication_changes') carry their deposited SHA-256; path_scrub_map.json maps each to the SHA-256 the records pin. 'optional_files' are downloaded only on request (--include NAME or --all). 'items' says which inputs each figure, table and re-run reads (shipped / archive / download); docs/census/REPRODUCE.md maps every claim of the paper to its inputs. Read by scripts/strata/fetch_data_archive.py --chapter census.",
+ "_doc": "Contents of the CENSUS data archive on Zenodo. 'record' names the Zenodo record of release v0.3.0 (title, DOI, record page and the download URL of a file, 'file_url') and its three files that are not data (the source archive of the release, REPRODUCE.md and SHA256SUMS, which scripts/strata/fetch_data_archive.py --chapter census does not download). 'files' maps each of the twelve data and support files of the record to its size and SHA-256; the fetch script downloads and checks them. 'optional_files' are downloaded only on request (--include NAME or --all): the proof archive census_proof_artifacts.tar.gz. 'archive_files' describes the five archives as packed on 5 December 2026: unpacked size ('bytes'), compressed size ('download_bytes'), SHA-256, member count and the record folders each holds; 'record_files' gives the role of the other seven data and support files. 'members' lists every file inside the three archives the shipped scripts read (census_records, census_fba_tfa_benchmark, census_validation_and_audit) with its size and the SHA-256 of the deposited bytes; the members of all five archives are in census_records_manifest.json ('full_member_list'), which fetch_data_archive.py --verify-only --manifest checks the same way. Members changed for publication (home, repository, worktree and temporary paths, Gurobi licence lines, two other-process names and one first name in working notes; 'publication_changes') carry their deposited SHA-256; path_scrub_map.json maps each to the SHA-256 the records pin. 'items' says which inputs each figure, table and re-run reads (shipped / archive / download); docs/census/REPRODUCE.md maps every claim of the paper to its inputs. Read by scripts/strata/fetch_data_archive.py --chapter census.",
  "archive_files": {
   "census_fba_tfa_benchmark.tar.gz": {
    "bytes": 1756040868,
@@ -174,7 +174,56 @@
    "sha256": "f1a16ed69d58cad832b31fcb47c0a238523ad3ea1a87a3b9c81aa54ca648532a"
   }
  },
- "files": {},
+ "files": {
+  "census_fba_tfa_benchmark.NOTICE.md": {
+   "bytes": 4767,
+   "sha256": "8718eff503f2ee2bcaf0556c69c4b0dab989e60b6d2ab0478db1e4d831bab23c"
+  },
+  "census_fba_tfa_benchmark.tar.gz": {
+   "bytes": 187484226,
+   "sha256": "95065c379ba2421cf5c9c108726d7fdf6ed0aa93fee5d802154421de2ccf31de"
+  },
+  "census_proof_artifacts.NOTICE.md": {
+   "bytes": 6001,
+   "sha256": "bad848c5a708f8a526e679c30645a033a7fa4eb5b292baf68db89925d8c4d9b9"
+  },
+  "census_proof_artifacts.tar.gz": {
+   "bytes": 6828705558,
+   "sha256": "33fac7cc2d97efe77e43bae98c55457cafe11e9013ace24c0a02393a8d04c340"
+  },
+  "census_records.NOTICE.md": {
+   "bytes": 5795,
+   "sha256": "723063ee7a9dd61e9bdecd733d0cb02867be036dad6ad330ad19803d3821a974"
+  },
+  "census_records.tar.gz": {
+   "bytes": 3907348,
+   "sha256": "a062711b62d58fdf7a38592ba221afd74f90761478233575b842374892bdf43c"
+  },
+  "census_records_manifest.json": {
+   "bytes": 19872923,
+   "sha256": "8ad5d5ed661f3157e30a44fb43463e270a40f3be7d04675d7de1b6a3841c0f7c"
+  },
+  "census_supporting_records.NOTICE.md": {
+   "bytes": 8679,
+   "sha256": "6704316fcda6b34c090b0a3934101d494bebf8a8adf0ad3e872b1afec865534e"
+  },
+  "census_supporting_records.tar.gz": {
+   "bytes": 1593911575,
+   "sha256": "31ca8cb41c0403dbebec88535a9198a8682b0a7ce422d8e985161fc08b78e223"
+  },
+  "census_validation_and_audit.NOTICE.md": {
+   "bytes": 5776,
+   "sha256": "11d5eb65916ae04e7a5f3a13a696ba97eec5aa7619bf0a757cd501ab2715900d"
+  },
+  "census_validation_and_audit.tar.gz": {
+   "bytes": 149734687,
+   "sha256": "f1a16ed69d58cad832b31fcb47c0a238523ad3ea1a87a3b9c81aa54ca648532a"
+  },
+  "path_scrub_map.json": {
+   "bytes": 5048637,
+   "sha256": "74dc85af664014207ccc25be87b3264061d9437ab6a671c0a52564a32fd5815b"
+  }
+ },
  "full_member_list": {
   "file": "census_records_manifest.json",
   "members": 45758,
@@ -17633,13 +17682,21 @@
    "working-repository path": 22968
   }
  },
- "record": "[Zenodo DOI pending]",
- "record_files": {
-  "SHA256SUMS": {
-   "bytes": 1160,
-   "role": "SHA-256 of every other file of the record",
-   "sha256": "ed7c4451c6f99dc521ed3744cb9093eea35af0d500a1a8ca188ebb8d602aa33a"
+ "record": {
+  "doi": "10.5281/zenodo.24893663",
+  "doi_url": "https://doi.org/10.5281/zenodo.24893663",
+  "file_url": "https://zenodo.org/records/24893663/files/{name}?download=1",
+  "id": "24893663",
+  "other_files": {
+   "REPRODUCE.md": "docs/census/REPRODUCE.md of release v0.3.0",
+   "SHA256SUMS": "SHA-256 of the other fourteen files of the record",
+   "stoika-v0.3.0-source.tar.gz": "git archive of tag v0.3.0 of https://github.com/EPFL-LCSB/stoika"
   },
+  "release": "v0.3.0",
+  "title": "CENSUS: Identifying reactions across alternative minimal and near-minimal metabolic networks (software and reproducibility materials)",
+  "url": "https://zenodo.org/records/24893663"
+ },
+ "record_files": {
   "census_fba_tfa_benchmark.NOTICE.md": {
    "bytes": 4767,
    "role": "licence and attribution notice of census_fba_tfa_benchmark.tar.gz (also packed inside it)",
